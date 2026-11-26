@@ -1,0 +1,16 @@
+{
+  "pdf": "/root/.openclaw/media/inbound/4.1._Phụ_lục_1_-_Danh_mục_được_phép_sử_dụng---854fc2d4-9546-4de6-982c-4cf98993b469.pdf",
+  "catalog_records": 6919,
+  "parsed_rows": 0,
+  "exact_catalog_matches": 0,
+  "missing_or_review": 0,
+  "unmatched": 0,
+  "precision_policy": "Only rows with detected header and product cell; all uncertain fields flagged review; no fuzzy merge or formulation collapse.",
+  "limitations": [
+    "Scanned/image-only PDFs need OCR and are not silently processed",
+    "multi-line cells may be emitted as review rows",
+    "pdfplumber table geometry can split Vietnamese text; inspect raw_cells",
+    "PDF absent or extraction-engine differences must be recorded"
+  ],
+  "sample_pages": []
+}

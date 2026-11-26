@@ -1,0 +1,3341 @@
+[
+  {
+    "name": "Alfatin 18 EC",
+    "active": "1  Abamectin",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Vinup 40 EC",
+    "active": "13  Abamectin 37 g/l +",
+    "company": "",
+    "scope": "sâu cuốn lá, rầy nâu, bọ trĩ, sâu phao đục bẹ/ lúa; sâu",
+    "is_new": true
+  },
+  {
+    "name": "ABT 2 WP",
+    "active": "16  Abamectin 0.9% + Bacillus",
+    "company": "",
+    "scope": "sâu tơ, sâu xanh bướm trắng/ bắp cải; sâu đục cuống,",
+    "is_new": true
+  },
+  {
+    "name": "Beijing Bioseen Crop Sc",
+    "active": "62  Abamectin 0.5% (0.48%) +",
+    "company": "",
+    "scope": "iences",
+    "is_new": true
+  },
+  {
+    "name": "Soka 25 EC",
+    "active": "101  Abamectin 0.5% (5g/l) +",
+    "company": "",
+    "scope": "nhện đỏ, sâu vẽ bùa/ cam, quýt; nhện lông nhung/ vải;",
+    "is_new": true
+  },
+  {
+    "name": "Mopride 20 WP",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "sâu cuốn lá, rầy nâu/ lúa; bọ trĩ/ điều; rệp sáp/ cà phê Công ty CP Nông nghiệp HP",
+    "is_new": true
+  },
+  {
+    "name": "Mospha 80 EC",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "sâu cuốn lá/ lúa, sâu khoang/ đậu tương Công ty CP Đồng Xanh",
+    "is_new": true
+  },
+  {
+    "name": "5 EC",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Dantox 5 EC",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "bọ trĩ/ lúa, sâu xanh/ bông vải, rệp sáp/ cà phê Công ty TNHH XNK Quốc tế",
+    "is_new": true
+  },
+  {
+    "name": "Fastac 5 EC",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "bọ trĩ, bọ xít, rầy, sâu cuốn lá/ lúa; rệp/ cà phê BASF Vietnam Co., Ltd.",
+    "is_new": true
+  },
+  {
+    "name": "5 EC",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Fortac 5 EC",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "sâu cuốn lá/ lúa, sâu khoang/ lạc  Forward International Ltd",
+    "is_new": true
+  },
+  {
+    "name": "50 EC",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "5 EC",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "1 EC",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Multigreen SC",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "sâu tơ/cải bắp Công ty CP Multiagro",
+    "is_new": true
+  },
+  {
+    "name": "Elyday WP",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "sâu tơ/cải bắp  Công ty CP Nông dược",
+    "is_new": true
+  },
+  {
+    "name": "Aizabin WP",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "sâu tơ, sâu xanh, sâu đo/ bắp cải; sâu khoang, sâu",
+    "is_new": true
+  },
+  {
+    "name": "Map-Biti WP",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Delfin WG",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "32 WP",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "(3200 IU/mg)",
+    "is_new": true
+  },
+  {
+    "name": "Bitadin WP",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "sâu ăn lá, sâu tơ, sâu xanh, sâu khoang/ bắp cải; sâu",
+    "is_new": true
+  },
+  {
+    "name": "BT-Virus WP",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "sâu tơ/cải bắp; sâu xanh da láng/lạc Công ty TNHH Nông nghiệp",
+    "is_new": true
+  },
+  {
+    "name": "TKS-Nakisi WP",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "rệp sáp/hồ tiêu Công ty TNHH Thủy Kim Sinh",
+    "is_new": true
+  },
+  {
+    "name": "Lion Me",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "ssifen 240SC nhện đỏ/ cam, hoa hồng Công ty CP Kỹ thuật Công nghệ Klever",
+    "is_new": true
+  },
+  {
+    "name": "25 WP",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 WP",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "27 WP",
+    "active": "138  Abamectin 3g/l +",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Rigen Ggo 34 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sâu đục thân/ngô Công ty TNHH Nông nghiệp",
+    "is_new": true
+  },
+  {
+    "name": "New Se",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "ason",
+    "is_new": true
+  },
+  {
+    "name": "Superxe 240 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sâu cuốn lá đầu đen/lạc Công ty TNHH Tấn Hưng",
+    "is_new": true
+  },
+  {
+    "name": "Global Ec",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "otech",
+    "is_new": true
+  },
+  {
+    "name": "498  Chlorpyrifos Me",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl",
+    "is_new": true
+  },
+  {
+    "name": "Foce Me",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl 400EC rệp muội/đậu tương Công ty TNHH BVTV Akita",
+    "is_new": true
+  },
+  {
+    "name": "499  Chlorpyrifos Me",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl 250g/l",
+    "is_new": true
+  },
+  {
+    "name": "500  Chlorpyrifos Me",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl",
+    "is_new": true
+  },
+  {
+    "name": "501  Chlorpyrifos Me",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl",
+    "is_new": true
+  },
+  {
+    "name": "strain PRAA4-1T Grandevo WG",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "dòi đục lá/ dưa chuột; rệp muội/ đậu cove; sâu khoang/ cải xanh Công ty CP Hợp Trí Summit",
+    "is_new": true
+  },
+  {
+    "name": "Cyrux 25 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sâu xanh/ bông vải, rệp sáp/cà phê; bọ xít hôi/ lúa Công ty TNHH UPL Việt Nam",
+    "is_new": true
+  },
+  {
+    "name": "25 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "25 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Nitox 30 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sâu cuốn lá, sâu đục bẹ/ lúa; rệp/ cà phê; sâu ăn lá/",
+    "is_new": true
+  },
+  {
+    "name": "40 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "35 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "15 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "8 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "205 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Global Ec",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "otech",
+    "is_new": true
+  },
+  {
+    "name": "23 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "25 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "100 SL",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Newsgard 75 WP",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sâu vẽ bùa/ cam, dòi đục lá/dưa hấu Công ty CP Đồng Xanh",
+    "is_new": true
+  },
+  {
+    "name": "100 SL",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "25 EC",
+    "active": "Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "40 EC",
+    "active": "Abamectin aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "40 EC",
+    "active": "Abamectin aminomethyl",
+    "company": "",
+    "scope": "Thuốc BVTV USA",
+    "is_new": true
+  },
+  {
+    "name": "40 EC",
+    "active": "Abamectin aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "44 EC",
+    "active": "Abamectin aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "400 EC",
+    "active": "Abamectin aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "New Se",
+    "active": "657  Abamectin aminomethyl",
+    "company": "",
+    "scope": "ason",
+    "is_new": true
+  },
+  {
+    "name": "Global Ec",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "otech",
+    "is_new": true
+  },
+  {
+    "name": "100 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "75 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Subatox 75 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "100 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Pyvalerate 20 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "rầy nâu, sâu cuốn lá/ lúa; bọ xít muỗi/ điều Forward International Ltd",
+    "is_new": true
+  },
+  {
+    "name": "Sanvalerate 200 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "bọ xít/ lúa  Longfat Global Co., Ltd.",
+    "is_new": true
+  },
+  {
+    "name": "20 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "20 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "5 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 400SC, 600FS",
+    "is_new": true
+  },
+  {
+    "name": "050 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "178 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Phenodan 10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "rầy nâu/ lúa Công ty TNHH VT BVTV",
+    "is_new": true
+  },
+  {
+    "name": "50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 700WP",
+    "is_new": true
+  },
+  {
+    "name": "Centertrixx 750 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "rầy nâu/lúa Công ty TNHH Hoá nông",
+    "is_new": true
+  },
+  {
+    "name": "425 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "350 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "250 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "Nhật Việt",
+    "is_new": true
+  },
+  {
+    "name": "050 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Nakamura 252 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sâu cuốn lá/ lúa Công ty CP Nông dược",
+    "is_new": true
+  },
+  {
+    "name": "865  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "taflumizone",
+    "is_new": true
+  },
+  {
+    "name": "DN Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thaomizol",
+    "is_new": true
+  },
+  {
+    "name": "866  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "taflumizone 10% +",
+    "is_new": true
+  },
+  {
+    "name": "867  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "taflumizone 20% +",
+    "is_new": true
+  },
+  {
+    "name": "868  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "taflumizone 150 g/l +",
+    "is_new": true
+  },
+  {
+    "name": "869  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "taflumizone 200 g/l +",
+    "is_new": true
+  },
+  {
+    "name": "870  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "taflumizone 18% +",
+    "is_new": true
+  },
+  {
+    "name": "871  Metarhizium anisopliae  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "taran 108 CFU/g WP sâu cuốn lá/lúa; bọ trĩ/cam; sâu xanh bướm trắng/cải",
+    "is_new": true
+  },
+  {
+    "name": "872  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thoxyfenozide",
+    "is_new": true
+  },
+  {
+    "name": "873  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thoxyfenozide 150 g/l +",
+    "is_new": true
+  },
+  {
+    "name": "874  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thoxyfenozide 300g/l +",
+    "is_new": true
+  },
+  {
+    "name": "875  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thoxyfenozide 220g/l +",
+    "is_new": true
+  },
+  {
+    "name": "876  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thylamine avermectin",
+    "is_new": true
+  },
+  {
+    "name": "877  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl butyrate  Map rigo 3.2 SL sâu xanh da láng/ hành, nhện đỏ/ cam Map Pacific Pte Ltd",
+    "is_new": true
+  },
+  {
+    "name": "Crop Sc",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "ience",
+    "is_new": true
+  },
+  {
+    "name": "50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Peran 50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sâu cuốn lá/ lúa; sâu ăn tạp, sâu đục quả/ đậu tương;",
+    "is_new": true
+  },
+  {
+    "name": "50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Permecide 50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sâu khoang/ lạc, bọ xít muỗi/ điều, sâu cuốn lá/ lúa Công ty CP Hợp Trí Summit",
+    "is_new": true
+  },
+  {
+    "name": "10 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "99 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Forsan 60 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Phetho 50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Pyenthoate 50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "35 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "35 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "914  Plutella xylostella gr",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "anulosis",
+    "is_new": true
+  },
+  {
+    "name": "500 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "247 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "73 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 570EW",
+    "is_new": true
+  },
+  {
+    "name": "730 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "73 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Raytot 50 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "rệp xơ bông/mía Công ty TNHH TCT Hà Nội",
+    "is_new": true
+  },
+  {
+    "name": "Pyramid Ec",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "ho 100EC sâu xanh da láng/lạc Công ty TNHH TM và SX",
+    "is_new": true
+  },
+  {
+    "name": "25 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "25 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "5 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 5SL, 5GR",
+    "is_new": true
+  },
+  {
+    "name": "5 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "50 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 50WP",
+    "is_new": true
+  },
+  {
+    "name": "2 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Nosivirus No2 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sâu khoang/khoai lang; sâu xanh da láng/dưa hấu Công ty TNHH Nông Sinh",
+    "is_new": true
+  },
+  {
+    "name": "25 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "95 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 150 SL",
+    "is_new": true
+  },
+  {
+    "name": "18 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 95WP",
+    "is_new": true
+  },
+  {
+    "name": "18 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 95WP",
+    "is_new": true
+  },
+  {
+    "name": "5 GR",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 18 SL, 95WP",
+    "is_new": true
+  },
+  {
+    "name": "18 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 95WP",
+    "is_new": true
+  },
+  {
+    "name": "Sanedan 95 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sâu đục thân/ lúa Công ty TNHH Anh Dẩu",
+    "is_new": true
+  },
+  {
+    "name": "18 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 50SP, 95WP",
+    "is_new": true
+  },
+  {
+    "name": "18 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 95 WP",
+    "is_new": true
+  },
+  {
+    "name": "18 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 95WP",
+    "is_new": true
+  },
+  {
+    "name": "Nematodie GR",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tuyến trùng/ cà chua, hồ tiêu Công ty CP ACE Biochem",
+    "is_new": true
+  },
+  {
+    "name": "Agrilife 100 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "bạc lá, lem lép hạt/lúa; thán thư/xoài; thối nhũn vi",
+    "is_new": true
+  },
+  {
+    "name": "Som 5 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "đạo ôn, khô vằn, bạc lá/ lúa; giả sương mai, mốc xám/",
+    "is_new": true
+  },
+  {
+    "name": "50 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "250 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Global Ec",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "otech",
+    "is_new": true
+  },
+  {
+    "name": "325 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Biocare WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thán thư/sầu riêng Công ty TNHH TM DV SX XNK Đức Thành",
+    "is_new": true
+  },
+  {
+    "name": "Bionite WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "đốm phấn vàng, phấn trắng/ dưa chuột, bí xanh; sương",
+    "is_new": true
+  },
+  {
+    "name": "Serenade SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Miyabi WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "phấn trắng/ ớt chuông, dưa lưới Công ty CP Việt Thắng Group",
+    "is_new": true
+  },
+  {
+    "name": "Hataka WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "đốm vòng/cà chua; phấn trắng/dưa chuột Công ty TNHH B.Helmer",
+    "is_new": true
+  },
+  {
+    "name": "Balusar WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tuyến trùng/cà rốt Công ty CP Nông Nghiệp HP",
+    "is_new": true
+  },
+  {
+    "name": "Sinsmart SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "mốc xám/dâu tây; đốm lá vi khuẩn/cải bắp; loét/cam Sinon Corporation",
+    "is_new": true
+  },
+  {
+    "name": "20 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Benita 250 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Sasa 25 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "bạc lá/lúa Guizhou CUC INC.",
+    "is_new": true
+  },
+  {
+    "name": "Sansai 200 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "bạc lá/lúa Công ty CP Quốc tế Hòa Bình",
+    "is_new": true
+  },
+  {
+    "name": "Xanthomix 20 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "bạc lá/lúa Công ty CP Nicotex",
+    "is_new": true
+  },
+  {
+    "name": "Entry 500 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Mocabi SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sưng rễ, héo vàng/ bắp cải; héo vàng/ cà chua; thối gốc,",
+    "is_new": true
+  },
+  {
+    "name": "5 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 15WP",
+    "is_new": true
+  },
+  {
+    "name": "2 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "8 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "2S Se",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "a & See",
+    "is_new": true
+  },
+  {
+    "name": "75 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 500SC",
+    "is_new": true
+  },
+  {
+    "name": "75 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "75 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Thalonil 75 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sương mai/ dưa hấu, đốm vòng/ cà chua Longfat Global Co., Ltd.",
+    "is_new": true
+  },
+  {
+    "name": "75 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Tisabe 550 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "rỉ sắt/ cà phê; khô vằn/lúa; thán thư/dưa hấu, điều,",
+    "is_new": true
+  },
+  {
+    "name": "218  Citrus oil  MAP Gr",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "een",
+    "is_new": true
+  },
+  {
+    "name": "Map-Jaho 77 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "rỉ sắt/ cà phê; mốc sương/khoai tây Map Pacific Pte Ltd",
+    "is_new": true
+  },
+  {
+    "name": "Cocadama 85 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "chết chậm/hồ tiêu Công ty TNHH Adama Việt Nam",
+    "is_new": true
+  },
+  {
+    "name": "Vidoc 30 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "mốc sương/ khoai tây Công ty CP Thuốc sát trùng",
+    "is_new": true
+  },
+  {
+    "name": "45 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "New Se",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "ason",
+    "is_new": true
+  },
+  {
+    "name": "Phesolcheck 813 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "nấm hồng/cà phê Công ty TNHH World Vision",
+    "is_new": true
+  },
+  {
+    "name": "69 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "58 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "12 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "81 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Rancher 100 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sương mai/ vải Công ty TNHH Alfa (Sài Gòn)",
+    "is_new": true
+  },
+  {
+    "name": "10 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Foscy 72 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "chết cây con/ thuốc lá, chết nhanh/ hồ tiêu Công ty CP Đồng Xanh",
+    "is_new": true
+  },
+  {
+    "name": "Jack M9 72 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "lem lép hạt/ lúa Công ty TNHH ADC",
+    "is_new": true
+  },
+  {
+    "name": "Xanized 72 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "loét sọc mặt cạo/ cao su, chết nhanh/ hồ tiêu Công ty CP Nông nghiệp HP",
+    "is_new": true
+  },
+  {
+    "name": "340 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "2 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "310  Cytosinpeptidemycin Sat 4 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "bạc lá/ lúa; khảm, héo xanh/ thuốc lá; sương mai, héo",
+    "is_new": true
+  },
+  {
+    "name": "Behn Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "yer Agricare Vietnam",
+    "is_new": true
+  },
+  {
+    "name": "300 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "300 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "300 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Super-kostin 300 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "lem lép hạt/ lúa; rỉ sắt/cà phê Công ty CP Việt Thắng Group",
+    "is_new": true
+  },
+  {
+    "name": "Tilfugi 300 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "lem lép hạt, khô vằn, đốm nâu/ lúa; đốm lá/ đậu",
+    "is_new": true
+  },
+  {
+    "name": "New Se",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "ason",
+    "is_new": true
+  },
+  {
+    "name": "Satoshi 72 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "đốm nâu/thanh long Công ty TNHH Master AG",
+    "is_new": true
+  },
+  {
+    "name": "40 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "125 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "240 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Luna Se",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "nsation 500SC đốm vòng/ khoai tây Bayer Vietnam Ltd (BVL)",
+    "is_new": true
+  },
+  {
+    "name": "40 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "New Se",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "ason",
+    "is_new": true
+  },
+  {
+    "name": "Folpan 50 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "khô vằn, đạo ôn/ lúa; thán thư/ xoài; mốc sương/ nho;",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 800 WG",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 80WG",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Anhvinh 50 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "lem lép hạt/ lúa   Công ty TNHH US.Chemical",
+    "is_new": true
+  },
+  {
+    "name": "5 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "250 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "50 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 250SC",
+    "is_new": true
+  },
+  {
+    "name": "430 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "20 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "2 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 430SC",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "43 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 80WP",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "37 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 80 WP",
+    "is_new": true
+  },
+  {
+    "name": "Sancozeb 80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thối quả/ cam, phấn trắng/ dưa chuột Forward International Ltd",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Fortazeb 72 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "loét sọc mặt cạo/ cao su  Forward International Ltd",
+    "is_new": true
+  },
+  {
+    "name": "Ricide 72 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "loét sọc mặt cạo/ cao su, đốm lá/ thuốc lào Công ty CP BVTV I TW",
+    "is_new": true
+  },
+  {
+    "name": "72 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "691  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "fentrifluconazole",
+    "is_new": true
+  },
+  {
+    "name": "692  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "fentrifluconazole 100g/l",
+    "is_new": true
+  },
+  {
+    "name": "693  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "talaxyl",
+    "is_new": true
+  },
+  {
+    "name": "Binhtaxyl 25 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "mốc sương/ khoai tây; đốm lá/ lạc Bailing Agrochemical Co., Ltd",
+    "is_new": true
+  },
+  {
+    "name": "35 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "694  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "talaxyl 15% +",
+    "is_new": true
+  },
+  {
+    "name": "695  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "talaxyl-M",
+    "is_new": true
+  },
+  {
+    "name": "696  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "talaxyl-M 7.5% +",
+    "is_new": true
+  },
+  {
+    "name": "697  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "talaxyl-M 80 g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "698  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tconazole",
+    "is_new": true
+  },
+  {
+    "name": "9 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "699  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tiram Complex",
+    "is_new": true
+  },
+  {
+    "name": "Topride 80 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thán thư/cà phê Công ty CP VT Chem",
+    "is_new": true
+  },
+  {
+    "name": "700  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tiram complex 550 g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "701  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tiram 40% + Prochloraz-",
+    "is_new": true
+  },
+  {
+    "name": "702  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tiram 55% (550g/kg) +",
+    "is_new": true
+  },
+  {
+    "name": "703  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tominostrobin",
+    "is_new": true
+  },
+  {
+    "name": "Ace gr",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "een 8SL đốm sọc vi khuẩn/ lúa Công ty CP ACE Biochem",
+    "is_new": true
+  },
+  {
+    "name": "2 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "8 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 10 WP",
+    "is_new": true
+  },
+  {
+    "name": "2 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "New Se",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "ason",
+    "is_new": true
+  },
+  {
+    "name": "Padave 106 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tuyến trùng/thuốc lá, cà chua Công ty TNHH Công nghệ sạch",
+    "is_new": true
+  },
+  {
+    "name": "741  Paenibacillus polymyza Panda 10 x 108 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "đốm góc cạnh/ dưa chuột; héo xanh vi khuẩn/cà",
+    "is_new": true
+  },
+  {
+    "name": "2 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "250 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Forwaceren 25 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "khô vằn/ lúa, đổ ngã cây con/ khoai tây Forward International Ltd",
+    "is_new": true
+  },
+  {
+    "name": "250 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Monceren 250 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "khô vằn/ lúa, lở cổ rễ/ bông vải, chết ẻo/ lạc Công ty TNHH Kỹ thuật",
+    "is_new": true
+  },
+  {
+    "name": "Moren 25 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "khô vằn/ lúa, chết ẻo cây con/ dưa chuột, lở cổ rễ/",
+    "is_new": true
+  },
+  {
+    "name": "250 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "400 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "490 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Global Ec",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "otech",
+    "is_new": true
+  },
+  {
+    "name": "722 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "840 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Canazole 250 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "lem lép hạt/ lúa, rỉ sắt/ đậu tương           Công ty CP TST Cần Thơ",
+    "is_new": true
+  },
+  {
+    "name": "Fordo 250 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "khô vằn/ lúa Forward International Ltd",
+    "is_new": true
+  },
+  {
+    "name": "25 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "250 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "250 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 250EW",
+    "is_new": true
+  },
+  {
+    "name": "250 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Tiptop 250 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "lem lép hạt/ lúa, rỉ sắt/ cà phê Công ty CP BVTV I TW",
+    "is_new": true
+  },
+  {
+    "name": "525 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "525 SE",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "70 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "TKS-Anti Phytop WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "chết nhanh/ hồ tiêu, thán thư/ chanh Công ty TNHH",
+    "is_new": true
+  },
+  {
+    "name": "Sunfly SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sương mai/cà chua, đốm lá/ hành Công ty TNHH Á Châu",
+    "is_new": true
+  },
+  {
+    "name": "Uprise SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sương mai/cà chua, đốm lá vi khuẩn/ớt, đốm nâu/thanh",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "25 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Tebuzole 250 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "lem lép hạt/lúa Công ty CP Đồng Xanh",
+    "is_new": true
+  },
+  {
+    "name": "250 EW",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Activo 750 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "lem lép hạt/lúa Công ty CP Nông nghiệp HP",
+    "is_new": true
+  },
+  {
+    "name": "Encoleton 250 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thối gốc/ khoai tây, rỉ sắt/ cà phê Công ty TNHH Alfa (Sài Gòn)",
+    "is_new": true
+  },
+  {
+    "name": "Promot Plus WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Promot Plus SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Binhtryzol 75 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "đạo ôn/ lúa Bailing Agrochemical Co., Ltd",
+    "is_new": true
+  },
+  {
+    "name": "Colraf 20 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 75WG đạo ôn/ lúa Công ty TNHH Việt Thắng",
+    "is_new": true
+  },
+  {
+    "name": "75 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "75 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "45 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 75WP, 75WG",
+    "is_new": true
+  },
+  {
+    "name": "5 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 5SL",
+    "is_new": true
+  },
+  {
+    "name": "Duo Xiao Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "isu",
+    "is_new": true
+  },
+  {
+    "name": "Qian Jiang Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "isu",
+    "is_new": true
+  },
+  {
+    "name": "Vali 5 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "khô vằn/lúa; lở cổ rễ/đậu; nấm hồng/cà phê, cao su                 Công ty CP Nông dược HAI",
+    "is_new": true
+  },
+  {
+    "name": "Vamylicin 5 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "khô vằn/ lúa; lở cổ rễ/ bắp cải Công ty TNHH DVTM Witip",
+    "is_new": true
+  },
+  {
+    "name": "Varison 5 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "khô vằn/ lúa Công ty CP Giải pháp",
+    "is_new": true
+  },
+  {
+    "name": "3 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ",  5WP",
+    "is_new": true
+  },
+  {
+    "name": "V-cin 5 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "khô vằn/ lúa, nấm hồng/ cao su Sundat (S) PTe Ltd",
+    "is_new": true
+  },
+  {
+    "name": "72 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 80WG",
+    "is_new": true
+  },
+  {
+    "name": "Aptramax 800 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ngô, mía Công ty CP Nông nghiệp HP",
+    "is_new": true
+  },
+  {
+    "name": "500 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Maizine 80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/  ngô, mía Forward International Ltd",
+    "is_new": true
+  },
+  {
+    "name": "500 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "100 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "32 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "36 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Global Ec",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "otech",
+    "is_new": true
+  },
+  {
+    "name": "30 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Maxima 10 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng Công ty  TNHH – TM ACP",
+    "is_new": true
+  },
+  {
+    "name": "100 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Sipyri 10 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng Công ty TNHH Adama",
+    "is_new": true
+  },
+  {
+    "name": "Somini 10 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng Công ty TNHH TM - DV",
+    "is_new": true
+  },
+  {
+    "name": "Superminee 10 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng Công ty TNHH TM Tân Thành",
+    "is_new": true
+  },
+  {
+    "name": "27 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 60 EC",
+    "is_new": true
+  },
+  {
+    "name": "Butan 60 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa cấy, lúa gieo thẳng                            Công ty CP Lion Agrevo",
+    "is_new": true
+  },
+  {
+    "name": "Butanix 60 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa cấy, lúa gieo thẳng; cỏ/ lạc                           Công ty CP Nicotex",
+    "is_new": true
+  },
+  {
+    "name": "60 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "60 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "600 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Kocin 60 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng, lạc Bailing Agrochemical Co., Ltd",
+    "is_new": true
+  },
+  {
+    "name": "Meco 60 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng, lúa cấy               Công ty CP VTNN Lộc Trời",
+    "is_new": true
+  },
+  {
+    "name": "Saco 600 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng Công ty CP Quốc tế Hòa Bình",
+    "is_new": true
+  },
+  {
+    "name": "Taco 600 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa Công ty TNHH Việt Thắng",
+    "is_new": true
+  },
+  {
+    "name": "60 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "5 GR",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 62EC",
+    "is_new": true
+  },
+  {
+    "name": "27 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "55 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "550 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "55 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Platin 55 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng                         Công ty CP TST Cần Thơ",
+    "is_new": true
+  },
+  {
+    "name": "Crop Sc",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "ience Vietnam",
+    "is_new": true
+  },
+  {
+    "name": "24 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "36 ME",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": ", 48EC",
+    "is_new": true
+  },
+  {
+    "name": "Anstrong 10 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng Công ty CP VTNN Lộc Trời",
+    "is_new": true
+  },
+  {
+    "name": "Vina me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cy 25OD cỏ/lúa gieo thẳng Công ty CP Nông dược",
+    "is_new": true
+  },
+  {
+    "name": "Pymeny 60 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng Công ty TNHH TM và SX",
+    "is_new": true
+  },
+  {
+    "name": "60 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Anti Gr",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "ass 20SL cỏ/cà phê Công ty CP VT Nông nghiệp",
+    "is_new": true
+  },
+  {
+    "name": "Dimosa 373 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/cà phê Sinon Corporation",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "D-ron 80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ mía, thanh long Imaspro Resources Sdn Bhd",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Misaron 80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ mía, dứa Công ty CP Quốc tế Hòa Bình",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "60 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "ADU-Safen 250 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/đậu tương Công ty TNHH ADU Việt Nam",
+    "is_new": true
+  },
+  {
+    "name": "Avansta 150 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ cà phê Imaspro Resources Sdn Bhd",
+    "is_new": true
+  },
+  {
+    "name": "229  Halosulfuron me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl",
+    "is_new": true
+  },
+  {
+    "name": "Vonta 108 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Cadre 240 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ mía, lạc, lúa gieo thẳng BASF Vietnam Co., Ltd.",
+    "is_new": true
+  },
+  {
+    "name": "10 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "750 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "250  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "fenacet",
+    "is_new": true
+  },
+  {
+    "name": "251  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "fenacet 39% +",
+    "is_new": true
+  },
+  {
+    "name": "252  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "fenacet 5g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "253  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tamifop",
+    "is_new": true
+  },
+  {
+    "name": "254  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tazosulfuron",
+    "is_new": true
+  },
+  {
+    "name": "255  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tolachlor                Aqual 960EC cỏ/lạc Công ty TNHH Hóa sinh",
+    "is_new": true
+  },
+  {
+    "name": "720 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "256  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tolachlor 32% +",
+    "is_new": true
+  },
+  {
+    "name": "257  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tolachlor 620g/l +",
+    "is_new": true
+  },
+  {
+    "name": "960 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "260  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tribuzin (min 95%) Sencor 70 WP cỏ/ mía, khoai tây Bayer Vietnam Ltd (BVL)",
+    "is_new": true
+  },
+  {
+    "name": "261  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tribuzin 26% +",
+    "is_new": true
+  },
+  {
+    "name": "262  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tsulfuron-methyl",
+    "is_new": true
+  },
+  {
+    "name": "20 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "20 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Nolaron 20 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa cấy Công ty CP Long Hiệp",
+    "is_new": true
+  },
+  {
+    "name": "20 WG",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "263  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "tsulfuron-methyl 7g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "264  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sotrione (min 97%) ADU-Meso One 150SC cỏ/ngô Công ty TNHH XNK Hóa chất",
+    "is_new": true
+  },
+  {
+    "name": "Margin 150 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ngô Công ty TNHH Alfa (Sài Gòn)",
+    "is_new": true
+  },
+  {
+    "name": "Tik gr",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "ass 15SC cỏ/ ngô, mía Công ty CP XNK Thọ Khang",
+    "is_new": true
+  },
+  {
+    "name": "265  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sotrione 13.5% +",
+    "is_new": true
+  },
+  {
+    "name": "266  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sotrione 75 g/l +",
+    "is_new": true
+  },
+  {
+    "name": "267  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "sotrione 20% +",
+    "is_new": true
+  },
+  {
+    "name": "250 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "25 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "25 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "25 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "250 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Ronstar 25 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa, lạc                              Bayer Vietnam Ltd (BVL)",
+    "is_new": true
+  },
+  {
+    "name": "330 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Pendi 330 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lạc, diệt chồi nách/thuốc lá Công ty TNHH Alfa (Sài gòn)",
+    "is_new": true
+  },
+  {
+    "name": "Vigor 33 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng, đậu tương, ngô, lạc Asiatic Agricultural Industries",
+    "is_new": true
+  },
+  {
+    "name": "300 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "300 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "300 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "320 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "50 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "360 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "60 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "75 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Herrice 10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa cấy, lúa gieo thẳng Công ty CP Đồng Xanh",
+    "is_new": true
+  },
+  {
+    "name": "10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Saathi 10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "25 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "300 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "25 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Farus 25 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ lúa gieo thẳng Bailing Agrochemical Co., Ltd",
+    "is_new": true
+  },
+  {
+    "name": "Cariza 5 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "cỏ/ đậu tương, sắn Công ty CP Nicotex",
+    "is_new": true
+  },
+  {
+    "name": "Crop Sc",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "ience Vietnam",
+    "is_new": true
+  },
+  {
+    "name": "5 EC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "326  Se",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thoxydim",
+    "is_new": true
+  },
+  {
+    "name": "80 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Kelpak SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "kích thích sinh trưởng/ lúa, thanh long, bắp cải,",
+    "is_new": true
+  },
+  {
+    "name": "150 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "100 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "10 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Proger 20 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "kích thích sinh trưởng/ lúa Công ty TNHH TM Thái Nông",
+    "is_new": true
+  },
+  {
+    "name": "15 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "5 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "18 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "1 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Tachigaren 30 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "điều hoà sinh trưởng/ lúa, hoa cúc; héo",
+    "is_new": true
+  },
+  {
+    "name": "39  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "piquat chloride",
+    "is_new": true
+  },
+  {
+    "name": "1 SL",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "15 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "BrightStar 25 SC",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "điều hoà sinh trưởng/ lúa Công ty CP Hợp Trí Summit",
+    "is_new": true
+  },
+  {
+    "name": "Stopgrowth 15 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "kích thích sinh trưởng/ lúa Công ty CP Thanh Điền",
+    "is_new": true
+  },
+  {
+    "name": "Super Cultar Mix 15 WP",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "kích thích sinh trưởng/ lúa Công ty TNHH Ngân Anh",
+    "is_new": true
+  },
+  {
+    "name": "1  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl Eugenol",
+    "is_new": true
+  },
+  {
+    "name": "2  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl Eugenol 75% +",
+    "is_new": true
+  },
+  {
+    "name": "3  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl Eugenol 85% +",
+    "is_new": true
+  },
+  {
+    "name": "4  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl Eugenol 75% +",
+    "is_new": true
+  },
+  {
+    "name": "5  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl Eugenol 90% +",
+    "is_new": true
+  },
+  {
+    "name": "6  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl Eugenol 900g/l +",
+    "is_new": true
+  },
+  {
+    "name": "7  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thyl Eugenol 700g/l +",
+    "is_new": true
+  },
+  {
+    "name": "2  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "taldehyde (min 98.5%) Andolis",
+    "is_new": true
+  },
+  {
+    "name": "DN Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "thaohyde 15GR ốc sên nhỏ/phong lan Công ty TNHH BVTV",
+    "is_new": true
+  },
+  {
+    "name": "3  Me",
+    "active": "(Abamectin-aminomethyl",
+    "company": "",
+    "scope": "taldehyde 145 g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "4  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 4.5% +",
+    "is_new": true
+  },
+  {
+    "name": "5  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 7% + Carbaryl",
+    "is_new": true
+  },
+  {
+    "name": "6  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 10% +",
+    "is_new": true
+  },
+  {
+    "name": "7  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 40% +",
+    "is_new": true
+  },
+  {
+    "name": "8  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 10% +",
+    "is_new": true
+  },
+  {
+    "name": "9  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 10g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "10  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 10g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "11  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 50g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "12  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 6g/kg (1g/kg),",
+    "is_new": true
+  },
+  {
+    "name": "13  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 50g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "14  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 400g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "15  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 300g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "16  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 300g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "17  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 100g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "18  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 8g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "19  Me",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "taldehyde 140g/kg +",
+    "is_new": true
+  },
+  {
+    "name": "250 EC",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": ", 700WP",
+    "is_new": true
+  },
+  {
+    "name": "Catfish 70 WP",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "ốc bươu vàng/ lúa Công ty CP Đồng Xanh",
+    "is_new": true
+  },
+  {
+    "name": "Dioto 250 EC",
+    "active": "Abamectin 5 g/kg",
+    "company": "",
+    "scope": "ốc bươu vàng/ lúa Công ty CP BVTV Sài Gòn",
+    "is_new": true
+  },
+  {
+    "name": "250 WP",
+    "active": "Abamectin 20g/kg",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "150 WP",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": ", 161SB",
+    "is_new": true
+  },
+  {
+    "name": "15 GR",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "50 WP",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": ", 150BR",
+    "is_new": true
+  },
+  {
+    "name": "20 WP",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": "",
+    "is_new": true
+  },
+  {
+    "name": "Saponular 15 GR",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": "ốc bươu vàng/ lúa Công ty TNHH Sitto Việt Nam",
+    "is_new": true
+  },
+  {
+    "name": "Soliti 15 WP",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": "ốc bươu vàng/ lúa Công ty CP Nicotex",
+    "is_new": true
+  },
+  {
+    "name": "13  Me",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": "tarhizium anisopliae",
+    "is_new": true
+  },
+  {
+    "name": "1 Me",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": "talaxyl-M (min 91%) Subdue Maxx®",
+    "is_new": true
+  },
+  {
+    "name": "6  Me",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": "tconazole (min 94%) Provil super 10SL xử lý hạt giống trừ bệnh lúa von/ lúa Công ty TNHH TM Tân Thành",
+    "is_new": true
+  },
+  {
+    "name": "7  Me",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": "talaxyl-M (min 91%) Apron® XL",
+    "is_new": true
+  },
+  {
+    "name": "8  Me",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": "talaxyl (min 95%) Neutral 317 FS xử lý hạt giống trừ bệnh bạch tạng/ ngô Công ty TNHH UPL Việt Nam",
+    "is_new": true
+  },
+  {
+    "name": "9  Me",
+    "active": "780g/kg + Abamectin",
+    "company": "",
+    "scope": "tiram complex 650g/kg +",
+    "is_new": true
+  }
+]

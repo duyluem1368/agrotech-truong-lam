@@ -1,0 +1,4 @@
+pages=388
+chars=692282
+current_catalog=6919
+current_names_found_in_pdf=3628

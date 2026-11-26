@@ -1,0 +1,10 @@
+{
+  "source_pages": 388,
+  "raw_candidates": 5199,
+  "filtered_unique": 4734,
+  "already_in_catalog": 3535,
+  "new_candidates": 1199,
+  "rejected_or_review": 204,
+  "status": "NOT_PUBLISHED",
+  "note": "Names only; active/company/scope still require row/continuation association audit."
+}
