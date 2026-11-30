@@ -73,6 +73,8 @@
 .catalog-photo.product-overview img,.catalog-photo.product-overview.portrait img{width:auto;height:auto;max-width:82%;max-height:88%;padding:0;object-fit:contain;object-position:center;filter:drop-shadow(0 12px 14px rgba(18,48,35,.2))}
 .catalog-photo.product-overview-rhett img{max-width:94%;max-height:90%}
 .catalog-photo.product-overview-imitado img{max-width:72%;max-height:91%;border-radius:5px}
+.catalog-photo.product-overview-compact img{max-width:68%;max-height:78%}
+.modal-product-image img.compact-product-image{max-width:72%;max-height:82%}
 .featured-media.product-overview-rhett>img{width:auto;height:auto;max-width:90%;max-height:430px;object-fit:contain;object-position:center}
 
 @media(max-width:620px){
