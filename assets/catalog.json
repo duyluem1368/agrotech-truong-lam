@@ -202054,5 +202054,21 @@
       }
     ],
     "detail_source": "PDF Danh mục 2026"
+  },
+  {
+    "name": "Vdimex 22.9SC",
+    "active": "Spirodiclofen (min 98%)",
+    "company": "Công ty CP Quốc tế Việt Đức",
+    "url": "",
+    "registered": [
+      {
+        "crop": "hoa hồng",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "detail_source": "PDF 2026 (trang 154)"
   }
 ]
