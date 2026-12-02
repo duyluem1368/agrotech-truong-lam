@@ -202070,5 +202070,50 @@
       }
     ],
     "detail_source": "PDF 2026 (trang 154)"
+  },
+  {
+    "name": "Thiagold 111WP",
+    "active": "Thiamethoxam 111 g/kg",
+    "company": "Công ty Cổ phần Hóa nông Lâm Ngọc",
+    "registered": [
+      {
+        "crop": "ngô",
+        "target": "rệp muội",
+        "dose": "liều lượng theo hướng dẫn trên bao bì",
+        "phi": "7 ngày",
+        "use": "Phun khi rệp mới xuất hiện"
+      }
+    ],
+    "detail_source": "https://danhmuc.thuocbvtv.com/"
+  },
+  {
+    "name": "Thiagold 500SC",
+    "active": "Thiamethoxam 500 g/l",
+    "company": "Công ty Cổ phần Hóa nông Lâm Ngọc",
+    "registered": [
+      {
+        "crop": "sắn",
+        "target": "bọ phấn trắng",
+        "dose": "liều lượng theo hướng dẫn trên bao bì",
+        "phi": "7 ngày",
+        "use": "Phun khi bọ mới xuất hiện"
+      }
+    ],
+    "detail_source": "https://danhmuc.thuocbvtv.com/"
+  },
+  {
+    "name": "Thiagold 680WG",
+    "active": "Thiamethoxam 680 g/kg",
+    "company": "Công ty Cổ phần Hóa nông Lâm Ngọc",
+    "registered": [
+      {
+        "crop": "lạc",
+        "target": "bọ trĩ",
+        "dose": "liều lượng theo hướng dẫn trên bao bì",
+        "phi": "7 ngày",
+        "use": "Phun khi bọ mới xuất hiện"
+      }
+    ],
+    "detail_source": "https://danhmuc.thuocbvtv.com/"
   }
 ]
