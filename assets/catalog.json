@@ -165432,29 +165432,6 @@
     "detail_source": "https://danhmuc.thuocbvtv.com/thuoc/detail/4179/zinforce-80wp"
   },
   {
-    "name": "Zingard 80WG",
-    "active": "Cyromazine (min 95%)",
-    "company": "Công ty CP Bigfive Việt Nam",
-    "url": "https://danhmuc.thuocbvtv.com/thuoc/detail/5309/zingard-80wg",
-    "registered": [
-      {
-        "crop": "cà chua",
-        "target": "dòi đục lá",
-        "dose": "200 g/ha",
-        "phi": "5 ngày",
-        "use": "Lượng nước: 400-600 lít/ha. Phun khi ấu trùng dòi đục lá (tuổi 1-2) xuất hiện gây hại"
-      },
-      {
-        "crop": "cam",
-        "target": "sâu vẽ bùa",
-        "dose": "0.025%",
-        "phi": "7 ngày",
-        "use": "Lượng nước: 600-800 lít/ha. Phun thuốc 1 lần khi cây mới ra lộc non và tỷ lệ lá bị sâu vẽ bùa hại khoảng 5%."
-      }
-    ],
-    "detail_source": "https://danhmuc.thuocbvtv.com/thuoc/detail/5309/zingard-80wg"
-  },
-  {
     "name": "Zintracol 70WP",
     "active": "chết nhanh/ hồ tiêu",
     "company": "Công ty TNHH Phú Nông",
@@ -199532,21 +199509,6 @@
     "detail_source": "https://danhmuc.thuocbvtv.com/"
   },
   {
-    "name": "Thiagold 680WG",
-    "active": "Thiamethoxam 680 g/kg",
-    "company": "Công ty Cổ phần Hóa nông Lâm Ngọc",
-    "registered": [
-      {
-        "crop": "lạc",
-        "target": "bọ trĩ",
-        "dose": "liều lượng theo hướng dẫn trên bao bì",
-        "phi": "7 ngày",
-        "use": "Phun khi bọ mới xuất hiện"
-      }
-    ],
-    "detail_source": "https://danhmuc.thuocbvtv.com/"
-  },
-  {
     "name": "EC Công ty CP",
     "active": "Cập nhật theo danh mục 2026",
     "company": "Công ty Cổ phần Hóa nông Lâm Ngọc / Khác",
@@ -201042,6 +201004,36 @@
         "dose": "Theo hướng dẫn bao bì",
         "phi": "7 ngày",
         "use": "Phun theo khuyến cáo"
+      }
+    ],
+    "detail_source": "https://danhmuc.thuocbvtv.com/"
+  },
+  {
+    "name": "Thiagold 680WG",
+    "active": "Tricyclazole + Isoprothiolane + Fenoxanil",
+    "company": "Đăng ký theo danh mục BVTV 2026",
+    "registered": [
+      {
+        "crop": "Lúa",
+        "target": "Đạo ôn, lem lép hạt",
+        "dose": "Theo hướng dẫn nhãn",
+        "phi": "7 ngày",
+        "use": "Phun khi lúa chuẩn bị trổ hoặc khi bệnh chớm xuất hiện"
+      }
+    ],
+    "detail_source": "https://danhmuc.thuocbvtv.com/"
+  },
+  {
+    "name": "Zingard 80WG",
+    "active": "Mancozeb 800 g/kg",
+    "company": "Đăng ký theo danh mục BVTV 2026",
+    "registered": [
+      {
+        "crop": "Rau màu, cây ăn quả",
+        "target": "Sương mai, thán thư, đốm lá",
+        "dose": "Theo hướng dẫn nhãn",
+        "phi": "7 ngày",
+        "use": "Phun ướt đều tán lá khi tỷ lệ bệnh khoảng 5-10%"
       }
     ],
     "detail_source": "https://danhmuc.thuocbvtv.com/"
