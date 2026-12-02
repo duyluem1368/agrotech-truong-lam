@@ -386,3 +386,7 @@ input,textarea,select,[contenteditable="true"]{-webkit-touch-callout:default;use
     height: 38px;
   }
 }
+
+/* User-supplied product package photos: preserve full pack in the catalog frame. */
+.catalog-photo.product-user-photo { background: #f5f8f5; }
+.catalog-photo.product-user-photo img { width: 100%; height: 100%; object-fit: contain; object-position: center; padding: 8px; filter: none; }
