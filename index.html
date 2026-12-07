@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tra Cứu Nhãn Hiệu Nhóm 05 - Trường Lâm Agrotech</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        .header-bg { background: linear-gradient(135deg, #198754, #157347); color: white; padding: 2.5rem 1rem; border-radius: 0 0 1.5rem 1.5rem; margin-bottom: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .card-custom { border: none; border-radius: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .table-hover tbody tr:hover { background-color: rgba(25, 135, 84, 0.05); }
+        .badge-status { font-size: 0.85rem; padding: 0.4em 0.8em; border-radius: 50rem; }
+    </style>
+</head>
+<body>
+    <div class="header-bg text-center">
+        <h1 class="fw-bold mb-2">TRƯỜNG LÂM AGROTECH</h1>
+        <p class="lead mb-0">Hệ Thống Tra Cứu Nhãn Hiệu & Bảo Hộ - Nhóm 05 (Thuốc Bảo Vệ Thực Vật)</p>
+    </div>
+
+    <div class="container mb-5">
+        <div class="card card-custom p-4 mb-4 bg-white">
+            <div class="row g-3">
+                <div class="col-md-9">
+                    <input type="text" id="searchInput" class="form-control form-control-lg" placeholder="Nhập tên nhãn hiệu, số đơn, số văn bằng hoặc chủ sở hữu (VD: BMC, Agrifarm, Cóc Chúa)...">
+                </div>
+                <div class="col-md-3">
+                    <button id="searchBtn" class="btn btn-success btn-lg w-100 fw-bold">Tra Cứu Ngay</button>
+                </div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mt-3 text-muted small">
+                <span id="totalRecords">Đang tải cơ sở dữ liệu...</span>
+                <span>Dữ liệu chính thức Cục SHTT</span>
+            </div>
+        </div>
+
+        <div class="card card-custom p-4 bg-white">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead class="table-success">
+                        <tr>
+                            <th>STT</th>
+                            <th>Tên Nhãn Hiệu</th>
+                            <th>Số Đơn / Ngày Nộp</th>
+                            <th>Số Văn Bằng / Ngày Cấp</th>
+                            <th>Chủ Sở Hữu</th>
+                            <th>Trạng Thái</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultTableBody">
+                        <tr><td colspan="6" class="text-center py-4 text-muted">Vui lòng nhập từ khóa để tìm kiếm...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div id="pagination" class="d-flex justify-content-center mt-4"></div>
+        </div>
+    </div>
+
+    <footer class="text-center py-4 text-muted small">
+        &copy; 2026 Trường Lâm Agrotech. All rights reserved.
+    </footer>
+
+    <script>
+        let allData = [];
+        let filteredData = [];
+        let currentPage = 1;
+        const pageSize = 20;
+
+        async function loadData() {
+            try {
+                const response = await fetch('database.json');
+                allData = await response.json();
+                document.getElementById('totalRecords').innerText = `Tổng số: ${allData.length.toLocaleString()} bản ghi`;
+                filteredData = allData;
+                renderTable();
+            } catch (e) {
+                document.getElementById('totalRecords').innerText = 'Không thể tải dữ liệu database.json';
+            }
+        }
+
+        function renderTable() {
+            const tbody = document.getElementById('resultTableBody');
+            const start = (currentPage - 1) * pageSize;
+            const end = start + pageSize;
+            const pageData = filteredData.slice(start, end);
+
+            if (pageData.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="6" class="text-center py-4 text-muted">Không tìm thấy kết quả phù hợp.</td></tr>`;
+                document.getElementById('pagination').innerHTML = '';
+                return;
+            }
+
+            let html = '';
+            pageData.forEach((item, index) => {
+                let badgeClass = 'bg-secondary';
+                if (item.status.includes('Cấp bằng')) badgeClass = 'bg-success';
+                else if (item.status.includes('Đang')) badgeClass = 'bg-warning text-dark';
+                else if (item.status.includes('Từ chối') || item.status.includes('Rút')) badgeClass = 'bg-danger';
+
+                html += `<tr>
+                    <td>${start + index + 1}</td>
+                    <td class="fw-bold text-success">${item.trademarks || '---'}</td>
+                    <td><div>${item.app_number || '---'}</div><small class="text-muted">${item.filing_date || ''}</small></td>
+                    <td><div>${item.cert_number || '---'}</div><small class="text-muted">${item.issue_date || ''}</small></td>
+                    <td>${item.owner || '---'}</td>
+                    <td><span class="badge badge-status ${badgeClass}">${item.status || 'Chưa rõ'}</span></td>
+                </tr>`;
+            });
+            tbody.innerHTML = html;
+            renderPagination();
+        }
+
+        function renderPagination() {
+            const totalPages = Math.ceil(filteredData.length / pageSize);
+            const pagination = document.getElementById('pagination');
+            if (totalPages <= 1) {
+                pagination.innerHTML = '';
+                return;
+            }
+
+            let html = '<ul class="pagination mb-0">';
+            html += `<li class="page-item ${currentPage === 1 ? 'disabled' : ''}"><button class="page-link" onclick="changePage(${currentPage - 1})">Trước</button></li>`;
+            
+            let startPage = Math.max(1, currentPage - 2);
+            let endPage = Math.min(totalPages, currentPage + 2);
+            for (let i = startPage; i <= endPage; i++) {
+                html += `<li class="page-item ${i === currentPage ? 'active' : ''}"><button class="page-link" onclick="changePage(${i})">${i}</button></li>`;
+            }
+
+            html += `<li class="page-item ${currentPage === totalPages ? 'disabled' : ''}"><button class="page-link" onclick="changePage(${currentPage + 1})">Sau</button></li>`;
+            html += '</ul>';
+            pagination.innerHTML = html;
+        }
+
+        function changePage(page) {
+            currentPage = page;
+            renderTable();
+            window.scrollTo({ top: 200, behavior: 'smooth' });
+        }
+
+        function handleSearch() {
+            const keyword = document.getElementById('searchInput').value.toLowerCase().trim();
+            if (!keyword) {
+                filteredData = allData;
+            } else {
+                filteredData = allData.filter(item => 
+                    (item.trademarks && item.trademarks.toLowerCase().includes(keyword)) ||
+                    (item.app_number && item.app_number.toLowerCase().includes(keyword)) ||
+                    (item.cert_number && item.cert_number.toLowerCase().includes(keyword)) ||
+                    (item.owner && item.owner.toLowerCase().includes(keyword))
+                );
+            }
+            currentPage = 1;
+            renderTable();
+        }
+
+        document.getElementById('searchBtn').addEventListener('click', handleSearch);
+        document.getElementById('searchInput').addEventListener('keyup', (e) => {
+            if (e.key === 'Enter') handleSearch();
+        });
+
+        loadData();
+    </script>
+</body>
+</html>
