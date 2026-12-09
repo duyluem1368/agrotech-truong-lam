@@ -40,16 +40,20 @@
                 <table class="table table-hover align-middle">
                     <thead class="table-success">
                         <tr>
-                            <th>STT</th>
-                            <th>Tên Nhãn Hiệu</th>
-                            <th>Số Đơn / Ngày Nộp</th>
-                            <th>Số Văn Bằng / Ngày Cấp</th>
-                            <th>Chủ Sở Hữu</th>
-                            <th>Trạng Thái</th>
+                            <th>Mẫu nhãn</th>
+                            <th>Nhãn hiệu</th>
+                            <th>Số đơn</th>
+                            <th>Ngày nộp đơn</th>
+                            <th>Ngày công bố</th>
+                            <th>Chủ đơn / Chủ bằng</th>
+                            <th>Số bằng</th>
+                            <th>Ngày cấp bằng</th>
+                            <th>Nhóm sản phẩm / dịch vụ</th>
+                            <th>Trạng thái</th>
                         </tr>
                     </thead>
                     <tbody id="resultTableBody">
-                        <tr><td colspan="6" class="text-center py-4 text-muted">Vui lòng nhập từ khóa để tìm kiếm...</td></tr>
+                        <tr><td colspan="10" class="text-center py-4 text-muted">Vui lòng nhập từ khóa để tìm kiếm...</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -86,7 +90,7 @@
             const pageData = filteredData.slice(start, end);
 
             if (pageData.length === 0) {
-                tbody.innerHTML = `<tr><td colspan="6" class="text-center py-4 text-muted">Không tìm thấy kết quả phù hợp.</td></tr>`;
+                tbody.innerHTML = `<tr><td colspan="10" class="text-center py-4 text-muted">Không tìm thấy kết quả phù hợp.</td></tr>`;
                 document.getElementById('pagination').innerHTML = '';
                 return;
             }
@@ -99,11 +103,15 @@
                 else if (item.status.includes('Từ chối') || item.status.includes('Rút')) badgeClass = 'bg-danger';
 
                 html += `<tr>
-                    <td>${start + index + 1}</td>
+                    <td>${item.image ? `<img src="${item.image}" alt="Mẫu nhãn" style="max-width:80px;max-height:60px">` : '---'}</td>
                     <td class="fw-bold text-success">${item.trademarks || '---'}</td>
-                    <td><div>${item.app_number || '---'}</div><small class="text-muted">${item.filing_date || ''}</small></td>
-                    <td><div>${item.cert_number || '---'}</div><small class="text-muted">${item.issue_date || ''}</small></td>
+                    <td>${item.app_number || '---'}</td>
+                    <td>${item.filing_date || '---'}</td>
+                    <td>${item.publication_date || '---'}</td>
                     <td>${item.owner || '---'}</td>
+                    <td>${item.cert_number || '---'}</td>
+                    <td>${item.issue_date || '---'}</td>
+                    <td>${item.goods_services || item.nice_class || '---'}</td>
                     <td><span class="badge badge-status ${badgeClass}">${item.status || 'Chưa rõ'}</span></td>
                 </tr>`;
             });
