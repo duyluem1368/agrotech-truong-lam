@@ -45,15 +45,16 @@
                     <thead class="table-success">
                         <tr>
                             <th>STT</th>
-                            <th>Tên Nhãn Hiệu</th>
-                            <th>Số Đơn / Ngày Nộp</th>
-                            <th>Số Văn Bằng / Ngày Cấp</th>
-                            <th>Chủ Sở Hữu</th>
-                            <th>Trạng Thái</th>
+                            <th>Nhãn hiệu</th>
+                            <th>Số đơn / Ngày nộp</th>
+                            <th>Số bằng / Ngày cấp</th>
+                            <th>Chủ đơn / Chủ bằng</th>
+                            <th>Nhóm</th>
+                            <th>Trạng thái</th>
                         </tr>
                     </thead>
                     <tbody id="resultTableBody">
-                        <tr><td colspan="6" class="text-center py-4 text-muted">Vui lòng nhập từ khóa để tìm kiếm...</td></tr>
+                        <tr><td colspan="7" class="text-center py-4 text-muted">Đang tải dữ liệu...</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -83,35 +84,33 @@
             }
         }
 
+        const value = (item, oldKey, newKey) => item[oldKey] || item[newKey] || '';
+        const escapeHtml = (text) => String(text ?? '').replace(/[&<>'"]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
+
         function renderTable() {
             const tbody = document.getElementById('resultTableBody');
             const start = (currentPage - 1) * pageSize;
-            const end = start + pageSize;
-            const pageData = filteredData.slice(start, end);
+            const pageData = filteredData.slice(start, start + pageSize);
 
             if (pageData.length === 0) {
-                tbody.innerHTML = `<tr><td colspan="6" class="text-center py-4 text-muted">Không tìm thấy kết quả phù hợp.</td></tr>`;
+                tbody.innerHTML = `<tr><td colspan="7" class="text-center py-4 text-muted">Không tìm thấy kết quả phù hợp.</td></tr>`;
                 document.getElementById('pagination').innerHTML = '';
                 return;
             }
 
-            let html = '';
-            pageData.forEach((item, index) => {
-                let badgeClass = 'bg-secondary';
-                if (item.status.includes('Cấp bằng')) badgeClass = 'bg-success';
-                else if (item.status.includes('Đang')) badgeClass = 'bg-warning text-dark';
-                else if (item.status.includes('Từ chối') || item.status.includes('Rút')) badgeClass = 'bg-danger';
-
-                html += `<tr>
+            tbody.innerHTML = pageData.map((item, index) => {
+                const status = value(item, 'status', 'tinhTrang') || 'Chưa rõ';
+                const badgeClass = status.includes('Cấp bằng') ? 'bg-success' : (status.includes('Đang') ? 'bg-warning text-dark' : (status.includes('Từ chối') || status.includes('Rút') ? 'bg-danger' : 'bg-secondary'));
+                return `<tr>
                     <td>${start + index + 1}</td>
-                    <td class="fw-bold text-success">${item.trademarks || '---'}</td>
-                    <td><div>${item.app_number || '---'}</div><small class="text-muted">${item.filing_date || ''}</small></td>
-                    <td><div>${item.cert_number || '---'}</div><small class="text-muted">${item.issue_date || ''}</small></td>
-                    <td>${item.owner || '---'}</td>
-                    <td><span class="badge badge-status ${badgeClass}">${item.status || 'Chưa rõ'}</span></td>
+                    <td class="fw-bold text-success">${escapeHtml(value(item, 'trademarks', 'tenNhanHieu') || '---')}</td>
+                    <td><div>${escapeHtml(value(item, 'app_number', 'soDon') || '---')}</div><small class="text-muted">${escapeHtml(value(item, 'filing_date', 'ngayNopDon'))}</small></td>
+                    <td><div>${escapeHtml(value(item, 'cert_number', 'soVanBang') || '---')}</div><small class="text-muted">${escapeHtml(value(item, 'issue_date', 'ngayCap'))}</small></td>
+                    <td>${escapeHtml(value(item, 'owner', 'chuSoHuu') || '---')}</td>
+                    <td>${escapeHtml(value(item, 'nice_class', 'nhomNice') || '---')}</td>
+                    <td><span class="badge badge-status ${badgeClass}">${escapeHtml(status)}</span></td>
                 </tr>`;
-            });
-            tbody.innerHTML = html;
+            }).join('');
             renderPagination();
         }
 
@@ -149,10 +148,8 @@
                 filteredData = allData;
             } else {
                 filteredData = allData.filter(item => 
-                    (item.trademarks && item.trademarks.toLowerCase().includes(keyword)) ||
-                    (item.app_number && item.app_number.toLowerCase().includes(keyword)) ||
-                    (item.cert_number && item.cert_number.toLowerCase().includes(keyword)) ||
-                    (item.owner && item.owner.toLowerCase().includes(keyword))
+                    [value(item, 'trademarks', 'tenNhanHieu'), value(item, 'app_number', 'soDon'), value(item, 'cert_number', 'soVanBang'), value(item, 'owner', 'chuSoHuu')]
+                      .some(field => String(field).toLowerCase().includes(keyword))
                 );
             }
             currentPage = 1;
