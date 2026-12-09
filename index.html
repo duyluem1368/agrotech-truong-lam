@@ -1,174 +1,223 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tra Cứu Nhãn Hiệu Nhóm 05 - Trường Lâm Agrotech</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <style>
-        body { background-color: #f8f9fa; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-        .header-bg { background: linear-gradient(135deg, #198754, #157347); color: white; padding: 2.5rem 1rem; border-radius: 0 0 1.5rem 1.5rem; margin-bottom: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
-        .card-custom { border: none; border-radius: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
-        .table-hover tbody tr:hover { background-color: rgba(25, 135, 84, 0.05); }
-        .badge-status { font-size: 0.85rem; padding: 0.4em 0.8em; border-radius: 50rem; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#064b36">
+  <meta name="description" content="Agrotech Trường Lâm - Giải pháp bảo vệ cây trồng, đồng hành cùng nhà nông.">
+  <title>Agrotech Trường Lâm | Giải pháp bảo vệ cây trồng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261003-motto-mobile">
+  <link rel="stylesheet" href="catalog.css">
+  <link rel="stylesheet" href="enhancements.css?v=20261003-motto-mobile">
 </head>
 <body>
-    <div class="header-bg text-center">
-        <h1 class="fw-bold mb-2">TRƯỜNG LÂM AGROTECH</h1>
-        <p class="lead mb-0">Hệ Thống Tra Cứu Nhãn Hiệu & Bảo Hộ - Nhóm 05 (Thuốc Bảo Vệ Thực Vật)</p>
+  <div class="topbar">Tư vấn kỹ thuật tận tâm · Đồng hành cùng mùa vụ bội thu</div>
+  <header class="site-header" id="top">
+    <a class="brand animated-logo" href="#top" aria-label="Agrotech Trường Lâm - Trang chủ">
+      <img src="assets/logo-agrotech-truong-lam-transparent-v2.png" alt="Logo Công ty TNHH Agrotech Trường Lâm">
+      <span class="logo-stars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </a>
+    <div class="header-motto" aria-label="Thông điệp của Agrotech Trường Lâm">
+      <span class="motto-mark" aria-hidden="true">“</span>
+      <div class="motto-copy">
+        <strong id="mottoText">Vững cây hôm nay — Bội thu ngày mai</strong>
+        <small>AGROTECH TRƯỜNG LÂM</small>
+      </div>
     </div>
+    <button class="nav-toggle" aria-label="Mở menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#san-pham">Sản phẩm</a>
+      <a href="#tin-tuc">Tin dự báo</a>
+      <a href="#tu-van">Tư vấn kỹ thuật</a>
+      <a href="#an-toan">Sử dụng an toàn</a>
+    </nav>
+    <a class="header-call" href="tel:0388051282"><span>Hotline tư vấn</span><strong>0388 051 282</strong></a>
+  </header>
 
-    <div class="container mb-5">
-        <div class="card card-custom p-4 mb-4 bg-white">
-            <div class="row g-3">
-                <div class="col-md-9">
-                    <input type="text" id="searchInput" class="form-control form-control-lg" placeholder="Nhập tên nhãn hiệu, số đơn, số văn bằng hoặc chủ sở hữu (VD: BMC, Agrifarm, Cóc Chúa)...">
-                </div>
-                <div class="col-md-3">
-                    <button id="searchBtn" class="btn btn-success btn-lg w-100 fw-bold">Tra Cứu Ngay</button>
-                </div>
-            </div>
-            <div class="d-flex justify-content-between align-items-center mt-3 text-muted small">
-                <span id="totalRecords">Đang tải cơ sở dữ liệu...</span>
-                <span>Dữ liệu chính thức Cục SHTT</span>
-            </div>
+  <main>
+    <section class="hero">
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> Giải pháp nông nghiệp hiện đại</p>
+        <h1>Bảo vệ mùa màng.<br><em>Vững vàng năng suất.</em></h1>
+        <p class="hero-copy">Agrotech Trường Lâm mang đến giải pháp bảo vệ thực vật chất lượng, đồng hành cùng nhà nông kiến tạo những mùa vụ hiệu quả và bền vững.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#san-pham">Khám phá sản phẩm <span>→</span></a>
+          <a class="btn btn-ghost" href="tel:0388051282">Gọi chuyên viên</a>
         </div>
+        <div class="trust-row">
+          <div><strong>Hiệu lực</strong><span>Đúng mục tiêu</span></div>
+          <div><strong>Đồng hành</strong><span>Tư vấn tận tâm</span></div>
+          <div><strong>An toàn</strong><span>Tuân thủ nhãn thuốc</span></div>
+        </div>
+      </div>
+    </section>
 
-        <div class="card card-custom p-4 bg-white">
-            <div class="table-responsive">
-                <table class="table table-hover align-middle">
-                    <thead class="table-success">
-                        <tr>
-                            <th>Mẫu nhãn</th>
-                            <th>Nhãn hiệu</th>
-                            <th>Số đơn</th>
-                            <th>Ngày nộp đơn</th>
-                            <th>Ngày công bố</th>
-                            <th>Chủ đơn / Chủ bằng</th>
-                            <th>Số bằng</th>
-                            <th>Ngày cấp bằng</th>
-                            <th>Nhóm sản phẩm / dịch vụ</th>
-                            <th>Trạng thái</th>
-                        </tr>
-                    </thead>
-                    <tbody id="resultTableBody">
-                        <tr><td colspan="10" class="text-center py-4 text-muted">Vui lòng nhập từ khóa để tìm kiếm...</td></tr>
-                    </tbody>
-                </table>
-            </div>
-            <div id="pagination" class="d-flex justify-content-center mt-4"></div>
+    <section class="science-strip" aria-label="Khoa học bảo vệ cây trồng">
+      <div><strong>01</strong><span>Nhận diện<br>sâu bệnh</span></div>
+      <div><strong>02</strong><span>Đối chiếu<br>hoạt chất</span></div>
+      <div><strong>03</strong><span>Đúng cây trồng<br>đúng mục tiêu</span></div>
+      <p>Giải pháp được lựa chọn trên cơ sở khoa học, thông tin nhãn và điều kiện đồng ruộng thực tế.</p>
+    </section>
+
+    <section class="intro section" id="gioi-thieu">
+      <div class="section-kicker">Về chúng tôi</div>
+      <div class="intro-grid">
+        <h2>Kiến tạo giá trị<br>cho <em>nông nghiệp Việt</em></h2>
+        <div>
+          <p class="lead">Công ty TNHH Agrotech Trường Lâm lựa chọn và phân phối các giải pháp bảo vệ cây trồng phù hợp với điều kiện canh tác thực tế.</p>
+          <p>Chúng tôi đặt hiệu quả mùa vụ, hướng dẫn minh bạch và sử dụng thuốc có trách nhiệm làm nền tảng trong mọi hoạt động tư vấn.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="products section" id="san-pham">
+      <div class="section-heading">
+        <div><div class="section-kicker">Danh mục chọn lọc</div><h2>Sản phẩm nổi bật</h2></div>
+        <p>Thông tin được trình bày theo nội dung nhãn sản phẩm. Luôn đọc kỹ nhãn trước khi sử dụng.</p>
+      </div>
+      <div class="featured-slider reveal" aria-label="Bốn sản phẩm nổi bật">
+        <div class="featured-track">
+          <article class="featured-slide is-active featured-crop-corn" data-featured="Sharking 25SC">
+            <div class="featured-media"><img src="assets/sharking-25sc-cutout-v2.png" alt="Sharking 25SC đã tách nền, hiển thị trọn mặt trước và mặt sau"><span>Phối hợp 2 cơ chế</span></div>
+            <div class="featured-copy"><div class="product-topline"><span>Thuốc trừ sâu</span><span class="status">● Đang phân phối</span></div><h3>Sharking <b>25SC</b></h3><p class="tagline">Hiệu quả với sâu miệng nhai</p><p>Chlorantraniliprole 15% + Chlorfenapyr 10% kết hợp tác động cơ và chuyển hóa năng lượng, ưu tiên kiểm soát sâu keo và nhóm sâu ăn lá.</p><div class="featured-priority"><small>Ưu tiên hữu hiệu</small><strong>01 Sâu keo mùa thu</strong><span>02 Sâu ăn lá · 03 Sâu non bộ cánh vảy</span></div><button class="btn btn-dark featured-detail">Phân tích hoạt chất <span>↗</span></button></div>
+          </article>
+          <article class="featured-slide featured-crop-rice" data-featured="Pitako USA 18.5SC">
+            <div class="featured-media"><img src="assets/pitako-usa-18-5sc-cutout-v2.png" alt="Pitako USA 18.5SC đã tách nền, hiển thị trọn mặt trước và mặt sau"><span>Nhóm IRAC 28</span></div>
+            <div class="featured-copy"><div class="product-topline"><span>Thuốc trừ sâu</span><span class="status">● Đang phân phối</span></div><h3>Pitako USA <b>18.5SC</b></h3><p class="tagline">Chuyên biệt sâu non bộ cánh vảy</p><p>Chlorantraniliprole kích hoạt thụ thể Ryanodine, làm côn trùng ngừng ăn nhanh và mất khả năng vận động.</p><div class="featured-priority"><small>Ưu tiên hữu hiệu</small><strong>01 Sâu keo mùa thu</strong><span>02 Sâu cuốn lá · 03 Sâu đục thân</span></div><button class="btn btn-dark featured-detail">Phân tích hoạt chất <span>↗</span></button></div>
+          </article>
+          <article class="featured-slide featured-crop-flower" data-featured="Rhett 60WG">
+            <div class="featured-media product-overview product-overview-rhett"><img src="assets/rhett-60wg-mockup-v1.png" alt="Toàn cảnh bao bì thuốc trừ bệnh Rhett 60WG"><span>FRAC M03 + 11</span></div>
+            <div class="featured-copy"><div class="product-topline"><span>Thuốc trừ bệnh</span><span class="status">● Đang phân phối</span></div><h3>Rhett <b>60WG</b></h3><p class="tagline">Tiếp xúc đa điểm kết hợp nội hấp</p><p>Metiram 55% + Pyraclostrobin 5% phối hợp lớp bảo vệ đa điểm bên ngoài với tác động ức chế hô hấp của nấm bệnh.</p><div class="featured-priority"><small>Ưu tiên hữu hiệu</small><strong>01 Rỉ sắt trên hoa cúc</strong><span>02 Bệnh nấm giai đoạn sớm · 03 Bảo vệ lá</span></div><button class="btn btn-dark featured-detail">Phân tích hoạt chất <span>↗</span></button></div>
+          </article>
+          <article class="featured-slide featured-crop-rice featured-techtimex" data-featured="Techtimex 50WG">
+            <div class="featured-media"><img src="assets/techtimex-50wg-photo-v2.jpg" alt="Mặt trước và mặt sau bao bì thuốc trừ sâu Techtimex 50WG"><span>IRAC 6 + sinh học</span></div>
+            <div class="featured-copy"><div class="product-topline"><span>Thuốc trừ sâu</span><span class="status">● Đang phân phối</span></div><h3>Techtimex <b>50WG</b></h3><p class="tagline">Tác động kép, chuyên sâu cuốn lá</p><p>Emamectin benzoate 49 g/kg + Matrine 1 g/kg phối hợp tác động thần kinh và hoạt chất nguồn gốc thảo mộc, giúp sâu nhanh ngừng ăn.</p><div class="featured-priority"><small>Đối tượng đăng ký</small><strong>01 Sâu cuốn lá trên lúa</strong><span>Liều 100–150 g/ha · Phun khi sâu tuổi 1–2 · Cách ly 7 ngày</span></div><button class="btn btn-dark featured-detail">Phân tích hoạt chất <span>↗</span></button></div>
+          </article>
+        </div>
+        <div class="slider-controls"><button class="slider-prev" aria-label="Sản phẩm trước">←</button><div class="slider-dots"><button class="active" aria-label="Sharking"></button><button aria-label="Pitako USA"></button><button aria-label="Rhett"></button><button aria-label="Techtimex"></button></div><button class="slider-next" aria-label="Sản phẩm sau">→</button></div>
+      </div>
+      <div class="catalog-title">
+        <div><span>11</span><p>Giải pháp<br>chuyên biệt</p></div>
+        <h3>Danh mục sản phẩm</h3>
+        <div class="catalog-filters" aria-label="Lọc sản phẩm"><button class="active" data-filter="all">Tất cả</button><button data-filter="insecticide">Thuốc trừ sâu</button><button data-filter="fungicide">Thuốc trừ bệnh</button></div>
+      </div>
+      <div class="catalog-grid">
+        <article class="catalog-card reveal" data-category="insecticide"><div class="catalog-photo"><img src="assets/cetamiusavb-35wg.jpg" alt="Thuốc trừ sâu Cetamiusavb 35WG"><span>Trừ sâu</span></div><div class="catalog-body"><small>Hai hoạt chất · Tác động kép</small><h3>Cetamiusavb 35WG</h3><p><b>Acetamiprid 15% + Flonicamid 20%</b><br>Đăng ký trừ bọ trĩ trên hoa cúc. Liều lượng 0,4 kg/ha; cách ly 7 ngày.</p><div><span>Gói 22 g</span><a href="tel:0388051282">Tư vấn →</a></div></div></article>
+        <article class="catalog-card reveal" data-category="insecticide"><div class="catalog-photo"><img src="assets/sharking-25sc.jpg" alt="Thuốc trừ sâu Sharking 25SC"><span>Trừ sâu</span></div><div class="catalog-body"><small>Kiểm soát phổ rộng</small><h3>Sharking 25SC</h3><p><b>Chlorantraniliprole 15% + Chlorfenapyr 10%</b><br>Đăng ký trừ sâu keo trên ngô. Liều 0,25 lít/ha; cách ly 7 ngày.</p><div><span>Gói 25 ml</span><a href="tel:0388051282">Tư vấn →</a></div></div></article>
+        <article class="catalog-card reveal" data-category="insecticide"><div class="catalog-photo"><img src="assets/sv-stellar-30sc.jpg" alt="Thuốc trừ sâu SV-Stellar 30SC"><span>Trừ sâu</span></div><div class="catalog-body"><small>Hoạt chất thế hệ mới</small><h3>SV-Stellar 30SC</h3><p><b>Clothianidin 30% w/w</b><br>Tác động lên hệ thần kinh côn trùng, hiệu lực với nhóm côn trùng chích hút.</p><div><span>Dạng chai</span><a href="tel:0388051282">Tư vấn →</a></div></div></article>
+        <article class="catalog-card reveal" data-category="fungicide"><div class="catalog-photo"><img src="assets/unizeb-m45-80wp.jpg" alt="Thuốc trừ bệnh Unizeb M-45 80WP"><span>Trừ bệnh</span></div><div class="catalog-body"><small>Bảo vệ đa điểm</small><h3>Unizeb M-45 80WP</h3><p><b>Mancozeb 80% w/w</b><br>Đăng ký trừ thán thư trên thanh long. Liều 0,63%; lượng nước 600–800 lít/ha.</p><div><span>Gói 1 kg</span><a href="tel:0388051282">Tư vấn →</a></div></div></article>
+        <article class="catalog-card reveal" data-category="insecticide"><div class="catalog-photo portrait product-overview product-overview-imitado"><img src="assets/mitado-350sc.jpg" alt="Toàn cảnh chai thuốc trừ sâu IMITADO 350SC"><span>Trừ sâu</span></div><div class="catalog-body"><small>Lưu dẫn mạnh</small><h3>IMITADO 350SC</h3><p><b>Imidacloprid 350 g/L</b><br>Giải pháp kiểm soát nhóm côn trùng chích hút. Sử dụng theo đúng hướng dẫn trên nhãn.</p><div><span>Chai 240 ml</span><a href="tel:0388051282">Tư vấn →</a></div></div></article>
+        <article class="catalog-card reveal" data-category="insecticide"><div class="catalog-photo portrait"><img src="assets/tuktuk-20sc.jpg" alt="Thuốc trừ sâu TukTuk 20SC"><span>Trừ sâu</span></div><div class="catalog-body"><small>Hỗn hợp hoạt chất</small><h3>TukTuk 20SC</h3><p><b>Lambda-cyhalothrin + Thiamethoxam</b><br>Sản phẩm trừ sâu dạng chai. Liên hệ chuyên viên để được tư vấn theo nhãn.</p><div><span>Dạng chai</span><a href="tel:0388051282">Tư vấn →</a></div></div></article>
+        <article class="catalog-card reveal" data-category="fungicide"><div class="catalog-photo"><img src="assets/nofada-822wp-mockup-v2.png" alt="Mockup thuốc trừ bệnh Nofada 822WP"><span>Trừ bệnh</span></div><div class="catalog-body"><small>Lưu dẫn hai chiều</small><h3>Nofada 822WP</h3><p><b>Tricyclazole 440 + Isoprothiolane 350 + Hexaconazole 32 g/kg</b><br>Đăng ký trừ đạo ôn trên lúa; cách ly 14 ngày.</p><div><span>Gói 18 g</span><a href="tel:0388051282">Tư vấn →</a></div></div></article>
+        <article class="catalog-card reveal" data-category="fungicide"><div class="catalog-photo"><img src="assets/masterone-26sc-mockup-v2.png" alt="Mockup thuốc trừ bệnh Masterone 26SC"><span>Trừ bệnh</span></div><div class="catalog-body"><small>Lưu dẫn hai chiều</small><h3>Masterone 26SC</h3><p><b>Fenoxanil 20% + Kresoxim-methyl 6%</b><br>Đăng ký trừ thán thư trên cà phê. Liều 0,25%; cách ly 10 ngày.</p><div><span>Gói 28 ml</span><a href="tel:0388051282">Tư vấn →</a></div></div></article>
+        <article class="catalog-card reveal" data-category="fungicide"><div class="catalog-photo product-overview product-overview-rhett"><img src="assets/rhett-60wg-mockup-v1.png" alt="Toàn cảnh bao bì thuốc trừ bệnh Rhett 60WG"><span>Trừ bệnh</span></div><div class="catalog-body"><small>Tiếp xúc + nội hấp</small><h3>Rhett 60WG</h3><p><b>Metiram 55% + Pyraclostrobin 5%</b><br>Đăng ký trừ rỉ sắt trên hoa cúc. Liều 1,3 kg/ha; cách ly 7 ngày.</p><div><span>Gói 45 g</span><a href="tel:0388051282">Tư vấn →</a></div></div></article>
+        <article class="catalog-card reveal" data-category="insecticide"><div class="catalog-photo product-cutout product-photo-pair"><img src="assets/matsu-power-12sc-photo-v2.jpg" alt="Mặt trước và mặt sau sản phẩm Matsu Power 12SC"><span>Trừ sâu</span></div><div class="catalog-body"><small>Tiếp xúc · Vị độc · Kéo dài</small><h3>Matsu Power 12SC</h3><p><b>Chlorfenapyr 9,5% + Lufenuron 2,5%</b><br>Đăng ký trừ sâu keo mùa thu trên ngô. Liều 0,4 lít/ha; cách ly 14 ngày.</p><div><span>Gói 30 ml</span><a href="tel:0388051282">Tư vấn →</a></div></div></article>
+        <article class="catalog-card reveal" data-category="insecticide"><div class="catalog-photo product-cutout product-photo-pair"><img src="assets/techtimex-50wg-photo-v2.jpg" alt="Mặt trước và mặt sau sản phẩm Techtimex 50WG"><span>Trừ sâu</span></div><div class="catalog-body"><small>Hai hoạt chất · Tác động kép</small><h3>Techtimex 50WG</h3><p><b>Emamectin benzoate 49 g/kg + Matrine 1 g/kg</b><br>Đăng ký trừ sâu cuốn lá trên lúa. Liều 100–150 g/ha; cách ly 7 ngày.</p><div><span>Gói 100 g</span><a href="tel:0388051282">Tư vấn →</a></div></div></article>
+      </div>
+      <div class="pest-library reveal">
+        <div class="pest-library-head"><div><div class="section-kicker">Thư viện nhận diện</div><h3>Sâu bệnh hại chính theo cây trồng</h3></div><p>Chọn nhóm cây để xem nhanh các đối tượng thường gặp. Hình ảnh dùng để tham khảo nhận diện; chẩn đoán thực tế cần kết hợp triệu chứng, thời tiết và lịch sử canh tác.</p></div>
+        <div class="crop-tabs"><button class="active" data-crop="rice">Lúa</button><button data-crop="tea">Chè</button><button data-crop="lychee">Vải</button><button data-crop="cucumber">Dưa chuột</button><button data-crop="durian">Sầu riêng</button><button data-crop="citrus">Cam, quýt</button><button data-crop="coffee">Cà phê</button></div>
+        <div class="pest-library-grid" id="pestLibraryGrid"></div>
+      </div>
+    </section>
+
+    <section class="news-section section" id="tin-tuc">
+      <div class="section-heading">
+        <div><div class="section-kicker">Cập nhật đồng ruộng</div><h2>Tin dự báo sâu bệnh mới nhất</h2></div>
+        <p>Tổng hợp tự động hằng ngày từ các nguồn công khai. Mỗi bản tin có phạm vi địa phương và thời điểm riêng; hãy đối chiếu thông báo tại nơi sản xuất.</p>
+      </div>
+      <div class="news-status"><span class="live-dot"></span><strong>Cập nhật tự động</strong><span id="newsUpdated">Đang tải dữ liệu…</span></div>
+      <div class="news-grid" id="newsGrid" aria-live="polite"></div>
+      <div class="news-note"><strong>Lưu ý:</strong> Dự báo là tín hiệu để tăng cường thăm đồng, không phải chỉ định phun thuốc. Chỉ xử lý khi nhận diện đúng đối tượng, đạt ngưỡng phòng trừ và có sản phẩm đăng ký trên nhãn.</div>
+    </section>
+
+    <section class="advice section" id="tu-van">
+      <div class="advice-copy reveal">
+        <div class="section-kicker light">Tư vấn kỹ thuật</div>
+        <h2>Dùng đúng thuốc.<br>Đúng lúc. Đúng cách.</h2>
+        <p>Mô tả cây trồng và tình trạng sâu bệnh, đội ngũ Agrotech Trường Lâm sẽ hỗ trợ đối chiếu nhãn và tư vấn giải pháp phù hợp.</p>
+        <a class="btn btn-white" href="tel:0388051282">Gọi 0388 051 282</a>
+      </div>
+      <form class="consult-form reveal" id="consultForm">
+        <h3>Đăng ký nhận tư vấn</h3>
+        <label>Họ và tên<input type="text" name="name" placeholder="Nhập họ tên" required></label>
+        <label>Số điện thoại<input type="tel" name="phone" placeholder="Ví dụ: 09xx xxx xxx" required></label>
+        <label>Cây trồng / tình trạng<textarea name="issue" rows="3" placeholder="Ví dụ: Ngô xuất hiện sâu ăn lá..."></textarea></label>
+        <button class="btn btn-accent" type="submit">Gửi nội dung qua Zalo <span>→</span></button>
+        <p class="form-note">Sau khi bấm, Zalo của Agrotech Trường Lâm sẽ mở với nội dung đã điền để Sếp gửi trực tiếp.</p>
+      </form>
+    </section>
+
+    <section class="safety section" id="an-toan">
+      <div class="section-heading"><div><div class="section-kicker">Canh tác có trách nhiệm</div><h2>Nguyên tắc sử dụng an toàn</h2></div></div>
+      <div class="safety-grid">
+        <div><span>01</span><h3>Đúng nhãn</h3><p>Chỉ sử dụng cho cây trồng, đối tượng và liều lượng được ghi trên nhãn.</p></div>
+        <div><span>02</span><h3>Đủ bảo hộ</h3><p>Mang đồ bảo hộ, tránh hít, nuốt hoặc để thuốc tiếp xúc trực tiếp với da và mắt.</p></div>
+        <div><span>03</span><h3>Đúng thời điểm</h3><p>Phun khi sâu tuổi nhỏ mới xuất hiện; tuân thủ thời gian cách ly 7 ngày.</p></div>
+        <div><span>04</span><h3>Bảo vệ môi trường</h3><p>Không đổ thuốc thừa xuống nguồn nước; thu gom và xử lý bao bì đúng quy định.</p></div>
+      </div>
+      <div class="warning"><strong>⚠ Lưu ý:</strong> Thuốc bảo vệ thực vật có thể gây hại nếu sử dụng sai. Nội dung trên website mang tính giới thiệu; hướng dẫn trên nhãn sản phẩm là căn cứ ưu tiên.</div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><div class="footer-logo-panel animated-logo"><img src="assets/logo-agrotech-truong-lam-transparent-v2.png" alt="Agrotech Trường Lâm"></div><p>Giải pháp thiết thực cho mùa vụ bền vững.</p><div class="visitor-counter" title="Bộ đếm lượt tải trang, bắt đầu ghi nhận từ ngày 02/10/2026"><img src="https://visitor-badge.laobi.icu/badge?page_id=agrotechtruonglam.com.vn&amp;left_text=L%C6%B0%E1%BB%A3t%20truy%20c%E1%BA%ADp&amp;v=2" alt="Tổng số lượt truy cập website" referrerpolicy="no-referrer"><small>Ghi nhận từ 02/10/2026</small></div></div>
+    <div class="footer-contact"><h4>Thông tin doanh nghiệp</h4><p><strong>Công ty TNHH Agrotech Trường Lâm</strong></p><p>Mã số thuế: 0111231570</p><p>Nhà số 3, Ngách 158/193 Phố Ngọc Hà, Phường Ngọc Hà, TP Hà Nội, Việt Nam</p><a href="tel:0388051282">Hotline/Zalo: 0388 051 282</a></div>
+    <div><h4>Điều hướng</h4><a href="#gioi-thieu">Giới thiệu</a><a href="#san-pham">Sản phẩm</a><a href="#tin-tuc">Tin dự báo</a><a href="#an-toan">Sử dụng an toàn</a></div>
+    <div class="copyright">© 2026 Agrotech Trường Lâm. All rights reserved. · Nhạc: “A Kind of Hope” — Scott Buckley (CC BY 4.0)</div>
+  </footer>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="assets/audio/a-kind-of-hope.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Bật nhạc nền" aria-pressed="false">
+    <span class="music-icon">♪</span><span class="music-label">Bật nhạc</span>
+  </button>
+  <a class="floating-phone" href="tel:0388051282" aria-label="Gọi hotline"><span>☎</span><b>0388 051 282</b></a>
+
+  <dialog id="productModal" class="product-modal">
+    <button class="modal-close" aria-label="Đóng">×</button>
+    <div class="modal-product-layout">
+      <div class="modal-product-image"><img id="modalProductImage" src="assets/pitako-usa-18-5sc.jpg" alt=""></div>
+      <div>
+        <p class="eyebrow">Thông tin sản phẩm</p><h2 id="modalProductName">Pitako USA 18.5SC</h2>
+        <p class="modal-active" id="modalActive">Chlorantraniliprole 18,5% w/w</p>
+        <div class="mode-analysis"><small>Cơ chế tác động</small><strong id="modalMechanism"></strong><p id="modalAnalysis"></p></div>
+        <h3>Đối tượng ưu tiên theo mức độ hữu hiệu</h3>
+        <p class="target-hint">Chạm vào từng đối tượng để xem hình ảnh minh họa</p>
+        <div class="target-chips" id="modalTargets"></div>
+        <p id="modalNote"></p>
+      </div>
     </div>
-
-    <footer class="text-center py-4 text-muted small">
-        &copy; 2026 Trường Lâm Agrotech. All rights reserved.
-    </footer>
-
-    <script>
-        let allData = [];
-        let filteredData = [];
-        let currentPage = 1;
-        const pageSize = 20;
-
-        async function loadData() {
-            try {
-                const response = await fetch('database.json');
-                allData = await response.json();
-                document.getElementById('totalRecords').innerText = `Tổng số: ${allData.length.toLocaleString()} bản ghi`;
-                filteredData = allData;
-                renderTable();
-            } catch (e) {
-                document.getElementById('totalRecords').innerText = 'Không thể tải dữ liệu database.json';
-            }
-        }
-
-        function renderTable() {
-            const tbody = document.getElementById('resultTableBody');
-            const start = (currentPage - 1) * pageSize;
-            const end = start + pageSize;
-            const pageData = filteredData.slice(start, end);
-
-            if (pageData.length === 0) {
-                tbody.innerHTML = `<tr><td colspan="10" class="text-center py-4 text-muted">Không tìm thấy kết quả phù hợp.</td></tr>`;
-                document.getElementById('pagination').innerHTML = '';
-                return;
-            }
-
-            let html = '';
-            pageData.forEach((item, index) => {
-                let badgeClass = 'bg-secondary';
-                if (item.status.includes('Cấp bằng')) badgeClass = 'bg-success';
-                else if (item.status.includes('Đang')) badgeClass = 'bg-warning text-dark';
-                else if (item.status.includes('Từ chối') || item.status.includes('Rút')) badgeClass = 'bg-danger';
-
-                html += `<tr>
-                    <td>${item.image ? `<img src="${item.image}" alt="Mẫu nhãn" style="max-width:80px;max-height:60px">` : '---'}</td>
-                    <td class="fw-bold text-success">${item.trademarks || '---'}</td>
-                    <td>${item.app_number || '---'}</td>
-                    <td>${item.filing_date || '---'}</td>
-                    <td>${item.publication_date || '---'}</td>
-                    <td>${item.owner || '---'}</td>
-                    <td>${item.cert_number || '---'}</td>
-                    <td>${item.issue_date || '---'}</td>
-                    <td>${item.goods_services || item.nice_class || '---'}</td>
-                    <td><span class="badge badge-status ${badgeClass}">${item.status || 'Chưa rõ'}</span></td>
-                </tr>`;
-            });
-            tbody.innerHTML = html;
-            renderPagination();
-        }
-
-        function renderPagination() {
-            const totalPages = Math.ceil(filteredData.length / pageSize);
-            const pagination = document.getElementById('pagination');
-            if (totalPages <= 1) {
-                pagination.innerHTML = '';
-                return;
-            }
-
-            let html = '<ul class="pagination mb-0">';
-            html += `<li class="page-item ${currentPage === 1 ? 'disabled' : ''}"><button class="page-link" onclick="changePage(${currentPage - 1})">Trước</button></li>`;
-            
-            let startPage = Math.max(1, currentPage - 2);
-            let endPage = Math.min(totalPages, currentPage + 2);
-            for (let i = startPage; i <= endPage; i++) {
-                html += `<li class="page-item ${i === currentPage ? 'active' : ''}"><button class="page-link" onclick="changePage(${i})">${i}</button></li>`;
-            }
-
-            html += `<li class="page-item ${currentPage === totalPages ? 'disabled' : ''}"><button class="page-link" onclick="changePage(${currentPage + 1})">Sau</button></li>`;
-            html += '</ul>';
-            pagination.innerHTML = html;
-        }
-
-        function changePage(page) {
-            currentPage = page;
-            renderTable();
-            window.scrollTo({ top: 200, behavior: 'smooth' });
-        }
-
-        function handleSearch() {
-            const keyword = document.getElementById('searchInput').value.toLowerCase().trim();
-            if (!keyword) {
-                filteredData = allData;
-            } else {
-                filteredData = allData.filter(item => 
-                    (item.trademarks && item.trademarks.toLowerCase().includes(keyword)) ||
-                    (item.app_number && item.app_number.toLowerCase().includes(keyword)) ||
-                    (item.cert_number && item.cert_number.toLowerCase().includes(keyword)) ||
-                    (item.owner && item.owner.toLowerCase().includes(keyword))
-                );
-            }
-            currentPage = 1;
-            renderTable();
-        }
-
-        document.getElementById('searchBtn').addEventListener('click', handleSearch);
-        document.getElementById('searchInput').addEventListener('keyup', (e) => {
-            if (e.key === 'Enter') handleSearch();
-        });
-
-        loadData();
-    </script>
+    <div class="modal-pest-reference">
+      <div class="pest-sprite" id="modalPestImage" role="img"></div>
+      <div><strong>Hình ảnh đối tượng ưu tiên</strong><span id="modalPestCaption"></span></div>
+    </div>
+    <p class="modal-disclaimer">Phạm vi tác động của hoạt chất không thay thế đối tượng đăng ký trên nhãn. Chỉ sử dụng theo đúng cây trồng, đối tượng, liều lượng và thời gian cách ly được ghi trên bao bì.</p>
+    <a class="btn btn-primary" href="tel:0388051282">Liên hệ chuyên viên</a>
+  </dialog>
+  <dialog id="pestDetailModal" class="pest-detail-modal">
+    <button class="modal-close pest-modal-close" aria-label="Đóng">×</button>
+    <div class="pest-detail-layout">
+      <div class="pest-detail-image pest-sprite" id="pestDetailImage" role="img"></div>
+      <div>
+        <p class="eyebrow" id="pestDetailType">Sâu hại</p>
+        <h2 id="pestDetailName"></h2>
+        <p class="pest-detail-crop" id="pestDetailCrop"></p>
+        <div class="pest-facts">
+          <section><span>01</span><div><h3>Đặc tính sinh trưởng, phát triển</h3><p id="pestDetailGrowth"></p></div></section>
+          <section><span>02</span><div><h3>Đặc điểm gây hại</h3><p id="pestDetailDamage"></p></div></section>
+          <section><span>03</span><div><h3>Cách phòng trừ</h3><p id="pestDetailControl"></p></div></section>
+        </div>
+      </div>
+    </div>
+    <p class="modal-disclaimer">Cần kiểm tra thực tế đồng ruộng và ưu tiên quản lý dịch hại tổng hợp (IPM). Khi dùng thuốc bảo vệ thực vật, chỉ sử dụng sản phẩm có đăng ký và tuân thủ đúng nhãn.</p>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite">Đã ghi nhận. Vui lòng gọi hotline để được tư vấn ngay.</div>
+  <script src="script.js?v=20261003-motto-v4-mobile"></script>
 </body>
 </html>
