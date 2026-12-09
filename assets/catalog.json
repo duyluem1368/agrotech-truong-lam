@@ -201010,30 +201010,37 @@
   },
   {
     "name": "Thiagold 680WG",
-    "active": "Tricyclazole + Isoprothiolane + Fenoxanil",
-    "company": "Đăng ký theo danh mục BVTV 2026",
+    "active": "Thiamethoxam 680 g/kg",
+    "company": "Công ty TNHH Agrotech Trường Lâm",
     "registered": [
       {
-        "crop": "Lúa",
-        "target": "Đạo ôn, lem lép hạt",
+        "crop": "Lạc",
+        "target": "Bọ trĩ",
         "dose": "Theo hướng dẫn nhãn",
-        "phi": "7 ngày",
-        "use": "Phun khi lúa chuẩn bị trổ hoặc khi bệnh chớm xuất hiện"
+        "phi": "Theo hướng dẫn nhãn",
+        "use": "Sử dụng theo đúng hướng dẫn trên nhãn"
       }
     ],
     "detail_source": "https://danhmuc.thuocbvtv.com/"
   },
   {
     "name": "Zingard 80WG",
-    "active": "Mancozeb 800 g/kg",
-    "company": "Đăng ký theo danh mục BVTV 2026",
+    "active": "Cyromazine 800 g/kg",
+    "company": "Công ty TNHH Agrotech Trường Lâm",
     "registered": [
       {
-        "crop": "Rau màu, cây ăn quả",
-        "target": "Sương mai, thán thư, đốm lá",
+        "crop": "Cà chua",
+        "target": "Dòi đục lá",
         "dose": "Theo hướng dẫn nhãn",
-        "phi": "7 ngày",
-        "use": "Phun ướt đều tán lá khi tỷ lệ bệnh khoảng 5-10%"
+        "phi": "Theo hướng dẫn nhãn",
+        "use": "Sử dụng theo đúng hướng dẫn trên nhãn"
+      },
+      {
+        "crop": "Cam",
+        "target": "Sâu vẽ bùa",
+        "dose": "Theo hướng dẫn nhãn",
+        "phi": "Theo hướng dẫn nhãn",
+        "use": "Sử dụng theo đúng hướng dẫn trên nhãn"
       }
     ],
     "detail_source": "https://danhmuc.thuocbvtv.com/"
