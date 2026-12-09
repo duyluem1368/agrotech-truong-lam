@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-10-02T02:15:46+00:00",
+  "updatedAt": "2026-12-08T08:11:54+00:00",
   "items": [
+    {
+      "title": "Ứng dụng trí tuệ nhân tạo giám sát, cảnh báo sớm sâu bệnh trên cây trồng",
+      "source": "Tạp Chí Điện Tử Thiên Nhiên Và Môi Trường",
+      "date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY3NpY2VfRTN0QWtIM09YSU5wbU1tQUdLR0QyYnR1MHpiT3V6R1N3SjBBdEZZYWlLQlMyOGctcVBieEo2d0hCc3F2RklvTVJpbm02SWNpem9FSmEwS3JsMWNQR1JWMnN0ZGlLVFF3ZU4xRTRsZFI5UDRNM1BoUEt3ellNZTJNMDh3RkpaYnZWU3NmTUhqaHAtb3VJcUpNekZ3bHY0VXlGNW5nT1k?oc=5",
+      "summary": "Thông tin dự tính, cảnh báo hoặc hướng dẫn phòng trừ mới. Mở nguồn gốc để kiểm tra địa bàn, thời gian và đối tượng cụ thể."
+    },
+    {
+      "title": "Chủ động phòng, trừ sinh vật gây hại lúa mùa, thu đông và đông xuân mới gieo sạ",
+      "source": "Báo Nhân Dân điện tử",
+      "date": "2026-11-03",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRWUwTkFFNVZQSFZUMEt3SFBpTk5GT0lrd2k3WHFUUzQzVlVDOW1lNHpYMlhvTmRIMHZpRm95WGRzMnNJb3JybnFjSzN2UzdwZTkzNUtRbG5kWVFSZVBrOTdnMExxSVpVQnBpa3ptWHliUGx6blNka2t3bnVDX1VwYmg1RndLUEduUVFCc1hVeGtmY201aDlqU2FoWDZqMVRFZ2l5VGhETXR1NV9CZ2hKZXRFWQ?oc=5",
+      "summary": "Bản tin liên quan đến dịch hại trên lúa. Cần tăng tần suất thăm đồng, kiểm tra theo giai đoạn sinh trưởng và hướng dẫn tại địa phương."
+    },
     {
       "title": "Phòng trừ sinh vật gây hại trên lúa vụ Mùa 2026",
       "source": "Cổng thông tin Quảng Ninh",
@@ -12,22 +26,15 @@
       "title": "Chủ động phòng, chống sâu bệnh hại trong sản xuất nông nghiệp",
       "source": "Báo Lai Châu điện tử",
       "date": "2026-09-29",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnI4a2kxVmg4cFZEMW5ZS21SdTZjdzR4OEppTVdPSWFrN19wdE5VOEhMemlKbFRsVk9QM3Mzb25tSmxKVWRYQlRTWWdYeF90SnkxeW5qbEpWcU0zS2JKekxXZnZSSDl0dnFHNVZiUmc2OEg4aUZmR3k0Y2hPOFhGa1JIR1R3cTBlTURtV2xheWpfRzFqR3Q1SElTb1hWanZ0WS1B?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS29ITHdXcFRwT1RaS2FFUmJ4ajNhQzRpdGxCejRNNVF4M0xxWEk4cnFmVDRWc205MHV4RzBFcFQzbWdicC14WURKSmFoOFQwTVN5Qlctemt2cDdkOFBlVEpxT1E4V3RCTEtrMFdNNjlGVGg5S2Z0RUpHdGhsQUJ3X3NoOWVfNXdZNThXMW1rd1MydlFzZGxMV0dvaVhqdw?oc=5",
       "summary": "Thông tin dự tính, cảnh báo hoặc hướng dẫn phòng trừ mới. Mở nguồn gốc để kiểm tra địa bàn, thời gian và đối tượng cụ thể."
     },
     {
-      "title": "Dịch rầy nâu tấn công nhiều cánh đồng lúa ở Cao Bằng",
-      "source": "Laodong.vn",
-      "date": "2026-09-25",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnFhbHJ4V21KcVMxR1J4d0R5Ty1iV1VxNlVsOWpkTklKalBhb2V5a0swQXgxaWg0dW14S2FNWktIb3pvV2hYZ3MtcjB0cjBrbkFlNVJ0elE1aksxNTJGMEhmY1Q1aXZXVGNVaHVwMUVkaUVobThoNGNfUG5veUN0TlZrNU9sc0N0M19OVjM1cHlfMklr?oc=5",
+      "title": "Thái Nguyên đề phòng rầy nâu, rầy lưng trắng hại trà lúa mùa",
+      "source": "Báo Nông nghiệp và Môi trường",
+      "date": "2026-09-26",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNktYREI4V181cFdEbjY4V1k1cURNa1ZFNVY1Y2ZONk5EZVNRbHZIb2FMOTBOMExuOXNDTGxLSEYzNWU2S2RFWkNTa3hDRFRITkhuX3BFY3ZKSnZCanR1Vy16ODF2ZW1oREh6cVJBZ20zQnhXN1g3RTg2YkpENGdwZ3Q4bHNkN1Q2ekp1OFNDSzZpdDVpS19jSnNtaTFkQzBTZV93Mldn?oc=5",
       "summary": "Bản tin liên quan đến dịch hại trên lúa. Cần tăng tần suất thăm đồng, kiểm tra theo giai đoạn sinh trưởng và hướng dẫn tại địa phương."
-    },
-    {
-      "title": "Dự báo tình hình sinh vật gây hại (SVGH) cây trồng trên địa bàn thành phố Quảng Ninh (từ ngày 17 đến ngày 23/9/2026)",
-      "source": "Cổng thông tin Quảng Ninh",
-      "date": "2026-09-25",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0l1NXVWcy1fMUZVRkpMX01qUkhpV2kxeGJFM2pYY0xFMTM3aUxrU25DT2hGUnBxMTBjR2k0Y0J4V0RHd1lNTEhzMGl6ZnRrT0dFU0syMjJrMXNIamhLcVRTaDZUa2NJTGRvSndyT2YyaG5fNTdiM2J1U2FzOHcxWUhKbjVURk1iM3c?oc=5",
-      "summary": "Thông tin dự tính, cảnh báo hoặc hướng dẫn phòng trừ mới. Mở nguồn gốc để kiểm tra địa bàn, thời gian và đối tượng cụ thể."
     },
     {
       "title": "Xây dựng 6 điểm ứng dụng phòng trừ sinh học trên cây dừa",
@@ -35,13 +42,6 @@
       "date": "2026-09-24",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMktsdldydjc2RG43UlpVeVhJUVJjZWdqX2VuYUoxN2JpSlBqNXlZbW5udmsxeHFOMDV5b0ROZjBJVldEVURLM0pHM0hQU0laalpfS2d1WVJaWkYwQ1VSV3RWMGpSN281RTNEa0t6LVNKTHM1ZEI1MmZqLVREMm9ETU1vUVVMbU5KSDJYSkpCbFdRRFd2bWNwLUpoNjVuVkFqTUE?oc=5",
       "summary": "Thông tin dự tính, cảnh báo hoặc hướng dẫn phòng trừ mới. Mở nguồn gốc để kiểm tra địa bàn, thời gian và đối tượng cụ thể."
-    },
-    {
-      "title": "Chủ động phòng, chống sâu bệnh, bảo vệ lúa mùa",
-      "source": "dangcongsan.vn",
-      "date": "2026-08-22",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVllxZWYwYWR3aHVkRW1kVzBfX1dORzBiaDdCai1zRWc4Z0FId3J3bFFJcU1iTnJqdmlVdzYxUVlZcVpZUTVyaDdZNGs4VUJ3YXp1bEVSYm9MbC1nMkszWnNmY2tyZmhtMVR5d1hwS3E4bUNQbzk3TDFudzU0R3hwNzl2VnZweG1nUUYtalVJdHBacnNBcUJWQ0pZZUlvRHJLY3Yw?oc=5",
-      "summary": "Bản tin liên quan đến dịch hại trên lúa. Cần tăng tần suất thăm đồng, kiểm tra theo giai đoạn sinh trưởng và hướng dẫn tại địa phương."
     }
   ]
 }
