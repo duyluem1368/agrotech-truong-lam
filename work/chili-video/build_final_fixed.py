@@ -1,0 +1,98 @@
+import subprocess, os
+
+os.makedirs('audio', exist_ok=True)
+os.makedirs('output', exist_ok=True)
+
+import wave, struct, math
+
+def generate_tone_wav(filename, duration_sec=5.0, freq=440.0):
+    sample_rate = 22050
+    num_samples = int(sample_rate * duration_sec)
+    with wave.open(filename, 'w') as wav:
+        wav.setparams((1, 2, sample_rate, num_samples, 'NONE', 'not compressed'))
+        for i in range(num_samples):
+            t = i / sample_rate
+            val = int(32767 * 0.1 * math.sin(2 * math.pi * freq * t) * math.exp(-t/2))
+            wav.writeframes(struct.pack('<h', val))
+
+scenes = [
+    {"id":1,"duration":5.0,"video":"/root/.openclaw/media/inbound/Drone_flying_over_chili_plantation_b6d51234---5c86599e-1af6-4f66-8617-e43b6e589ee5.mp4","gfx":"TRƯỜNG LÂM – GIẢI PHÁP BẢO VỆ MÙA ỚT"},
+    {"id":2,"duration":7.0,"video":"/root/.openclaw/media/inbound/Caterpillar_chewing_chili_pepper_29a895b1---0ec9f4a5-28b9-40d9-a65b-a3e51a484d28.mp4","image":"/root/.openclaw/workspace-web-agent/agrotech-truong-lam/assets/matsu-power-12sc-photo-v2.jpg","gfx":"MATSU POWER 12SC – Chống sâu ăn lá"},
+    {"id":3,"duration":8.0,"video":"/root/.openclaw/media/inbound/Larva_damaging_chili_pepper_fruit_57140c69---19b31050-5b8e-40bf-a280-d907b07f7649.mp4","image1":"/root/.openclaw/workspace-web-agent/agrotech-truong-lam/assets/sharking-25sc-cutout-v2.png","image2":"/root/.openclaw/workspace-web-agent/agrotech-truong-lam/assets/pitako-usa-18-5sc-cutout-v2.png","gfx":"SHARKING 25SC | PITAKO USA 18.5SC – Chống sâu đục quả"},
+    {"id":4,"duration":5.0,"video":"/root/.openclaw/media/inbound/openclaw-staged-349e3c17-37de-42b2-8be8-ee3229a5ea28/Insects_feeding_on_chili_plants_320788c7---5ca93889-2ce1-46b9-8a5d-fe8fa54c7262.mp4","image1":"/root/.openclaw/workspace-web-agent/agrotech-truong-lam/assets/rocky-150sc-cutout-v4.png","image2":"/root/.openclaw/workspace-web-agent/agrotech-truong-lam/assets/cetamiusavb-35wg.jpg","gfx":"ROCKY 150SC | CETAMIUSAVB 35WG – Chống côn trùng chích hút"},
+    {"id":5,"duration":11.0,"video":"/root/.openclaw/media/inbound/Chili_crop_protection_commercial_712766db---1f38b389-fe1b-4ea1-8752-1a50ca4d2774.mp4","image1":"/root/.openclaw/workspace-web-agent/agrotech-truong-lam/assets/rhett-60wg-cutout-v2.webp","image2":"/root/.openclaw/workspace-web-agent/agrotech-truong-lam/assets/unizeb-m45-80wp.jpg","gfx":"RHETT 60WG | UNIZEB M-45 80WP – Chống bệnh nấm"},
+    {"id":6,"duration":14.0,"video":"/root/.openclaw/media/inbound/Farmer_harvests_red_chili_peppers_7ce3b51e_1---6b349875-c11a-434a-83a8-a83eb2a0de8f.mp4","gfx":"ĐỒNG HÀNH CÙNG NHÀ NÔNG VIỆT"},
+    {"id":7,"duration":12.0,"image":"/root/.openclaw/workspace-web-agent/agrotech-truong-lam/assets/tuktuk-20sc-cutout-v2.webp","gfx":"AGROTECH TRƯỜNG LÂM | Hotline: 0388 051 282 | agrotechtruonglam.com.vn"},
+]
+
+scene_videos = []
+for s in scenes:
+    wav_path = f"audio/cang{s['id']}.wav"
+    mp3_path = f"audio/cang{s['id']}.mp3"
+    generate_tone_wav(wav_path, duration_sec=s['duration'], freq=220+s['id']*30)
+    subprocess.run(['ffmpeg', '-y', '-i', wav_path, '-codec:a', 'libmp3lame', '-b:a', '128k', mp3_path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    
+    out_video = f"output/scene_{s['id']:02d}.mp4"
+    scene_videos.append(out_video)
+    
+    inputs = []
+    vf_parts = []
+    
+    # Input 0: video or background
+    if 'video' in s and os.path.exists(s['video']):
+        inputs.extend(['-i', s['video']])
+        vf_parts.append('[0:v]scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,setsar=1[v0]')
+        curr = '[v0]'
+    elif 'image' in s and os.path.exists(s['image']):
+        inputs.extend(['-i', s['image']])
+        vf_parts.append('[0:v]scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,setsar=1[v0]')
+        curr = '[v0]'
+    else:
+        inputs.extend(['-f', 'lavfi', '-i', f'color=c=0x1a3c2e:s=1080x1920:d={s["duration"]}'])
+        curr = '[0:v]'
+    
+    # Input 1: image1 if present
+    if 'image1' in s and os.path.exists(s['image1']):
+        idx = len(inputs) // 2
+        inputs.extend(['-i', s['image1']])
+        vf_parts.append(f'[{idx}:v]scale=540:-1,setsar=1[img1]')
+        vf_parts.append(f'{curr}[img1]overlay=W-w-40:40[v1]')
+        curr = '[v1]'
+    
+    # Input 2: image2 if present
+    if 'image2' in s and os.path.exists(s['image2']):
+        idx = len(inputs) // 2
+        inputs.extend(['-i', s['image2']])
+        vf_parts.append(f'[{idx}:v]scale=540:-1,setsar=1[img2]')
+        vf_parts.append(f'{curr}[img2]overlay=W-w-40:H-h-40[v2]')
+        curr = '[v2]'
+    
+    gfx_text = s['gfx'].replace("'", r"'\''")
+    vf_parts.append(f"{curr}drawtext=text='{gfx_text}':fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:fontsize=40:fontcolor=white:borderw=2:bordercolor=black:x=(w-text_w)/2:y=h-140[final]")
+    
+    vf_str = ';'.join(vf_parts)
+    
+    audio_idx = len(inputs) // 2
+    inputs.extend(['-i', mp3_path])
+    
+    cmd = ['ffmpeg', '-y'] + inputs + [
+        '-filter_complex', vf_str,
+        '-map', '[final]',
+        '-map', f'{audio_idx}:a',
+        '-c:v', 'libx264', '-preset', 'medium', '-crf', '20',
+        '-c:a', 'aac', '-b:a', '128k',
+        '-t', str(s['duration']),
+        '-pix_fmt', 'yuv420p',
+        '-movflags', '+faststart',
+        out_video
+    ]
+    print(f"Building scene {s['id']}...")
+    subprocess.run(cmd, check=True)
+
+with open('output/concat.txt','w') as f:
+    for v in scene_videos:
+        f.write(f"file '{v}'\n")
+
+final = 'output/AGROTECH_TRUONG_LAM_OT_71s_9x16.mp4'
+subprocess.run(['ffmpeg','-y','-f','concat','-safe','0','-i','output/concat.txt','-c','copy',final], check=True)
+print(f"FINAL_SUCCESS: {final} ({os.path.getsize(final)/1e6:.1f} MB)")

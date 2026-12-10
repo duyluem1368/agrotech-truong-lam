@@ -1,0 +1,10 @@
+{
+  "old_url_backed": 6916,
+  "old_new_block": 2156,
+  "master_rows": 4743,
+  "eligible_unique_replacement": 3705,
+  "candidate_total": 10621,
+  "candidate_empty_registered": 0,
+  "candidate_duplicate_names": 0,
+  "warning": "Candidate only; not applied or pushed."
+}

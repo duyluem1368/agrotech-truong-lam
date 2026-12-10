@@ -1,0 +1,26 @@
+{
+  "catalog_total": 9072,
+  "url_backed": 6916,
+  "target_rows_without_url": 2156,
+  "parser_entries": 4456,
+  "validation": {
+    "url_backed_name_matched": 4149,
+    "ground_truth_pairs": 6738,
+    "pairs_recalled": 3717,
+    "pair_recall": 0.552,
+    "rows_fully_covered": 2318
+  },
+  "candidate_count_pre_safety": 953,
+  "safety_findings": {
+    "abnormal_crop_includes_company_or_product_tokens": true,
+    "examples": [
+      "Six-Aba 5EC => crop \"ngô SixF Crop Protection\"",
+      "A zol 450SC => cross-entry scope contamination"
+    ],
+    "more_than_20_pairs": 18,
+    "duplicate_pairs": 2
+  },
+  "high_confidence_safe_to_apply": 0,
+  "catalog_modified": false,
+  "decision": "No candidates applied: parser validation is below safe threshold and contamination checks fail. Source PDF layout requires a table-aware reconstruction or original PDF cell extraction."
+}

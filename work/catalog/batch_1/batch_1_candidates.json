@@ -1,0 +1,6414 @@
+[
+  {
+    "name": "I. THUỐC SỬ DỤNG TRONG NÔNG NGHIỆP:",
+    "registered": [],
+    "company": ""
+  },
+  {
+    "name": "1. Thuốc trừ sâu:",
+    "registered": [],
+    "company": ""
+  },
+  {
+    "name": "Aba thai 5.4EC",
+    "registered": [
+      {
+        "crop": "xoài",
+        "target": "sâu vẽ bùa/ cam",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "nhện",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Thuốc BVTV Đồng Vàng"
+  },
+  {
+    "name": "Abatimec 3.6EC",
+    "registered": [
+      {
+        "crop": "dưa hấu",
+        "target": "b ọ t rĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "C ô n g t y C P Đ ồ n g X a n h"
+  },
+  {
+    "name": "Abatin 5.4 EC",
+    "registered": [
+      {
+        "crop": "lạc",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa chuột",
+        "target": "sâu xanh ăn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Map Pacific Pte Ltd"
+  },
+  {
+    "name": "Abatox 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "b ọ x ít",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục thân",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "rệp muội",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "rầy chổng cánh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "sâu ăn bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Hóa nông Á Châu Hà Nội"
+  },
+  {
+    "name": "Abavua 36EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH CEC Việt Nam"
+  },
+  {
+    "name": "Abavec super 5.5EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM Tân Thành"
+  },
+  {
+    "name": "Abekal 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Vật tư NN Phương Đông"
+  },
+  {
+    "name": "Abinsec 1.8EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Shandong Weifang Rainbow Chemical Co., Ltd"
+  },
+  {
+    "name": "Abvertin 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Hóa Nông Lúa Vàng"
+  },
+  {
+    "name": "Aceny 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s â u c u ố n lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "rầy chổng cánh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM và SX Ngọc Yến"
+  },
+  {
+    "name": "Acimetin 5EC, 100WG",
+    "registered": [
+      {
+        "crop": "chè",
+        "target": "5 E C : rầy nâu/ lúa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ xít muỗi",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Hóa sinh Á Châu"
+  },
+  {
+    "name": "Agbamex 5EC",
+    "registered": [
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Global Farm"
+  },
+  {
+    "name": "Agromectin 1.8 EC, 5.0WG",
+    "registered": [
+      {
+        "crop": "hành",
+        "target": "nhện gié/ lúa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hành",
+        "target": "sâu xanh bướm trắng/ bắp cải",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hành",
+        "target": "sâu tơ/ súp lơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hành",
+        "target": "bọ nhảy/ cải thảo",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hành",
+        "target": "sâu xanh/ cải xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hành",
+        "target": "bọ trĩ/ nho",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hành",
+        "target": "nhện đỏ/ cam",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hành",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Nam Bắc"
+  },
+  {
+    "name": "Agrovertin 50EC",
+    "registered": [
+      {
+        "crop": "cam",
+        "target": "sâu tơ/ bắp cải",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu cuốn lá/ lúa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Việt Hoá Nông"
+  },
+  {
+    "name": "Akka 3.6EC, 22.2WP",
+    "registered": [
+      {
+        "crop": "cà chua",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá nhỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải bắp",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Eastchem Co., Ltd."
+  },
+  {
+    "name": "Alfatin 18 EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu tơ/ bắp cải",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Alfa (Sài gòn)"
+  },
+  {
+    "name": "Alibaba 6.0EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu tơ/ bắp cải",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM Thái Nông"
+  },
+  {
+    "name": "Amazin’s 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu tơ/bắp cải",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Lion Agrevo"
+  },
+  {
+    "name": "Amectinaic 36EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "nhãn",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "nhãn",
+        "target": "sâu xanh/ bắp cải",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "nhãn",
+        "target": "nhện lông nhung",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Hoá chất Nông nghiệp và Công nghiệp AIC"
+  },
+  {
+    "name": "AMETINannong 5.55EC, 10WP",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu phao",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu phao đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua, đậu tương",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH An Nông"
+  },
+  {
+    "name": "Anb40 Super 1.8EC, 22.2WP",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu phao đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu phao",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu phao sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH MTV Gold Ocean"
+  },
+  {
+    "name": "Andomec 5EC, 5WP",
+    "registered": [
+      {
+        "crop": "xoài",
+        "target": "sâu đục bẹ/ lúa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "sâu tơ/ bắp cải",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "nhãn",
+        "target": "nhện lông nhung",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "sâu cuốn lá/ lúa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "sâu xanh da láng/ rau cải",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "rệp sáp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP XNK Nông dược Hoàng Ân"
+  },
+  {
+    "name": "Ankamec 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Bell"
+  },
+  {
+    "name": "Aremec 45EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục thân",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "sâu xanh bướm trắng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "bọ nhảy",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "rệp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu đũa",
+        "target": "sâu đục quả",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu xanh",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "rầy chổng cánh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải",
+        "target": "bọ xít",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải",
+        "target": "sâu đục cuống quả",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "thuốc lá",
+        "target": "rệp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "thuốc lá",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Quốc tế Hòa Bình"
+  },
+  {
+    "name": "Azimex 40EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu phao đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "rau cải, bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải bó xôi",
+        "target": "ruồi hại lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "nho",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "nho",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "nhãn",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "điều, chè",
+        "target": "bọ xít muỗi",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "rệp sáp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Asiatic Agricultural Industries Pte Ltd."
+  },
+  {
+    "name": "B40 Super 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s â u c uốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu phao",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu xanh",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM DV Tấn Hưng"
+  },
+  {
+    "name": "Bamectin 5.55EC, 22.2WG",
+    "registered": [
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh bướm trắng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "bọ nhảy",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục thân",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chôm chôm, sầu riêng",
+        "target": "sâu ăn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM - SX Phước Hưng"
+  },
+  {
+    "name": "Binhtox 3.8EC",
+    "registered": [
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "sâu đục quả",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bông xoài",
+        "target": "rầy",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Bailing Agrochemical Co., Ltd"
+  },
+  {
+    "name": "Brightin 4.0EC",
+    "registered": [
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "sâu đục quả",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Hợp Trí Summit"
+  },
+  {
+    "name": "BN-Tegosuper 5SC",
+    "registered": [
+      {
+        "crop": "hồ tiêu",
+        "target": "tuyến trùng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Bảo Nông Việt"
+  },
+  {
+    "name": "Bnongduyen 4.0EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s â u cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP SAM"
+  },
+  {
+    "name": "Boama 2.0EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s â u cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH MTV Trí Văn Nông"
+  },
+  {
+    "name": "BP Dy Gan 5.4EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s â u c uốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh bướm trắng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM Bình Phương"
+  },
+  {
+    "name": "Carbamec 75EC, 100WP",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Khoa học Công nghệ cao American"
+  },
+  {
+    "name": "Car pro 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đuc lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Bốn Đúng"
+  },
+  {
+    "name": "Catcher 2EC",
+    "registered": [
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "rau bó xôi",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Sinon Corporation"
+  },
+  {
+    "name": "Catex 3.6EC, 100WG",
+    "registered": [
+      {
+        "crop": "cải xanh",
+        "target": "6 E C : sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "sâu xanh bướm trắng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hành",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải",
+        "target": "nhện lông nhung",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu xanh",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá nhỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam, quýt",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam, quýt",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam, quýt",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa chuột",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "sâu đục quả",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Nicotex"
+  },
+  {
+    "name": "Chitin 3.6EC",
+    "registered": [
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Hóa chất Đại Nam Á"
+  },
+  {
+    "name": "Đầu trâu Merci 1.8EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Bình Điền MeKong"
+  },
+  {
+    "name": "D_Abagos 5EC",
+    "registered": [
+      {
+        "crop": "ngô",
+        "target": "Sâu keo mùa thu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Hóa sinh Đông Đô"
+  },
+  {
+    "name": "Daphamec 5.0EC",
+    "registered": [
+      {
+        "crop": "xoài",
+        "target": "rầy bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "rệp sáp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Kinh doanh hóa chất Việt Bình Phát"
+  },
+  {
+    "name": "DB-genji 3.2 EC",
+    "registered": [
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Hóa chất Phân bón, Thuốc BVTV Dubai"
+  },
+  {
+    "name": "Dibamec 3.6EC, 5WG",
+    "registered": [
+      {
+        "crop": "điều",
+        "target": "s â u đ ụ c cành",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "rệp sáp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "thuốc lá",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "thuốc lá",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "rầy chổng cánh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải, nhãn",
+        "target": "bọ xít",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xám",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ xít",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu keo",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "rệp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "rệp muội",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH XNK Quốc tế SARA"
+  },
+  {
+    "name": "DT Aba 60.5EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM DV SX XNK Đức Thành"
+  },
+  {
+    "name": "Fanty 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s â u c u ố n lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM SX Thôn Trang"
+  },
+  {
+    "name": "Haihamec 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu, điều",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hồ tiêu",
+        "target": "rệp sáp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH SX TM Hải Hằng"
+  },
+  {
+    "name": "Hifi 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH – TM ACP"
+  },
+  {
+    "name": "Honest 54EC",
+    "registered": [
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "sâu tơ/bắp cải",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "nhãn",
+        "target": "nhện lông nhung",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Hóc Môn"
+  },
+  {
+    "name": "Invert 1.8EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Adama Việt Nam"
+  },
+  {
+    "name": "Javitin 36EC, 100WP",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "6 EC: sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải",
+        "target": "nhện lông nhung",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "sâu đục quả",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ xít muỗi",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải",
+        "target": "sâu đục quả",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Nông dược Nhật Việt"
+  },
+  {
+    "name": "Jianontin 3.6EC",
+    "registered": [
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Jia Non Biotech (VN)"
+  },
+  {
+    "name": "Longphaba 3.6EC, 88SC",
+    "registered": [
+      {
+        "crop": "bắp cải",
+        "target": "6 E C: sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "C ô n g t y T N H H M T V BVTV Omega"
+  },
+  {
+    "name": "Limectin 4.5EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM Thiên Nông"
+  },
+  {
+    "name": "Mahal 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM-SX GNC"
+  },
+  {
+    "name": "Megamectin 20EC, 126WG",
+    "registered": [
+      {
+        "crop": "hồ tiêu",
+        "target": "sâu đục quả/ vải",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hồ tiêu",
+        "target": "tuyến trùng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục thân",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Hóa chất và TM Trần Vũ"
+  },
+  {
+    "name": "Melia 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "bọ nhảy",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Thuốc BVTV Việt Trung"
+  },
+  {
+    "name": "Miktin 3.6 EC",
+    "registered": [
+      {
+        "crop": "chè",
+        "target": "bọ xít muỗi",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá nhỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải",
+        "target": "bọ xít",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải",
+        "target": "sâu đục quả",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "rầy chổng cánh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "rệp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh bướm trắng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Nông dược Minh Khai"
+  },
+  {
+    "name": "Nafat 3.6EC",
+    "registered": [
+      {
+        "crop": "sắn",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "sắn",
+        "target": "nhện gié/ lúa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "sắn",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Kiên Nam"
+  },
+  {
+    "name": "Nas 60EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Hoá sinh Phong Phú"
+  },
+  {
+    "name": "Newsodant 5.5EC, 5.5WG",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh bướm trắng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "sâu xanh sọc trắng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM SX Khánh Phong"
+  },
+  {
+    "name": "Nimbus 6.0EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá nhỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH VT BVTV Phương Mai"
+  },
+  {
+    "name": "Nockout 3.6GR, 3.6EC",
+    "registered": [
+      {
+        "crop": "cà phê",
+        "target": "tuyến trùng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải bắp",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM - DV Thanh Sơn Hóa Nông"
+  },
+  {
+    "name": "Novimec 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Nông Việt"
+  },
+  {
+    "name": "Nouvo 3.6EC",
+    "registered": [
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "điều",
+        "target": "bọ xít muỗi",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "quýt",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Nông dược HAI"
+  },
+  {
+    "name": "NP Pheta 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh bướm trắng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc, thuốc lá",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Vật tư NN Tiền Giang"
+  },
+  {
+    "name": "N. Migal 032EC",
+    "registered": [
+      {
+        "crop": "lạc",
+        "target": "Sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH MTV Quốc tế Narico"
+  },
+  {
+    "name": "N.Zigel 1.8 EC",
+    "registered": [
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH MTV Nam Thịnh Hòa Bình"
+  },
+  {
+    "name": "Obamausa 55EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Vật tư Liên Việt"
+  },
+  {
+    "name": "Oxatin 6.5EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s â u c u ố n l á",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Sumit Agrochem Việt Nam"
+  },
+  {
+    "name": "Parma 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s â u c u ốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH BVTV Đồng Phát"
+  },
+  {
+    "name": "Phesoltin 5.5EC",
+    "registered": [
+      {
+        "crop": "bắp cải",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "bọ trĩ/lúa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "nhện đỏ/cam",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH World Vision (VN)"
+  },
+  {
+    "name": "Phi ưng 4.0 EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Nông nghiệp Xanh"
+  },
+  {
+    "name": "Phumai 3.6EC",
+    "registered": [
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá nhỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải",
+        "target": "sâu đục quả",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP ĐTKTNN và PTNT Trung ương"
+  },
+  {
+    "name": "Plutel 5EC",
+    "registered": [
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "rệp muội",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "rệp sáp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục thân",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "điều",
+        "target": "bọ xít muỗi",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải thiều",
+        "target": "bọ xít",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "nhãn",
+        "target": "rệp muội",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu, dưa chuột, nho",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Guizhou CUC INC. (Công ty TNHH TM Hồng Xuân Kiệt, Quý Châu, Trung Quốc)"
+  },
+  {
+    "name": "Queson 5.0EC",
+    "registered": [
+      {
+        "crop": "cải xanh",
+        "target": "s â u t ơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "rệp sáp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải, nhãn, cam, xoài",
+        "target": "rệp sáp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải, nhãn, cam, xoài",
+        "target": "rầy chổng cánh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải, nhãn, cam, xoài",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM & SX Gia Phúc"
+  },
+  {
+    "name": "Reasgant 3.6EC, 5WG",
+    "registered": [
+      {
+        "crop": "bắp cải",
+        "target": "6 E C : sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục thân",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải, nhãn, na, hồng",
+        "target": "bọ xít",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải, nhãn, na, hồng",
+        "target": "sâu đo",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải, nhãn, na, hồng",
+        "target": "rệp muội",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "điều",
+        "target": "rệp muội",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "điều",
+        "target": "nhện",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "điều",
+        "target": "sâu ăn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hoa hồng",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hoa hồng",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "rệp sáp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu, nho",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "sắn dây",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hồ tiêu",
+        "target": "sâu ăn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hồ tiêu",
+        "target": "rầy",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hồ tiêu",
+        "target": "rệp muội",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "thông",
+        "target": "sâu róm",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "súp lơ",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà pháo, cà tím",
+        "target": "nhện",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải thảo, rau cải, su hào",
+        "target": "bọ nhảy",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải thảo, rau cải, su hào",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "mồng tơi",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hành",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải, nhãn",
+        "target": "bọ xít",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "điều",
+        "target": "bọ xít muỗi",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục thân",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "thông",
+        "target": "sâu róm",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa chuột",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Việt Thắng"
+  },
+  {
+    "name": "Redsuper 20WG, 39EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Vagritex"
+  },
+  {
+    "name": "Sauaba 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "quýt",
+        "target": "bọ nhảy/bắp cải",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "quýt",
+        "target": "bọ xít muỗi/chè",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "quýt",
+        "target": "sâu vẽ bùa/ cam",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "quýt",
+        "target": "nhện",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH TM Thái Phong"
+  },
+  {
+    "name": "Sau tiu 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá nhỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP TST Cần Thơ"
+  },
+  {
+    "name": "Shertin 5.0EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s â u c u ốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu phao đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy lưng trắng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xám bọ nhảy",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "nho, dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam, vải",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam, vải",
+        "target": "rệp muội",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "vải",
+        "target": "nhện lông nhung",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Công nghệ cao Thuốc BVTV USA"
+  },
+  {
+    "name": "Sieusher 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH MTV BVTV Thạnh Hưng"
+  },
+  {
+    "name": "Silsau 6.5EC, 10WP",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH ADC"
+  },
+  {
+    "name": "Sittomectin 5.0EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s âu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Sitto Việt Nam"
+  },
+  {
+    "name": "Six-Aba 5EC",
+    "registered": [
+      {
+        "crop": "ngô",
+        "target": "Sâu keo mùa thu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "SixF Crop Protection Co., Ltd"
+  },
+  {
+    "name": "Tập Kỳ 1.8EC",
+    "registered": [
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Viện Di truyền Nông nghiệp"
+  },
+  {
+    "name": "Tigibamec 6.0EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lạc",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Lan Anh"
+  },
+  {
+    "name": "Tiger five 5EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH P-H"
+  },
+  {
+    "name": "Tikabamec 3.6EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s â u c uốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục thân",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu khoang",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "sâu xanh bướm trắng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "rệp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "bọ nhảy",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "rầy chổng cánh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP XNK Thọ Khang"
+  },
+  {
+    "name": "Tictak 50EC",
+    "registered": [
+      {
+        "crop": "lạc",
+        "target": "sâu xanh da láng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Quốc tế Balakie"
+  },
+  {
+    "name": "Tineromec 3.6EC, 70WG",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục thân",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "rệp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "xoài",
+        "target": "rầy bông",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "điều",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải bắp",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Quốc tế Agritech Hoa Kỳ"
+  },
+  {
+    "name": "Tungatin 3.6 EC",
+    "registered": [
+      {
+        "crop": "lúa",
+        "target": "s â u c u ốn lá nhỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ xít hôi",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu phao",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục thân",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "bắp cải",
+        "target": "sâu tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà chua",
+        "target": "dòi đục lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa chuột",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "dưa hấu",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "đậu tương",
+        "target": "sâu đục quả",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "sâu vẽ bùa",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ cánh tơ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "rệp sáp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cà phê",
+        "target": "mọt đục cành",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "hồ tiêu",
+        "target": "rệp sáp",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "điều",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "điều",
+        "target": "sâu đục thân",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP SX - TM - DV Ngọc Tùng"
+  },
+  {
+    "name": "Tervigo 020SC",
+    "registered": [
+      {
+        "crop": "khoai tây, hồ tiêu, thanh long, cà phê, cam, sầu riêng",
+        "target": "tuyến trùng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty TNHH Syngenta Việt Nam"
+  },
+  {
+    "name": "Vibamec 5.55EC",
+    "registered": [
+      {
+        "crop": "dưa hấu, nho",
+        "target": "b ọ t r ĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "bọ trĩ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "chè",
+        "target": "rầy xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu cuốn lá",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu đục bẹ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "rầy nâu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "nhện gié",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "lúa",
+        "target": "sâu năn",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cam",
+        "target": "nhện đỏ",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "cải xanh",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Thuốc sát trùng Việt Nam"
+  },
+  {
+    "name": "Vdimectin 10SC",
+    "registered": [
+      {
+        "crop": "lạc",
+        "target": "sâu xanh",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Công ty CP Quốc tế Việt Đức"
+  },
+  {
+    "name": "11",
+    "registered": [
+      {
+        "crop": "kg)",
+        "target": "Abamectin 35.8g/l (59.9g/l)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "kg)",
+        "target": "(69.9g/kg) + Azadirachtin 0.2g/l (0.1g/l)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "kg)",
+        "target": "(0.1g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Goldmectin 36EC, 60SC, 70SG"
+  },
+  {
+    "name": "12",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 36g/l + Azadirachtin 1g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Mectinsuper 37EC"
+  },
+  {
+    "name": "13",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 37 g/l + Azadirachtin 3 g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Vinup 40 EC"
+  },
+  {
+    "name": "14",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 6 g/l + Azadirachtin 1g/l + Emamectin benzoate 5g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Elincol 12ME"
+  },
+  {
+    "name": "15",
+    "registered": [],
+    "company": "Kuraba WP, 3.6EC"
+  },
+  {
+    "name": "16",
+    "registered": [
+      {
+        "crop": "g)",
+        "target": "Abamectin 0.9% + Bacillus thuringiensis var. kurstaki 1.1% (4.5 x 1010 cfu",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "ABT 2 WP"
+  },
+  {
+    "name": "17",
+    "registered": [
+      {
+        "crop": "kg",
+        "target": "Abamectin 1g/kg + Bacillus thuringiensis var.kurstaki 19g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Akido 20WP"
+  },
+  {
+    "name": "18",
+    "registered": [
+      {
+        "crop": "l)",
+        "target": "Abamectin 2g/kg (53g/l) + Bacillus thuringiensis var. kurstaki 18 g/kg (1g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Atimecusa 20WP, 54EC"
+  },
+  {
+    "name": "19",
+    "registered": [
+      {
+        "crop": "g)",
+        "target": "Abamectin 1.8g/kg + Bacillus thuringiensis 20g/kg (1010 bào tử",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Tridan 21.8WP"
+  },
+  {
+    "name": "20",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 30g/l + Beta-cypermethrin 15g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Smash 45EC"
+  },
+  {
+    "name": "21",
+    "registered": [],
+    "company": "Abazateha 20SC"
+  },
+  {
+    "name": "22",
+    "registered": [],
+    "company": "MDChlorbentin 30SC"
+  },
+  {
+    "name": "23",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 17.5g/l + Chlorfluazuron 0.5g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Confitin 18EC"
+  },
+  {
+    "name": "24",
+    "registered": [],
+    "company": "Abaran 6SC"
+  },
+  {
+    "name": "25",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 18 g/l + Chlorantraniliprole 45g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Cleverole plus 63SC"
+  },
+  {
+    "name": "26",
+    "registered": [],
+    "company": "Hatathonplus 10SC"
+  },
+  {
+    "name": "27",
+    "registered": [],
+    "company": "Getsau 10EW"
+  },
+  {
+    "name": "28",
+    "registered": [],
+    "company": "Bigbang 14SC"
+  },
+  {
+    "name": "29",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 10g/l + Chlorfenapyr 100g/l + Lambda-cyhalothrin 20g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Glan 130EC"
+  },
+  {
+    "name": "30",
+    "registered": [],
+    "company": "Vadafen 25SC"
+  },
+  {
+    "name": "31",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 18 g/l + Cypermethrin 132 g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Nongtac 150EC"
+  },
+  {
+    "name": "32",
+    "registered": [],
+    "company": "Cyromaz 31SC"
+  },
+  {
+    "name": "33",
+    "registered": [],
+    "company": "Cymazin 35SC"
+  },
+  {
+    "name": "34",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 60g/l + (dầu khoáng",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "l",
+        "target": "dầu hoa tiêu) 3g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Song Mã 63EC"
+  },
+  {
+    "name": "35",
+    "registered": [
+      {
+        "crop": "kg",
+        "target": "Abamectin 100g/kg + Dinotefuran 200g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Dinosingold 300WG"
+  },
+  {
+    "name": "36",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 22g/l + Dinotefuran 100g/l + Emamectin benzoate 55g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Dofamec 177EC"
+  },
+  {
+    "name": "37",
+    "registered": [],
+    "company": "Abavec gold 9.99EC"
+  },
+  {
+    "name": "38",
+    "registered": [
+      {
+        "crop": "kg) +",
+        "target": "Abamectin 64g/l (7.2%)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "kg) +",
+        "target": "(25g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Acprodi 65EC, 11.2WP, 75WG"
+  },
+  {
+    "name": "39",
+    "registered": [
+      {
+        "crop": "kg)",
+        "target": "Abamectin 36g/l (36g/kg)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "kg)",
+        "target": "(18g/kg) + Emamectin benzoate 20g/l (20g/kg)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "kg)",
+        "target": "(50g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "B52duc 56EC, 56SG, 68WG"
+  },
+  {
+    "name": "40",
+    "registered": [
+      {
+        "crop": "kg)",
+        "target": "Abamectin 18g/l (1g/kg) + Emamectin benzoate 3g/l (125g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Divasusa 21EC, 126WG"
+  },
+  {
+    "name": "41",
+    "registered": [
+      {
+        "crop": "kg)",
+        "target": "Abamectin 22g/l (50g/kg) + Emamectin benzoate 55g/l (100g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Dofama 77EC, 150WG"
+  },
+  {
+    "name": "42",
+    "registered": [
+      {
+        "crop": "kg)",
+        "target": "Abamectin 30 g/l (38g/kg) + Emamectin benzoate 25g/l (70g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Footsure 55EC, 108WG"
+  },
+  {
+    "name": "43",
+    "registered": [
+      {
+        "crop": "l)",
+        "target": "Abamectin 35g/kg (35g/l) + Emamectin benzoate 35g/kg (40g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Emalusa 70SG, 75EC"
+  },
+  {
+    "name": "44",
+    "registered": [],
+    "company": "Daiwantin 5EC"
+  },
+  {
+    "name": "45",
+    "registered": [
+      {
+        "crop": "kg)",
+        "target": "Abamectin 18g/l (78g/kg) + Emamectin benzoate 2g/l (38g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Unimectin 20EC, 116WG"
+  },
+  {
+    "name": "46",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 47g/l + Emamectin benzoate 20g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Voi tuyệt vời 67EC"
+  },
+  {
+    "name": "47",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 35g/l + Emamectin benzoate 1g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Sieufatoc 36EC"
+  },
+  {
+    "name": "48",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 42g/l + Emamectin benzoate 0.2g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": ""
+  },
+  {
+    "name": "49",
+    "registered": [
+      {
+        "crop": "kg",
+        "target": "Abamectin 10g/kg + Emamectin benzoate 70g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": ""
+  },
+  {
+    "name": "50",
+    "registered": [],
+    "company": ""
+  },
+  {
+    "name": "51",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 43g/l + Emamectin benzoate 5g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": ""
+  },
+  {
+    "name": "52",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 18g/l + Emamectin benzoate 2g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": ""
+  },
+  {
+    "name": "53",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 20g/l + Emamectin benzoate 5g/l + Imidacloprid 120g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": ""
+  },
+  {
+    "name": "54",
+    "registered": [],
+    "company": "Abamectin 2% + Etoxazole"
+  },
+  {
+    "name": "55",
+    "registered": [
+      {
+        "crop": "l)",
+        "target": "Abamectin 3% (30g/l) + Etoxazole 12% (120g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": ""
+  },
+  {
+    "name": "56",
+    "registered": [],
+    "company": ""
+  },
+  {
+    "name": "57",
+    "registered": [],
+    "company": ""
+  },
+  {
+    "name": "58",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 50 g/l + Etoxazole 110 g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": ""
+  },
+  {
+    "name": "59",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 50 g/l + Etoxazole 200 g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": ""
+  },
+  {
+    "name": "60",
+    "registered": [],
+    "company": ""
+  },
+  {
+    "name": "61",
+    "registered": [],
+    "company": "Nabazole 20SC"
+  },
+  {
+    "name": "62",
+    "registered": [],
+    "company": "Abathi 10.5GR, 10ME"
+  },
+  {
+    "name": "63",
+    "registered": [
+      {
+        "crop": "kg",
+        "target": "Abamectin 5 g/kg + Fosthiazate 100 g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Foszatin 10.5GR"
+  },
+  {
+    "name": "64",
+    "registered": [],
+    "company": "ADU-Nonema 50GR"
+  },
+  {
+    "name": "65",
+    "registered": [],
+    "company": "Biofos 11GR"
+  },
+  {
+    "name": "66",
+    "registered": [],
+    "company": "Sunny 15GR"
+  },
+  {
+    "name": "67",
+    "registered": [],
+    "company": "Uron Extra 2.5EC"
+  },
+  {
+    "name": "68",
+    "registered": [],
+    "company": "Abamix 1.45WP"
+  },
+  {
+    "name": "69",
+    "registered": [
+      {
+        "crop": "l (25%)",
+        "target": "Abamectin 10g/l (1.8%) + Imidacloprid 98g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Talor 10.8EC, 26.8WP"
+  },
+  {
+    "name": "70",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 10g/l + Imidacloprid 90g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Aba-plus 100EC"
+  },
+  {
+    "name": "71",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 15g/l + Imidacloprid 90g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Emicide 105EC"
+  },
+  {
+    "name": "72",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 30g/l + Imidacloprid 90g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Nosauray 120EC"
+  },
+  {
+    "name": "73",
+    "registered": [
+      {
+        "crop": "kg)",
+        "target": "Abamectin 37g/l (108g/kg) + Imidacloprid 3g/l (27g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Vetsemex 40EC, 135WG"
+  },
+  {
+    "name": "74",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 35g/l + Imidacloprid 5g/l + Pyridaben 150g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Nospider 190EC"
+  },
+  {
+    "name": "75",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 18.5g/l + Imidacloprid 3.5g/l + Pyridaben 5.5g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Dugamite 27.5EC"
+  },
+  {
+    "name": "76",
+    "registered": [],
+    "company": "Forces Cap 12SC"
+  },
+  {
+    "name": "77",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 15g/l + Indoxacarb 50g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Sixsess 65EC"
+  },
+  {
+    "name": "78",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 36g/l + Indoxacarb 14g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Abacarb-HB 50EC"
+  },
+  {
+    "name": "79",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 30g/l + Indoxacarb 60g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Superworm 90SC"
+  },
+  {
+    "name": "80",
+    "registered": [
+      {
+        "crop": "kg)",
+        "target": "Abamectin 9g/l (18g/kg) + Lambda-cyhalothrin 45g/l (72g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Karatimec 54EC, 90WG"
+  },
+  {
+    "name": "81",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 36g/l + Lambda- cyhalothrin 39g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Actamec 75EC"
+  },
+  {
+    "name": "82",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 30g/l + Lambda- cyhalothrin 50g/l + Phoxim 19.9g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Bavella 99.9EC"
+  },
+  {
+    "name": "83",
+    "registered": [
+      {
+        "crop": "l)",
+        "target": "Abamectin 30g/l (20g/l)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "l)",
+        "target": "(20g/kg)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "l)",
+        "target": "(10g/l)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "l)",
+        "target": "(1g/l) + Lambda-cyhalothrin 50g/l (50g/l)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "l)",
+        "target": "(1g/kg)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "l)",
+        "target": "(30g/l)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "l)",
+        "target": "(110g/l) + Thiamethoxam 5g/l (50g/l)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "l)",
+        "target": "(400g/kg)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "l)",
+        "target": "(1g/l)",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      },
+      {
+        "crop": "l)",
+        "target": "(155g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Kakasuper 85EC, 120EW, 421WP, 41ME, 266SC"
+  },
+  {
+    "name": "84",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 1g/l + Matrine 5g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Ametrintox 6EC"
+  },
+  {
+    "name": "86",
+    "registered": [],
+    "company": "Miktox 2.0EC"
+  },
+  {
+    "name": "87",
+    "registered": [
+      {
+        "crop": "l (0.2%)",
+        "target": "Abamectin 20g/l (2.0%) + Matrine 2g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Sudoku 22EC"
+  },
+  {
+    "name": "88",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 35g/l + Matrine 1g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Newlitoc 36EC"
+  },
+  {
+    "name": "89",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 54g/l + Matrine 0.2g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Tinero 54.2EC"
+  },
+  {
+    "name": "90",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 50 g/l + Matrine 5 g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Amara 55EC"
+  },
+  {
+    "name": "91",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 50g/l + Matrine 25g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Abecyny 75EC"
+  },
+  {
+    "name": "92",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 20g/l + Methoxyfenozide 80g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Fenaba 100SC"
+  },
+  {
+    "name": "93",
+    "registered": [],
+    "company": "Amethoggo 10SC"
+  },
+  {
+    "name": "94",
+    "registered": [
+      {
+        "crop": "kg)",
+        "target": "Abamectin 4g/l (2g/kg) + Methylamine avermectin 35g/l (114g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Pompom 3.9EC, 11.6WG"
+  },
+  {
+    "name": "95",
+    "registered": [],
+    "company": "Abatap 30ME"
+  },
+  {
+    "name": "96",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 35 g/l + Permethrin 100g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Fisau 135EC"
+  },
+  {
+    "name": "97",
+    "registered": [],
+    "company": "Dotimec 9EC"
+  },
+  {
+    "name": "98",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 40 g/l + Permethrin 150 g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "SBC-Thon Trang 190EC"
+  },
+  {
+    "name": "100",
+    "registered": [],
+    "company": "Koimire 24.5EC"
+  },
+  {
+    "name": "101",
+    "registered": [
+      {
+        "crop": "l)",
+        "target": "Abamectin 0.5% (5g/l) + Petroleum oil 24.5% (245g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Soka 25 EC"
+  },
+  {
+    "name": "102",
+    "registered": [],
+    "company": "Feat 25EC"
+  },
+  {
+    "name": "103",
+    "registered": [],
+    "company": "Batas 25EC"
+  },
+  {
+    "name": "104",
+    "registered": [],
+    "company": "Visober 88.3EC"
+  },
+  {
+    "name": "105",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 55g/l + Petroleum oil 5g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Sword 60EC"
+  },
+  {
+    "name": "106",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 5g/l + Petroleum oil 395g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Aramectin 400EC"
+  },
+  {
+    "name": "108",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 9g/l + Petroleum oil 241g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Sieulitoc 250EC"
+  },
+  {
+    "name": "109",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 2g/l + Phoxim 198g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Super site 200EC"
+  },
+  {
+    "name": "110",
+    "registered": [],
+    "company": "Nara 37EC"
+  },
+  {
+    "name": "111",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 10g/l + Profenofos 190g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Drama 200EC"
+  },
+  {
+    "name": "112",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 10g/l + Profenofos 50g/l + Pyridaben 150g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Fidasuper 210EC"
+  },
+  {
+    "name": "113",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 6 g/l + Propargite 400 g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Mitetv 406ME"
+  },
+  {
+    "name": "114",
+    "registered": [
+      {
+        "crop": "kg",
+        "target": "Abamectin 116g/kg + Pymetrozine 550g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Abachezt 666WG"
+  },
+  {
+    "name": "115",
+    "registered": [],
+    "company": "Hadatin 6.8EC"
+  },
+  {
+    "name": "116",
+    "registered": [],
+    "company": "Ababen 10.5EC"
+  },
+  {
+    "name": "117",
+    "registered": [
+      {
+        "crop": "l",
+        "target": "Abamectin 18 g/l + Pyridaben 150 g",
+        "dose": "",
+        "phi": "",
+        "use": ""
+      }
+    ],
+    "company": "Aben 168EC"
+  }
+]

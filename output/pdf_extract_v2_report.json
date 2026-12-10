@@ -1,0 +1,265 @@
+{
+  "stats": {
+    "pages": 388,
+    "rows": 12917,
+    "active_blocks": 2401,
+    "no_active": 1
+  },
+  "products": 5814,
+  "companies": 1035,
+  "no_active_count": 1,
+  "no_active_sample": [
+    {
+      "page": 1,
+      "name": "NGHIỆP:"
+    }
+  ],
+  "sample": [
+    {
+      "name": "NGHIỆP:",
+      "active": "",
+      "active_stt": null,
+      "company": "",
+      "registered": [],
+      "page": 1,
+      "detail_source": "PDF 2026 (trang 1)"
+    },
+    {
+      "name": "Abacare 5EW",
+      "active": "Abamectin (min 90%)",
+      "active_stt": "1",
+      "company": "Công ty CP ACE Biochem Việt Nam",
+      "registered": [
+        {
+          "target": "nhện đỏ",
+          "crop": "chè, cam"
+        }
+      ],
+      "page": 1,
+      "detail_source": "PDF 2026 (trang 1)"
+    },
+    {
+      "name": "Abafax 1.8EC",
+      "active": "Abamectin (min 90%)",
+      "active_stt": "1",
+      "company": "Công ty TNHH SX - TM Tô Ba",
+      "registered": [
+        {
+          "target": "sâu đục thân, sâu cuốn lá",
+          "crop": "lúa"
+        },
+        {
+          "target": "bọ cánh tơ",
+          "crop": "chè"
+        }
+      ],
+      "page": 1,
+      "detail_source": "PDF 2026 (trang 1)"
+    },
+    {
+      "name": "Abagold 65EC",
+      "active": "Abamectin (min 90%)",
+      "active_stt": "1",
+      "company": "Công ty TNHH thuốc BVTV Mekong",
+      "registered": [
+        {
+          "target": "nhện gié, sâu cuốn lá",
+          "crop": "lúa"
+        },
+        {
+          "target": "nhện đỏ",
+          "crop": "cam"
+        },
+        {
+          "target": "bọ trĩ",
+          "crop": "chè"
+        }
+      ],
+      "page": 1,
+      "detail_source": "PDF 2026 (trang 1)"
+    },
+    {
+      "name": "Abagro 4.0EC",
+      "active": "Abamectin (min 90%)",
+      "active_stt": "1",
+      "company": "Asiagro Pacific Ltd",
+      "registered": [
+        {
+          "target": "sâu cuốn lá",
+          "crop": "lúa"
+        },
+        {
+          "target": "nhện đỏ",
+          "crop": "cam"
+        },
+        {
+          "target": "sâu xanh",
+          "crop": "lạc"
+        },
+        {
+          "target": "bọ trĩ",
+          "crop": "dưa"
+        },
+        {
+          "target": "hấu",
+          "crop": ""
+        },
+        {
+          "target": "sâu vẽ bùa",
+          "crop": "cà chua"
+        },
+        {
+          "target": "bọ trĩ",
+          "crop": "chè"
+        },
+        {
+          "target": "sâu tơ",
+          "crop": "cải bắp"
+        }
+      ],
+      "page": 1,
+      "detail_source": "PDF 2026 (trang 1)"
+    },
+    {
+      "name": "Sumi-Eight",
+      "active": "Diniconazole",
+      "active_stt": "410",
+      "company": "Công ty TNHH Hóa chất",
+      "registered": [
+        {
+          "target": "rỉ sắt",
+          "crop": "cà phê, hoa cúc"
+        },
+        {
+          "target": "lem lép hạt, đạo ôn",
+          "crop": "lúa"
+        },
+        {
+          "target": "phấn",
+          "crop": ""
+        }
+      ],
+      "page": 213,
+      "detail_source": "PDF 2026 (trang 213)"
+    },
+    {
+      "name": "12.5 WP",
+      "active": "Diniconazole",
+      "active_stt": "410",
+      "company": "Sumitomo Việt Nam",
+      "registered": [
+        {
+          "target": "trắng",
+          "crop": "cao su"
+        }
+      ],
+      "page": 213,
+      "detail_source": "PDF 2026 (trang 213)"
+    },
+    {
+      "name": "Topzol 250SC",
+      "active": "Diniconazole",
+      "active_stt": "410",
+      "company": "Công ty CP Kiên Nam",
+      "registered": [
+        {
+          "target": "rỉ sắt",
+          "crop": "cà phê"
+        },
+        {
+          "target": "đốm nâu",
+          "crop": "lạc"
+        },
+        {
+          "target": "phấn trắng",
+          "crop": "hoa hồng"
+        }
+      ],
+      "page": 213,
+      "detail_source": "PDF 2026 (trang 213)"
+    },
+    {
+      "name": "Mandifugi 32.5WP",
+      "active": "Diniconazole 2.5% (25g/kg) + Mancozeb 30% (300g/kg)",
+      "active_stt": "411",
+      "company": "Công ty TNHH XNK Kết Nông",
+      "registered": [
+        {
+          "target": "rỉ sắt",
+          "crop": "cà phê"
+        }
+      ],
+      "page": 213,
+      "detail_source": "PDF 2026 (trang 213)"
+    },
+    {
+      "name": "Mandini 325WP",
+      "active": "Diniconazole 2.5% (25g/kg) + Mancozeb 30% (300g/kg)",
+      "active_stt": "411",
+      "company": "Công ty TNHH BVTV Akita Việt Nam Tiền Giang",
+      "registered": [
+        {
+          "target": "rỉ sắt",
+          "crop": "cà phê"
+        }
+      ],
+      "page": 213,
+      "detail_source": "PDF 2026 (trang 213)"
+    },
+    {
+      "name": "200SC",
+      "active": "Isotianil (min 96%)",
+      "active_stt": "4",
+      "company": "",
+      "registered": [
+        {
+          "target": "xanh",
+          "crop": "cà chua"
+        }
+      ],
+      "page": 387,
+      "detail_source": "PDF 2026 (trang 387)"
+    },
+    {
+      "name": "280FS",
+      "active": "Isotianil 200g/l + Trifloxystrobin",
+      "active_stt": "5",
+      "company": "",
+      "registered": [],
+      "page": 387,
+      "detail_source": "PDF 2026 (trang 387)"
+    },
+    {
+      "name": "350ES",
+      "active": "Metalaxyl-M (min 91%)",
+      "active_stt": "7",
+      "company": "Việt Nam",
+      "registered": [
+        {
+          "target": "tạng)",
+          "crop": "ngô"
+        }
+      ],
+      "page": 387,
+      "detail_source": "PDF 2026 (trang 387)"
+    },
+    {
+      "name": "200FS",
+      "active": "Oxathiapiprolin",
+      "active_stt": "10",
+      "company": "Agriscience Việt Nam",
+      "registered": [],
+      "page": 387,
+      "detail_source": "PDF 2026 (trang 387)"
+    },
+    {
+      "name": "SAU THU HOẠCH.",
+      "active": "Triflumizole (min 99.38%)",
+      "active_stt": "12",
+      "company": "Việt Nam",
+      "registered": [],
+      "page": 388,
+      "detail_source": "PDF 2026 (trang 388)"
+    }
+  ]
+}
