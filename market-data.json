@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:18:34+00:00",
+  "updatedAt": "2026-12-11T12:02:58+00:00",
   "method": "Tự động tìm kiếm online hằng ngày cho giá phân bón, lúa gạo, cà phê và sầu riêng; giữ ngày cùng liên kết nguồn công khai",
   "groups": [
     {
@@ -8,30 +8,30 @@
       "items": [
         {
           "name": "Urê Cà Mau",
-          "price": "675.000 đồng/bao",
-          "detail": "Giá tham khảo theo bài đăng mới nhất tìm thấy",
-          "source": "Báo Hà Tĩnh",
-          "date": "2026-04-29",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVdLd01yZUgybEJIQ244ZklONXZEdXFrcFowNl9Td1Zjdk5NTEd4bmJndHhtWGtWWC1JX1V3cDl6WXNLRklvazN5ZnBYZWR5eXBBYk9CbHFJTkN5NEVYTk0wM2FJWkZ6UFY4ZmdRbU1DMXlQdVpWQWsxbWV3cWJHRnNER0ZYTFlFdjFXZFZ0TEpYa2FrOUJlUw?oc=5",
-          "sourceTitle": "Giá phân bón hôm nay 29/4/2026: Urê Cà Mau 675.000 đồng/bao"
+          "price": "660.000 – 690.000 đồng/bao",
+          "detail": "Giá tham khảo tổng hợp theo khu vực và thương hiệu",
+          "source": "Bảng Giá Nông Sản",
+          "date": "2026-12-11",
+          "url": "https://banggianongsan.com/bang-gia-phan-bon-hom-nay/",
+          "sourceTitle": "Bảng giá phân bón mới nhất ngày 11/12/2026"
         },
         {
           "name": "Urê Phú Mỹ",
           "price": "540.000 – 660.000 đồng/bao",
           "detail": "Giá tham khảo tổng hợp theo khu vực và thương hiệu",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-phan-bon-hom-nay/",
-          "sourceTitle": "Bảng giá phân bón mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá phân bón mới nhất ngày 11/12/2026"
         },
         {
           "name": "Urê Hà Bắc",
           "price": "560.000 – 590.000 đồng/bao",
           "detail": "Giá tham khảo tổng hợp theo khu vực và thương hiệu",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-phan-bon-hom-nay/",
-          "sourceTitle": "Bảng giá phân bón mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá phân bón mới nhất ngày 11/12/2026"
         }
       ]
     },
@@ -44,27 +44,27 @@
           "price": "950.000 – 980.000 đồng/bao",
           "detail": "Giá tham khảo tổng hợp theo khu vực và thương hiệu",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-phan-bon-hom-nay/",
-          "sourceTitle": "Bảng giá phân bón mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá phân bón mới nhất ngày 11/12/2026"
         },
         {
           "name": "NPK 20-20-15 Bình Điền",
           "price": "940.000 – 980.000 đồng/bao",
           "detail": "Giá tham khảo tổng hợp theo khu vực và thương hiệu",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-phan-bon-hom-nay/",
-          "sourceTitle": "Bảng giá phân bón mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá phân bón mới nhất ngày 11/12/2026"
         },
         {
           "name": "NPK 16-16-8",
           "price": "610.000 – 820.000 đồng/bao",
           "detail": "Giá tham khảo tổng hợp theo khu vực và thương hiệu",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-phan-bon-hom-nay/",
-          "sourceTitle": "Bảng giá phân bón mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá phân bón mới nhất ngày 11/12/2026"
         }
       ]
     },
@@ -77,27 +77,27 @@
           "price": "510.000 – 600.000 đồng/bao",
           "detail": "Giá tham khảo tổng hợp theo khu vực và thương hiệu",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-phan-bon-hom-nay/",
-          "sourceTitle": "Bảng giá phân bón mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá phân bón mới nhất ngày 11/12/2026"
         },
         {
           "name": "Lân Lâm Thao",
-          "price": "305.000 đồng/bao",
-          "detail": "Giá tham khảo theo bài đăng mới nhất tìm thấy",
-          "source": "Báo Đà Nẵng",
-          "date": "2026-05-19",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVnFDUjhWZUtaNWRwbEJ5OEhhVDVuQmlZcHV6N0pLeWUzQ1BqUlNKdVlRc0N6NEJjTUg0d1Jia0hnUFNEOHhRc0E3Tzg1eW1OdVZrb3BWZDNoaUpUT3ZTUlEwQ0NLdU1iSW5EZ3k3NzRqU1JWZzRrTEVDLVhhZ1dIazJIaExPTmxiUW5oa0tYV2xfanEyX1lGemQ0OGozOHc?oc=5",
-          "sourceTitle": "Giá phân bón hôm nay 19/5/2026: Lân Lâm Thao rẻ nhất 305.000 đồng"
+          "price": "250.000 – 310.000 đồng/bao",
+          "detail": "Giá tham khảo tổng hợp theo khu vực và thương hiệu",
+          "source": "Bảng Giá Nông Sản",
+          "date": "2026-12-11",
+          "url": "https://banggianongsan.com/bang-gia-phan-bon-hom-nay/",
+          "sourceTitle": "Bảng giá phân bón mới nhất ngày 11/12/2026"
         },
         {
           "name": "DAP",
           "price": "840.000 – 1.300.000 đồng/bao",
           "detail": "Giá tham khảo tổng hợp theo khu vực và thương hiệu",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-phan-bon-hom-nay/",
-          "sourceTitle": "Bảng giá phân bón mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá phân bón mới nhất ngày 11/12/2026"
         }
       ]
     },
@@ -107,39 +107,39 @@
       "items": [
         {
           "name": "Lúa OM 18",
-          "price": "7.600 – 7.800 đồng/kg",
+          "price": "7.500 – 7.700 đồng/kg",
           "detail": "Giá tham khảo tại Đồng bằng sông Cửu Long",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/gia-lua-gao-hom-nay/",
-          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 11/12/2026"
         },
         {
           "name": "Lúa Đài Thơm 8",
-          "price": "7.700 – 7.800 đồng/kg",
+          "price": "7.600 – 7.700 đồng/kg",
           "detail": "Giá tham khảo tại Đồng bằng sông Cửu Long",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/gia-lua-gao-hom-nay/",
-          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 11/12/2026"
         },
         {
           "name": "Lúa IR 50404",
-          "price": "6.800 – 7.000 đồng/kg",
+          "price": "5.900 – 6.000 đồng/kg",
           "detail": "Giá tham khảo tại Đồng bằng sông Cửu Long",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/gia-lua-gao-hom-nay/",
-          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 11/12/2026"
         },
         {
           "name": "Lúa OM 5451",
-          "price": "7.300 – 7.500 đồng/kg",
+          "price": "7.200 – 7.300 đồng/kg",
           "detail": "Giá tham khảo tại Đồng bằng sông Cửu Long",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/gia-lua-gao-hom-nay/",
-          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 11/12/2026"
         }
       ]
     },
@@ -152,36 +152,36 @@
           "price": "11.100 – 11.200 đồng/kg",
           "detail": "Giá tham khảo tại Đồng bằng sông Cửu Long",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/gia-lua-gao-hom-nay/",
-          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 11/12/2026"
         },
         {
           "name": "Gạo NL IR 504",
           "price": "9.200 – 9.350 đồng/kg",
           "detail": "Giá tham khảo tại Đồng bằng sông Cửu Long",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/gia-lua-gao-hom-nay/",
-          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 11/12/2026"
         },
         {
           "name": "Gạo Thơm Jasmine",
           "price": "13.000 – 20.500 đồng/kg",
           "detail": "Giá tham khảo tại Đồng bằng sông Cửu Long",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/gia-lua-gao-hom-nay/",
-          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 11/12/2026"
         },
         {
           "name": "Gạo Đài Thơm",
           "price": "15.000 – 16.000 đồng/kg",
           "detail": "Giá tham khảo tại Đồng bằng sông Cửu Long",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/gia-lua-gao-hom-nay/",
-          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 08/12/2026"
+          "sourceTitle": "Bảng giá lúa gạo mới nhất ngày 11/12/2026"
         }
       ]
     },
@@ -191,39 +191,39 @@
       "items": [
         {
           "name": "Cà phê Đắk Lắk",
-          "price": "73.600 đồng/kg",
+          "price": "72.000 đồng/kg",
           "detail": "Giá thu mua cà phê nhân xô tại địa phương",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-ca-phe/",
-          "sourceTitle": "Bảng giá cập nhật ngày 08/12/2026"
+          "sourceTitle": "Bảng giá cập nhật ngày 11/12/2026"
         },
         {
           "name": "Cà phê Đắk Nông",
-          "price": "74.000 đồng/kg",
+          "price": "72.300 đồng/kg",
           "detail": "Giá thu mua cà phê nhân xô tại địa phương",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-ca-phe/",
-          "sourceTitle": "Bảng giá cập nhật ngày 08/12/2026"
+          "sourceTitle": "Bảng giá cập nhật ngày 11/12/2026"
         },
         {
           "name": "Cà phê Gia Lai",
-          "price": "73.600 đồng/kg",
+          "price": "72.000 đồng/kg",
           "detail": "Giá thu mua cà phê nhân xô tại địa phương",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-ca-phe/",
-          "sourceTitle": "Bảng giá cập nhật ngày 08/12/2026"
+          "sourceTitle": "Bảng giá cập nhật ngày 11/12/2026"
         },
         {
           "name": "Cà phê Lâm Đồng",
-          "price": "72.600 đồng/kg",
+          "price": "71.500 đồng/kg",
           "detail": "Giá thu mua cà phê nhân xô tại địa phương",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-ca-phe/",
-          "sourceTitle": "Bảng giá cập nhật ngày 08/12/2026"
+          "sourceTitle": "Bảng giá cập nhật ngày 11/12/2026"
         }
       ]
     },
@@ -233,39 +233,39 @@
       "items": [
         {
           "name": "Sầu Thái loại A – ĐBSCL",
-          "price": "132.000 – 150.000 đồng/kg",
+          "price": "126.000 – 130.000 đồng/kg",
           "detail": "Giá thu mua tham khảo tại ĐBSCL",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-sau-rieng/",
-          "sourceTitle": "Bảng giá cập nhật ngày 08/12/2026"
+          "sourceTitle": "Bảng giá cập nhật ngày 11/12/2026"
         },
         {
           "name": "Sầu Thái loại B – ĐBSCL",
-          "price": "114.000 – 128.000 đồng/kg",
+          "price": "108.000 – 110.000 đồng/kg",
           "detail": "Giá thu mua tham khảo tại ĐBSCL",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-sau-rieng/",
-          "sourceTitle": "Bảng giá cập nhật ngày 08/12/2026"
+          "sourceTitle": "Bảng giá cập nhật ngày 11/12/2026"
         },
         {
           "name": "Sầu riêng Ri6 loại A – ĐBSCL",
-          "price": "80.000 – 83.000 đồng/kg",
+          "price": "80.000 – 84.000 đồng/kg",
           "detail": "Giá thu mua tham khảo tại ĐBSCL",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-sau-rieng/",
-          "sourceTitle": "Bảng giá cập nhật ngày 08/12/2026"
+          "sourceTitle": "Bảng giá cập nhật ngày 11/12/2026"
         },
         {
           "name": "Sầu riêng Ri6 loại B – ĐBSCL",
-          "price": "65.000 – 67.000 đồng/kg",
+          "price": "60.000 – 67.000 đồng/kg",
           "detail": "Giá thu mua tham khảo tại ĐBSCL",
           "source": "Bảng Giá Nông Sản",
-          "date": "2026-12-08",
+          "date": "2026-12-11",
           "url": "https://banggianongsan.com/bang-gia-sau-rieng/",
-          "sourceTitle": "Bảng giá cập nhật ngày 08/12/2026"
+          "sourceTitle": "Bảng giá cập nhật ngày 11/12/2026"
         }
       ]
     }
