@@ -390,3 +390,10 @@ input,textarea,select,[contenteditable="true"]{-webkit-touch-callout:default;use
 /* User-supplied product package photos: preserve full pack in the catalog frame. */
 .catalog-photo.product-user-photo { background: #f5f8f5; }
 .catalog-photo.product-user-photo img { width: 100%; height: 100%; object-fit: contain; object-position: center; padding: 8px; filter: none; }
+
+/* Zingard featured artwork: fill the complete media frame */
+.featured-zingard .featured-media{padding:0;background:#fff}
+.featured-zingard .featured-media:before{display:none}
+.featured-zingard .featured-media>img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;filter:none;transform:none}
+@media(max-width:980px){.featured-zingard .featured-media{min-height:430px}}
+@media(max-width:620px){.featured-zingard .featured-media{min-height:320px}.featured-zingard .featured-media>img{object-position:center}}
