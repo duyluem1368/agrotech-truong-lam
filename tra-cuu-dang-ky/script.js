@@ -20,18 +20,75 @@ document.addEventListener('DOMContentLoaded', () => {
             item.group.toLowerCase().includes(q)
         );
 
-        if (!matched) {
-            reportContainer.innerHTML = `
-                <div class="no-results">
-                    <div class="no-results-icon">🔍</div>
-                    <h3>Không tìm thấy báo cáo cho hoạt chất "${query}"</h3>
-                    <p>Hệ thống hiện đã tích hợp báo cáo chuẩn Suman cho các hoạt chất: <strong>Nitenpyram, Mandipropamid, Spiromesifen, Broflanilide</strong>. Vui lòng thử lại với từ khóa trên.</p>
-                </div>
-            `;
+        if (matched) {
+            renderDossierCard(matched);
             return;
         }
 
-        renderDossierCard(matched);
+        const vietnamMatches = (window.VN_CATALOG || []).filter(item =>
+            item.active.toLowerCase().includes(q)
+        );
+        if (vietnamMatches.length) {
+            renderVietnamCatalogReport(query, vietnamMatches);
+            return;
+        }
+
+        renderNewActiveReport(query);
+    }
+
+    function escapeHtml(value) {
+        return String(value || '').replace(/[&<>'"]/g, char => ({
+            '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
+        })[char]);
+    }
+
+    function renderVietnamCatalogReport(query, matches) {
+        const rows = matches.flatMap(item => item.records.map(record => ({
+            ...record, active: item.active
+        })));
+        reportContainer.innerHTML = `
+            <div class="dossier-report">
+                <div class="report-header">
+                    <div class="report-title-row">
+                        <div>
+                            <h2>Kết quả tra cứu: ${escapeHtml(query)}</h2>
+                            <p class="report-subtitle">Nguồn nền: Phụ lục I Thông tư 75/2025/TT-BNNMT · ${matches.length} công thức hoạt chất phù hợp</p>
+                        </div>
+                        <span class="status-tag status-pending">Dữ liệu Việt Nam · Chưa đối chiếu quốc tế</span>
+                    </div>
+                    <div class="report-stats-grid">
+                        <div class="stat-card"><span class="number">${matches.length}</span><span class="label">Công thức hoạt chất</span></div>
+                        <div class="stat-card"><span class="number">${rows.length}</span><span class="label">Bản ghi sản phẩm</span></div>
+                        <div class="stat-card"><span class="number">—</span><span class="label">CIB&RC đang đối chiếu</span></div>
+                        <div class="stat-card"><span class="number">—</span><span class="label">ICAMA đang đối chiếu</span></div>
+                    </div>
+                </div>
+                <div class="report-body">
+                    <div class="summary-box"><strong>Kết luận sơ bộ:</strong> Từ khóa xuất hiện trong Danh mục thuốc BVTV được phép sử dụng tại Việt Nam. Bảng dưới đây là dữ liệu trích xuất từ tài liệu nguồn; cần kiểm tra lại bản PDF pháp quy trước khi sử dụng cho hồ sơ đăng ký.</div>
+                    <h3 class="report-section-title">1. Bản ghi tại Việt Nam</h3>
+                    <div class="table-scroll"><table class="dossier-table">
+                        <thead><tr><th>STT</th><th>Hoạt chất / Công thức</th><th>Tên thương phẩm</th><th>Cây trồng – đối tượng</th><th>Đơn vị đăng ký</th><th>Trang nguồn</th></tr></thead>
+                        <tbody>${rows.map(r => `<tr><td>${escapeHtml(r.stt)}</td><td><strong>${escapeHtml(r.active)}</strong></td><td>${escapeHtml(r.trade)}</td><td>${escapeHtml(r.pest)}</td><td>${escapeHtml(r.applicant)}</td><td>${escapeHtml(r.page)}</td></tr>`).join('')}</tbody>
+                    </table></div>
+                    <h3 class="report-section-title">2. Đối chiếu quốc tế</h3>
+                    <div class="summary-box"><strong>Ấn Độ – CIB&RC:</strong> Chưa có bản ghi đã xác minh trong kho hiện tại.<br><strong>Trung Quốc – ICAMA:</strong> Chưa có bản ghi đã xác minh trong kho hiện tại. Hệ thống không tự tạo số đăng ký.</div>
+                </div>
+            </div>`;
+    }
+
+    function renderNewActiveReport(query) {
+        reportContainer.innerHTML = `
+            <div class="dossier-report">
+                <div class="report-header"><div class="report-title-row"><div><h2>Hồ sơ sơ bộ: ${escapeHtml(query)}</h2><p class="report-subtitle">Hoạt chất mới hoặc chưa nhận diện trong kho dữ liệu hiện tại</p></div><span class="status-tag status-pending">Cần thẩm định đăng ký mới</span></div></div>
+                <div class="report-body">
+                    <div class="summary-box"><strong>Tình trạng Việt Nam:</strong> Không tìm thấy từ khóa này trong dữ liệu đã trích xuất từ Phụ lục I Thông tư 75/2025. Điều này không tự động khẳng định hoạt chất bị cấm; cần kiểm tra tên đồng nghĩa, CAS và tài liệu pháp quy gốc.</div>
+                    <table class="dossier-table"><thead><tr><th>Thị trường</th><th>Kết quả hiện tại</th><th>Hành động đề xuất</th></tr></thead><tbody>
+                        <tr><td>🇻🇳 Việt Nam</td><td>Chưa tìm thấy trong kho</td><td>Kiểm tra tên đồng nghĩa/CAS và quy trình đăng ký hoạt chất mới</td></tr>
+                        <tr><td>🇮🇳 CIB&RC Ấn Độ</td><td>Chưa đối chiếu</td><td>Tra cứu technical, 9(3), 9(4) và formulation</td></tr>
+                        <tr><td>🇨🇳 ICAMA Trung Quốc</td><td>Chưa đối chiếu</td><td>Tra cứu số PD/LS, registrant và công thức</td></tr>
+                    </tbody></table>
+                </div>
+            </div>`;
     }
 
     function renderDossierCard(item) {
