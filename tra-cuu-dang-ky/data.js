@@ -1,49 +1,123 @@
-window.DOSSIER_DATA = [
+window.DOSSIER_DATABASE = [
   {
-    "id": "broflanilide",
-    "active": "Broflanilide",
-    "cas": "1207727-04-5",
-    "irac": "Nhóm 30 (GABA-gated chloride channel allosteric modulator)",
-    "summary": "Thuốc trừ sâu thế hệ mới cấu trúc meta-diamide, không kháng chéo với Fipronil, hiệu lực cực cao trên sâu tơ, bọ nhảy, sâu keo và mối. Bản quyền gốc Mitsui Chemicals / BASF.",
-    "vietnam": [
+    "id": "nitenpyram",
+    "active": "Nitenpyram",
+    "cas": "120738-89-8",
+    "group": "Thuốc trừ sâu · Neonicotinoid",
+    "irac": "IRAC Nhóm 4A (Neonicotinoid - Nicotinic acetylcholine receptor agonist)",
+    "summary": "Neonicotinoid tác động nhanh, lưu dẫn mạnh; hoạt chất chủ lực trừ rầy nâu hại lúa, bọ phấn trắng sắn, rệp, rệp sáp và bọ trĩ. Danh mục VN có rất nhiều công thức đơn và hỗn hợp (47 công thức trong báo cáo Suman).",
+    "stats": {
+      "total_formulations": 47,
+      "india_94": 4,
+      "india_93": 43,
+      "vietnam_listed": 42
+    },
+    "priorities": [
       {
-        "product": "Exponus 300SC (Khảo nghiệm)",
-        "formulation": "300 g/L SC",
-        "target": "Sâu tơ, bọ nhảy / Bắp cải, rau màu",
-        "applicant": "BASF Vietnam / Đang khảo nghiệm diện rộng",
-        "status": "Đang hoàn thiện hồ sơ đăng ký chính thức"
+        "product": "Nitenpyram 20% + Pymetrozine 60% DF (WG)",
+        "status": "9(4) Nội địa · Đã có tại VN (tương đương)",
+        "rationale": "Hồ sơ 9(4); khoảng 15 tên thương phẩm 80WG tại VN; phổ rộng nhất: rầy nâu/lúa, bọ phấn trắng/sắn, rệp sáp/cà phê, rệp muội/đậu tương, ngô, mía."
+      },
+      {
+        "product": "Nitenpyram 25% SP",
+        "status": "9(4) Nội địa · Hàm lượng mới",
+        "rationale": "Mức độ sẵn sàng cao từ Ấn Độ; phù hợp thay thế các dòng bột hòa nước truyền thống với chi phí cạnh tranh."
+      },
+      {
+        "product": "Nitenpyram 15% + Pyriproxyfen 20% EC",
+        "status": "9(4) Nội địa · Mới tại VN",
+        "rationale": "Hỗn hợp diệt rầy và ức chế lột xác trứng côn trùng, mở rộng phổ tác dụng trên rầy nâu và bọ phấn trắng."
+      }
+    ],
+    "formulations": [
+      {
+        "no": 1,
+        "product": "Nitenpyram 25% SP",
+        "india": "9(4) Nội địa",
+        "vn_status": "Hoạt chất/tổ hợp đã có - hàm lượng mới",
+        "crop_pest": "Rầy nâu, rầy lưng trắng / Lúa; Bọ phấn trắng / Sắn",
+        "applicant": "DM 9(4) STT 562 (DM đăng ký STT 210)",
+        "note": "Hàm lượng SP phổ biến tại Ấn Độ"
+      },
+      {
+        "no": 2,
+        "product": "Nitenpyram 20% + Pymetrozine 60% DF",
+        "india": "9(4) Nội địa",
+        "vn_status": "Đã có trong Danh mục VN (tương đương)",
+        "crop_pest": "Rầy nâu / Lúa; Bọ phấn / Sắn; Rệp sáp / Cà phê",
+        "applicant": "STT 1343, STT 1351 (80WG)",
+        "note": "DF (Ấn Độ) tương đương WG (VN)"
+      },
+      {
+        "no": 3,
+        "product": "Nitenpyram 15% + Pyriproxyfen 20% EC",
+        "india": "9(4) Nội địa",
+        "vn_status": "Mới tại VN - đi đầu thị trường",
+        "crop_pest": "Rầy nâu / Lúa; Bọ phấn trắng / Sắn",
+        "applicant": "DM 9(4) STT 889",
+        "note": "Hỗn hợp lưu dẫn kết hợp điều hòa sinh trưởng"
+      },
+      {
+        "no": 4,
+        "product": "Nitenpyram 10% SL / 10% EC",
+        "india": "9(3) Xuất khẩu - công thức mới",
+        "vn_status": "Đã có trong Danh mục VN",
+        "crop_pest": "Rầy nâu / Lúa; Bọ trĩ / Điều",
+        "applicant": "STT 1328, 1329, 1332",
+        "note": "Đã có sẵn đăng ký thương mại tại VN"
       }
     ],
     "india": [
       {
-        "registration": "RC 438th / 440th Approval (9(3) TI/FIM)",
-        "product": "Exponus® (Broflanilide 300 g/L SC)",
-        "company": "BASF India Limited",
-        "formulation": "300 g/L SC",
-        "type": "9(3) Thương mại chính thức"
+        "registration": "CIB&RC 9(4) Domestic",
+        "product": "Nitenpyram 25% SP",
+        "company": "Indian 9(4) Registrants",
+        "formulation": "25% SP",
+        "type": "9(4) Nội địa Ấn Độ"
       },
       {
-        "registration": "CIB&RC 9(3) Approval",
-        "product": "Broflanilide 4.2% SC / Premixes",
-        "company": "Multiple Registrants",
-        "formulation": "4.2% SC",
-        "type": "9(3) Hỗn hợp"
+        "registration": "CIB&RC 9(4) Domestic",
+        "product": "Nitenpyram 20% + Pymetrozine 60% DF",
+        "company": "CIB&RC Approved Formulators",
+        "formulation": "DF (WG equivalent)",
+        "type": "9(4) Nội địa Ấn Độ"
+      },
+      {
+        "registration": "CIB&RC 9(3) FIM",
+        "product": "Nitenpyram 10% SL / 50 SP",
+        "company": "Coromandel International & Generics",
+        "formulation": "SL / SP / WDG",
+        "type": "9(3) Xuất khẩu / Thương mại"
       }
     ],
     "china": [
       {
-        "registration": "PD20210086",
-        "product": "Broflanilide 100g/L SC (格力高®)",
-        "company": "BASF SE / Mitsui Chemicals Agro",
-        "formulation": "100 g/L SC",
-        "type": "Đăng ký gốc (PD)"
+        "registration": "PD20150112",
+        "product": "Nitenpyram Technical (烯啶虫胺原药)",
+        "company": "Nantong Baoye Chemical Co., Ltd.",
+        "formulation": "98% TC",
+        "type": "Nguyên liệu kỹ thuật gốc (ICAMA)"
       },
       {
-        "registration": "PD202107xx",
-        "product": "Broflanilide 5% SC (芙利亚®)",
-        "company": "Sino-Agri / Rotam China",
-        "formulation": "5% SC",
-        "type": "Liên danh thương mại"
+        "registration": "PD20190823",
+        "product": "Nitenpyram 10% SL",
+        "company": "Jiangsu Ruidi Chemical Co., Ltd.",
+        "formulation": "10% SL",
+        "type": "Đăng ký thành phẩm nội địa TQ"
+      },
+      {
+        "registration": "PD20201456",
+        "product": "Nitenpyram 20% SP",
+        "company": "Shandong Weifang Rainbow Chemical",
+        "formulation": "20% SP",
+        "type": "Đăng ký thành phẩm nội địa TQ"
+      },
+      {
+        "registration": "PD20210342",
+        "product": "Nitenpyram 50% WDG",
+        "company": "Hebei Veyong Bio-Chemical Co., Ltd.",
+        "formulation": "50% WDG",
+        "type": "Cốm phân tán nước cao cấp"
       }
     ]
   },
@@ -51,47 +125,70 @@ window.DOSSIER_DATA = [
     "id": "mandipropamid",
     "active": "Mandipropamid",
     "cas": "374726-62-2",
-    "frac": "Nhóm 40 (CAA Fungicide - Cellulose biosynthesis inhibitor)",
-    "summary": "Thuốc trừ nấm bệnh chuyên đặc trị sương mai, nứt thân xì mủ trên sầu riêng và cây ăn quả. Bằng sáng chế gốc Syngenta đã hết hạn (tháng 05/2021), hoàn toàn tự do pháp lý để đăng ký generic.",
-    "vietnam": [
+    "group": "Thuốc trừ bệnh · FRAC 40",
+    "irac": "FRAC Nhóm 40 (CAA Fungicide - Cellulose biosynthesis inhibitor)",
+    "summary": "Thuốc trừ nấm nhóm CAA chuyên đặc trị nấm noãn (Oomycetes): sương mai, mốc sương, Phytophthora gây thối quả, xì mủ. Tại Việt Nam hiện chỉ có dạng hỗn hợp; Mandipropamid đơn chất 23.4% SC là cơ hội đi đầu thị trường.",
+    "stats": {
+      "total_formulations": 4,
+      "india_94": 1,
+      "india_93": 3,
+      "vietnam_listed": 2
+    },
+    "priorities": [
       {
-        "product": "Revus 250SC",
-        "formulation": "250 g/L SC",
-        "target": "Sương mai / Cà chua, dưa chuột; Nứt thân xì mủ / Sầu riêng",
-        "applicant": "Syngenta Vietnam",
-        "status": "Đã có trong Danh mục (STT 1496)"
+        "product": "Mandipropamid 23.4% SC",
+        "status": "9(4) Nội địa · Mới tại VN",
+        "rationale": "Sản phẩm đơn đầu tiên tại VN cho sương mai vải, thối quả sầu riêng, sương mai cà chua và khoai tây."
       },
       {
-        "product": "Mandipropamid + Fosetyl-Al",
-        "formulation": "SC / WG",
-        "target": "Xì mủ thối rễ / Cây có múi, sầu riêng",
-        "applicant": "Các đơn vị khảo nghiệm bổ sung",
-        "status": "Tiềm năng đăng ký mới cực lớn"
+        "product": "Oxathiapiprolin 2.77% + Mandipropamid 23.08% SC",
+        "status": "9(3) Xuất khẩu · Đã có tại VN",
+        "rationale": "Tương đương STT 2460 (Orande 280SC) đặc trị xì mủ cam, thối quả sầu riêng."
+      }
+    ],
+    "formulations": [
+      {
+        "no": 1,
+        "product": "Mandipropamid 23.4% SC",
+        "india": "9(4) Nội địa",
+        "vn_status": "Mới tại VN - đi đầu thị trường",
+        "crop_pest": "Sương mai / Cà chua, khoai tây; Thối quả / Sầu riêng",
+        "applicant": "DM 9(4) STT 510 (DM đăng ký STT 497)",
+        "note": "Sản phẩm đơn độc quyền tiềm năng lớn"
+      },
+      {
+        "no": 2,
+        "product": "Oxathiapiprolin 2.77% + Mandipropamid 23.08% SC",
+        "india": "9(3) Xuất khẩu - sẵn có",
+        "vn_status": "Đã có trong Danh mục VN (tương đương)",
+        "crop_pest": "Sương mai / Vải; Xì mủ / Cam; Thối quả / Sầu riêng",
+        "applicant": "STT 2460 (Orande 280SC)",
+        "note": "Khác biệt cách ghi % w/w và g/L"
       }
     ],
     "india": [
       {
-        "registration": "CIB&RC 9(3) Regular",
-        "product": "Revus / Mandipropamid 23.4% SC",
-        "company": "Syngenta India Ltd",
+        "registration": "CIB&RC 9(4) Domestic",
+        "product": "Mandipropamid 23.4% SC",
+        "company": "Syngenta India & 9(4) Partners",
         "formulation": "23.4% SC (250 g/L)",
-        "type": "9(3) Thương mại"
+        "type": "9(4) Nội địa Ấn Độ"
       },
       {
-        "registration": "CIB&RC 9(4) Me-too",
-        "product": "Mandipropamid 25% SC",
-        "company": "Local Indian Agrochemical Formulators",
-        "formulation": "25% SC",
-        "type": "9(4) Me-too"
+        "registration": "CIB&RC 9(3) FIM",
+        "product": "Mandipropamid + Mancozeb WG / Oxathiapiprolin SC",
+        "company": "Syngenta India Limited",
+        "formulation": "WG / SC",
+        "type": "9(3) Xuất khẩu"
       }
     ],
     "china": [
       {
         "registration": "LS20072478 / PD20102138",
         "product": "Mandipropamid Technical (双炔酰菌胺原药)",
-        "company": "Syngenta Crop Protection (Swiss) / Nantong",
+        "company": "Syngenta Crop Protection / Nantong",
         "formulation": "96% - 98% TC",
-        "type": "Nguyên liệu kỹ thuật gốc"
+        "type": "Nguyên liệu kỹ thuật gốc ICAMA"
       },
       {
         "registration": "PD20102139 / PD20142151",
@@ -101,11 +198,11 @@ window.DOSSIER_DATA = [
         "type": "Thành phẩm chính thức"
       },
       {
-        "registration": "Đăng ký mới (2021-2026)",
-        "product": "Generic Technical & Premixes",
-        "company": "Jiangsu Wangran, Hubei Interlong, Fengdeng",
-        "formulation": "97% TC / SC / WG",
-        "type": "Generic nội địa TQ"
+        "registration": "PD2021-2026 Generic",
+        "product": "Mandipropamid Technical & Formulations",
+        "company": "Jiangsu Wangran, Hubei Interlong",
+        "formulation": "TC / SC / WG",
+        "type": "Đăng ký generic nội địa TQ"
       }
     ]
   },
@@ -113,31 +210,61 @@ window.DOSSIER_DATA = [
     "id": "spiromesifen",
     "active": "Spiromesifen",
     "cas": "283594-90-1",
-    "irac": "Nhóm 23 (Tetronic acid - Lipid biosynthesis inhibitor)",
-    "summary": "Hoạt chất trừ nhện đỏ, nhện trắng và bọ phấn cực mạnh trên cây có múi, chè, sầu riêng và rau màu. Bản quyền Bayer đã hết hạn, nguồn cung nguyên liệu từ Trung Quốc (Runfeng) và Ấn Độ.",
-    "vietnam": [
+    "group": "Thuốc trừ nhện · IRAC 23",
+    "irac": "IRAC Nhóm 23 (Tetronic acid - Lipid biosynthesis inhibitor)",
+    "summary": "Hoạt chất nhóm axit tetronic ức chế tổng hợp lipid, diệt mọi giai đoạn của nhện và bọ phấn. Spiromesifen 22.9% SC (9(4)) trùng công thức STT 1496 (Oberon 240SC); hỗn hợp 3 hoạt chất là sản phẩm mới tại VN.",
+    "stats": {
+      "total_formulations": 6,
+      "india_94": 2,
+      "india_93": 4,
+      "vietnam_listed": 5
+    },
+    "priorities": [
       {
-        "product": "Oberon 240SC",
-        "formulation": "240 g/L SC (22.8% w/w)",
-        "target": "Nhện đỏ, bọ phấn / Cam, chè, sầu riêng",
-        "applicant": "Bayer Vietnam",
-        "status": "Đã có trong Danh mục (STT tiêu chuẩn)"
+        "product": "Spiromesifen 22.9% SC",
+        "status": "9(4) Nội địa · Đã có tại VN",
+        "rationale": "Trùng công thức STT 1496, tương đương Oberon 240SC phục vụ toàn bộ phân khúc nhện đỏ cây ăn trái, chè, rau."
+      },
+      {
+        "product": "Spiromesifen 15% + Hexythiazox 2.2% + Abamectin 1.15% SC",
+        "status": "9(4) Nội địa · Mới tại VN",
+        "rationale": "Hỗn hợp 3 cơ chế trừ nhện (diệt trứng + nhện non + trưởng thành) chưa từng có tại VN."
+      }
+    ],
+    "formulations": [
+      {
+        "no": 1,
+        "product": "Spiromesifen 22.9% SC",
+        "india": "9(4) Nội địa",
+        "vn_status": "Đã có trong Danh mục VN",
+        "crop_pest": "Nhện đỏ / Ớt, cam, chè, xoài, hoa hồng; Lạc",
+        "applicant": "DM 9(4) STT 715 (DM đăng ký STT 262)",
+        "note": "Trùng khớp STT 1496"
+      },
+      {
+        "no": 2,
+        "product": "Spiromesifen 15% + Hexythiazox 2.2% + Abamectin 1.15% SC",
+        "india": "9(4) Nội địa",
+        "vn_status": "Mới tại VN - đi đầu thị trường",
+        "crop_pest": "Nhện đỏ / Cam, chè, ớt; Nhện gié / Lúa",
+        "applicant": "DM 9(4) STT 714 (DM đăng ký STT 862)",
+        "note": "Hỗn hợp 3 cơ chế đột phá"
       }
     ],
     "india": [
       {
-        "registration": "CIB&RC 9(3) FIM",
-        "product": "Oberon / Spiromesifen 22.9% SC",
+        "registration": "CIB&RC 9(4) Domestic",
+        "product": "Spiromesifen 22.9% SC",
         "company": "Bayer India / Best Agrolife Ltd",
         "formulation": "22.9% SC",
-        "type": "9(3) Thương mại nội địa"
+        "type": "9(4) Nội địa Ấn Độ"
       },
       {
-        "registration": "CIB&RC 9(4) Me-too",
-        "product": "Spiromesifen 22.9% SC",
-        "company": "Multiple Indian Generics",
-        "formulation": "22.9% SC",
-        "type": "9(4) Me-too"
+        "registration": "CIB&RC 9(3) FIM",
+        "product": "Spiromesifen 240 g/L SC",
+        "company": "Bayer CropScience",
+        "formulation": "240 g/L SC",
+        "type": "9(3) Thương mại"
       }
     ],
     "china": [
@@ -146,10 +273,10 @@ window.DOSSIER_DATA = [
         "product": "Spiromesifen TC 98% & SC 240g/L",
         "company": "Shandong Weifang Rainbow Chemical (润丰)",
         "formulation": "98% TC / 240g/L SC",
-        "type": "Chỉ xuất khẩu (Panama, Mexico, New Zealand)"
+        "type": "Chỉ xuất khẩu (Panama, Mexico)"
       },
       {
-        "registration": "Bayer Original Patent",
+        "registration": "Bayer Global Patent",
         "product": "Oberon / Forbid 240 SC",
         "company": "Bayer CropScience (Đức)",
         "formulation": "240 g/L SC",
@@ -158,235 +285,75 @@ window.DOSSIER_DATA = [
     ]
   },
   {
-    "id": "nitenpyram",
-    "active": "Nitenpyram",
-    "cas": "120738-89-8",
-    "irac": "Nhóm 4A (Neonicotinoid - Nicotinic acetylcholine receptor agonist)",
-    "summary": "Thuốc trừ sâu chích hút lưu dẫn nhanh (rầy nâu, bọ trĩ, rệp sáp). Hiệu lực sốc cực cao trên lúa và rau màu. Thường phối hợp với Pymetrozine hoặc Dinotefuran.",
-    "vietnam": [
+    "id": "broflanilide",
+    "active": "Broflanilide",
+    "cas": "1207727-04-5",
+    "group": "Thuốc trừ sâu · IRAC 30",
+    "irac": "IRAC Nhóm 30 (GABA-gated chloride channel allosteric modulator)",
+    "summary": "Meta-diamide cấu trúc mới trên thụ thể GABA, không kháng chéo với Fipronil; chuyên trị sâu tơ, bọ nhảy, sâu keo và mối. Bản quyền gốc Mitsui Chemicals / BASF.",
+    "stats": {
+      "total_formulations": 3,
+      "india_94": 1,
+      "india_93": 2,
+      "vietnam_listed": 1
+    },
+    "priorities": [
       {
-        "product": "Bestox / Nitenpyram formulations",
-        "formulation": "10SL, 20SP, 50WDG",
-        "target": "Rầy nâu / Lúa; Bọ trĩ / Xoài, lúa",
-        "applicant": "Nhiều doanh nghiệp phân phối trong nước",
-        "status": "Đã có trong Danh mục (Thông tư 75)"
+        "product": "Broflanilide 300 g/L SC",
+        "status": "9(4) Nội địa · Hàm lượng mới",
+        "rationale": "VN hiện chỉ có Brofreya 5SC của Mitsui; hàm lượng cao 300 g/L SC là hướng đi mới ít cạnh tranh, tối ưu chi phí vận chuyển và sử dụng."
+      }
+    ],
+    "formulations": [
+      {
+        "no": 1,
+        "product": "Broflanilide 300 g/L SC",
+        "india": "9(4) Nội địa",
+        "vn_status": "Hoạt chất/tổ hợp đã có - hàm lượng mới",
+        "crop_pest": "Sâu tơ / Cải bắp; Sâu xanh da láng / Hành; Bọ nhảy / Cải xanh",
+        "applicant": "DM 9(4) STT 99 (DM đăng ký STT 43)",
+        "note": "Hàm lượng đậm đặc độc quyền từ Ấn Độ"
+      },
+      {
+        "no": 2,
+        "product": "Broflanilide 5% SC",
+        "india": "9(3) Xuất khẩu - công thức mới",
+        "vn_status": "Đã có trong Danh mục VN",
+        "crop_pest": "Sâu tơ / Cải bắp; Bọ nhảy / Cải xanh",
+        "applicant": "STT 441 (Brofreya 5SC, Mitsui)",
+        "note": "Sản phẩm thương mại gốc"
       }
     ],
     "india": [
       {
-        "registration": "CIB&RC 9(3) FIM",
-        "product": "Nitenpyram 10% SL / Premixes",
-        "company": "Coromandel International & Local Registrants",
-        "formulation": "10% SL, 20% SG",
-        "type": "9(3) Thương mại chính thức"
+        "registration": "RC 438th / 440th Approval (9(3)/(4))",
+        "product": "Exponus® (Broflanilide 300 g/L SC)",
+        "company": "BASF India Limited",
+        "formulation": "300 g/L SC",
+        "type": "9(3) / 9(4) Thương mại chính thức"
       },
       {
-        "registration": "CIB&RC 9(4)",
-        "product": "Nitenpyram + Fipronil / Pymetrozine",
-        "company": "Multiple Indian Registrants",
-        "formulation": "WP / WDG",
-        "type": "9(4) Hỗn hợp"
+        "registration": "CIB&RC Approved",
+        "product": "Broflanilide 20% SC",
+        "company": "Indian Formulators",
+        "formulation": "20% SC",
+        "type": "Đăng ký thành phẩm"
       }
     ],
     "china": [
       {
-        "registration": "PD20150112",
-        "product": "Nitenpyram Technical (烯啶虫胺原药)",
-        "company": "Nantong Baoye Chemical Co., Ltd.",
-        "formulation": "98% TC",
-        "type": "Nguyên liệu kỹ thuật"
+        "registration": "PD20210086",
+        "product": "Broflanilide 100g/L SC (格力高®)",
+        "company": "BASF SE / Mitsui Chemicals Agro",
+        "formulation": "100 g/L SC",
+        "type": "Đăng ký gốc ICAMA (PD)"
       },
       {
-        "registration": "PD20190823 / PD20201456 / PD20210342",
-        "product": "Nitenpyram Soluble Formulations",
-        "company": "Jiangsu Ruidi, Shandong Rainbow, Hebei Veyong",
-        "formulation": "10% SL, 20% SP, 50% WDG",
-        "type": "Thành phẩm thương mại nội địa"
-      }
-    ]
-  },
-  {
-    "id": "chlorantraniliprole",
-    "active": "Chlorantraniliprole",
-    "cas": "500008-45-7",
-    "irac": "Nhóm 28 (Ryanodine receptor modulator)",
-    "summary": "Hoạt chất trừ sâu cuốn lá, đục thân, sâu tơ hàng đầu thế giới (Rynaxypyr). Bản quyền gốc DuPont/Corteva đã hết hạn bảo hộ hợp chất chính tại nhiều quốc gia, mở ra làn sóng đăng ký generic mạnh mẽ từ Trung Quốc và Ấn Độ.",
-    "vietnam": [
-      {
-        "product": "Prevathon / Altacor formulations",
-        "formulation": "200 g/L SC / 35WG",
-        "target": "Sâu cuốn lá, đục thân / Lúa; Sâu tơ / Rau màu",
-        "applicant": "Corteva Agriscience & Các công ty trong nước",
-        "status": "Đã có trong Danh mục (Thông tư 75)"
-      }
-    ],
-    "india": [
-      {
-        "registration": "CIB&RC 9(3) / 9(4)",
-        "product": "Chlorantraniliprole 18.5% SC",
-        "company": "Corteva India & Multiple Me-too Registrants",
-        "formulation": "18.5% SC / Technical",
-        "type": "9(3) & 9(4) Thương mại rộng rãi"
-      },
-      {
-        "registration": "CIB&RC 9(3) Premix",
-        "product": "Chlorantraniliprole + Thiamethoxam / Lambda-cyhalothrin",
-        "company": "Syngenta India / Corteva",
-        "formulation": "SC / ZC",
-        "type": "9(3) Hỗn hợp"
-      }
-    ],
-    "china": [
-      {
-        "registration": "PD20241948 - PD20241954",
-        "product": "Chlorantraniliprole Technical (氯虫苯甲酰胺原药)",
-        "company": "Anhui Jin Tudi, Hebei Xingbai, Jiangsu Youjia (Yangnong), Nantong Aba",
-        "formulation": "95.3% - 97% TC",
-        "type": "Nguyên liệu kỹ thuật hàng loạt nhà máy lớn"
-      },
-      {
-        "registration": "PD20220296 / PD20241965",
-        "product": "Chlorantraniliprole 200 g/L SC & Premixes",
-        "company": "Shandong Youdao, Dongguan Ruidengfeng, Jiangxi Xinnong",
-        "formulation": "200 g/L SC / 10%+20% SC",
-        "type": "Thành phẩm đơn & Hỗn hợp"
-      }
-    ]
-  },
-  {
-    "id": "isocycloseram",
-    "active": "Isocycloseram",
-    "cas": "2065073-36-9",
-    "irac": "Nhóm 30 (GABA-gated chloride channel allosteric modulator - Isooxazoline)",
-    "summary": "Hoạt chất trừ sâu nhóm Isooxazoline thế hệ mới do Syngenta phát triển, chuyên đặc trị côn trùng chích hút và nhện trên cây trồng có giá trị kinh tế cao. Đang trong giai đoạn thâm nhập thị trường quốc tế.",
-    "vietnam": [
-      {
-        "product": "Đang khảo nghiệm đánh giá diện rộng",
-        "formulation": "10% DC / 18.1% SC",
-        "target": "Côn trùng chích hút, bọ trĩ / Cây ăn trái",
-        "applicant": "Syngenta Vietnam (Đang lập hồ sơ)",
-        "status": "Chưa chính thức thương mại rộng rãi"
-      }
-    ],
-    "india": [
-      {
-        "registration": "RC 442 / 13197-TI (9(3))",
-        "product": "Isocycloseram Technical 96% w/w min",
-        "company": "Syngenta India Limited",
-        "formulation": "96% TC",
-        "type": "9(3) Nguyên liệu kỹ thuật"
-      },
-      {
-        "registration": "RC 442 / RC 443",
-        "product": "Isocycloseram 9.20% DC & 18.1% SC",
-        "company": "Syngenta India / Synergia Science",
-        "formulation": "9.20% DC / 18.1% SC",
-        "type": "9(3) Thành phẩm thương mại"
-      },
-      {
-        "registration": "Export-Only Approvals",
-        "product": "Isocycloseram 18.1% SC & Premixes",
-        "company": "Perfect Solutions, Ichiban Crop Science, Cropsafe",
-        "formulation": "18.1% SC",
-        "type": "Sản xuất chỉ để xuất khẩu"
-      }
-    ],
-    "china": [
-      {
-        "registration": "Đang nghiên cứu / Đăng ký sơ bộ",
-        "product": "Isooxazoline insecticide intermediates & TC",
-        "company": "Các viện nghiên cứu & tổng hợp TQ",
-        "formulation": "95% TC",
-        "type": "Đang trong lộ trình đăng ký ICAMA"
-      }
-    ]
-  },
-  {
-    "id": "triflumezopyrim",
-    "active": "Triflumezopyrim",
-    "cas": "1263133-33-0",
-    "irac": "Nhóm 4E (Mesoionic insecticide - Acetylcholine receptor modulator)",
-    "summary": "Hoạt chất đặc trị rầy nâu hại lúa xuất sắc do Corteva phát triển (thương hiệu Pyrafluquinod / Mesoionic). Tác động nhanh, không kháng chéo với các thuốc trừ rầy cũ.",
-    "vietnam": [
-      {
-        "product": "Đang đánh giá khảo nghiệm khảo sát",
-        "formulation": "10% SC / 20% WG",
-        "target": "Rầy nâu / Lúa",
-        "applicant": "Corteva Agriscience Vietnam",
-        "status": "Lộ trình khảo nghiệm 2026-2027"
-      }
-    ],
-    "india": [
-      {
-        "registration": "RC 442 (9(3) TI)",
-        "product": "Triflumezopyrim Technical 96% min",
-        "company": "Syngenta India / Corteva Agriscience",
-        "formulation": "96% TC",
-        "type": "9(3) Nguyên liệu kỹ thuật"
-      },
-      {
-        "registration": "RC 443 (9(3) FIM)",
-        "product": "Triflumezopyrim + Benzpyrimoxan",
-        "company": "Corteva Agriscience India",
-        "formulation": "3.74% + 14.02% SC",
-        "type": "9(3) Hỗn hợp độc quyền"
-      }
-    ],
-    "china": [
-      {
-        "registration": "PD2021... (ICAMA)",
-        "product": "Triflumezopyrim Technical & WG",
-        "company": "Doanh nghiệp hóa chất hợp tác công nghệ",
-        "formulation": "96% TC / 20% WG",
-        "type": "Đăng ký nội địa TQ"
-      }
-    ]
-  },
-  {
-    "id": "pirimiphos-methyl",
-    "active": "Pirimiphos-methyl",
-    "cas": "29232-93-8",
-    "irac": "Nhóm 1B (Organophosphate - Acetylcholinesterase inhibitor)",
-    "summary": "Thuốc trừ sâu gốc lân hữu cơ kinh điển, chuyên dùng khử trùng kho tàng (bảo quản ngũ cốc, hạt giống chống mọt) và y tế cộng đồng (diệt muỗi truyền bệnh). Chi phí thấp, hiệu lực lưu tồn cao.",
-    "vietnam": [
-      {
-        "product": "Actellic 50EC / Khử trùng kho",
-        "formulation": "500 g/L EC / 300 g/kg CS",
-        "target": "Mọt ngô, mọt gạo / Nông sản kho; Muỗi / Y tế",
-        "applicant": "Syngenta Vietnam & Các đơn vị kiểm dịch",
-        "status": "Đã có trong Danh mục (Thông tư 75)"
-      }
-    ],
-    "india": [
-      {
-        "registration": "307th RC Meeting / Syngenta Ref",
-        "product": "Pirimiphos-methyl 50% EC",
-        "company": "Syngenta India Limited",
-        "formulation": "50% EC",
-        "type": "9(3) Gốc chính hãng"
-      },
-      {
-        "registration": "484019-F / 483416-F (471st RC)",
-        "product": "Pirimiphos-methyl 50% EC",
-        "company": "Cropsafe Pesticides India / Royal EDB Tube",
-        "formulation": "50% EC",
-        "type": "9(4) Me-too nội địa mới cấp"
-      }
-    ],
-    "china": [
-      {
-        "registration": "PD20263773",
-        "product": "Pirimiphos-methyl 50% EC (甲基嘧啶磷)",
-        "company": "Đơn vị sản xuất hóa chất kho tàng TQ",
-        "formulation": "50% EC",
-        "type": "Đăng ký ICAMA chính thức (2026-2031)"
-      },
-      {
-        "registration": "Mã HS 2933599011",
-        "product": "Pirimiphos-methyl Technical",
-        "company": "Hải quan & Doanh nghiệp XNK TQ",
-        "formulation": "90% - 95% TC",
-        "type": "Nguyên liệu quản lý xuất nhập khẩu"
+        "registration": "PD202107xx",
+        "product": "Broflanilide 5% SC (芙利亚®)",
+        "company": "Sino-Agri / Rotam China",
+        "formulation": "5% SC",
+        "type": "Liên danh thương mại TQ"
       }
     ]
   }

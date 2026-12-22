@@ -7,7 +7,7 @@
     --text-muted: #6b7280;
     --bg-body: #f8fafc;
     --card-bg: #ffffff;
-    --border-color: #e2e8f0;
+    --border-color: #cbd5e1;
     --radius: 12px;
     --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
     --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
@@ -205,52 +205,23 @@ body {
     padding: 40px 0;
 }
 
-.results-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 24px;
-}
-
-.results-header h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.6rem;
-    color: var(--primary-dark);
-    margin: 0;
-}
-
-.result-count {
-    background: #e2e8f0;
-    color: #334155;
-    padding: 6px 12px;
-    border-radius: 20px;
-    font-size: 0.85rem;
-    font-weight: 600;
-}
-
-.dossier-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-}
-
-.dossier-card {
-    background: var(--card-bg);
+/* Suman Report Styling */
+.dossier-report {
+    background: #ffffff;
     border: 1px solid var(--border-color);
     border-radius: var(--radius);
-    box-shadow: var(--shadow);
-    overflow: hidden;
-    transition: box-shadow 0.2s;
-}
-
-.dossier-card:hover {
     box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    margin-bottom: 40px;
 }
 
-.dossier-header {
+.report-header {
     background: #f8fafc;
-    padding: 20px 24px;
-    border-bottom: 1px solid var(--border-color);
+    border-bottom: 2px solid var(--primary);
+    padding: 30px;
+}
+
+.report-title-row {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
@@ -258,92 +229,137 @@ body {
     gap: 16px;
 }
 
-.dossier-title-area h3 {
+.report-title-row h2 {
     font-family: 'Playfair Display', serif;
-    font-size: 1.5rem;
-    color: var(--primary);
-    margin: 0 0 6px 0;
+    font-size: 2rem;
+    color: var(--primary-dark);
+    margin: 0 0 8px 0;
 }
 
-.dossier-meta-badges {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
+.report-subtitle {
+    font-size: 1rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    margin: 0;
 }
 
-.badge {
-    font-size: 0.75rem;
-    padding: 4px 10px;
-    border-radius: 6px;
-    font-weight: 700;
+.report-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
 }
 
-.badge-cas { background: #e0f2fe; color: #0369a1; }
-.badge-irac { background: #fef3c7; color: #92400e; }
-
-.dossier-summary {
-    padding: 16px 24px;
+.stat-card {
     background: #ffffff;
-    font-size: 0.95rem;
-    color: #4b5563;
-    border-bottom: 1px solid var(--border-color);
+    border: 1px solid var(--border-color);
+    padding: 16px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: var(--shadow);
 }
 
-.dossier-tabs-nav {
+.stat-card .number {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary);
+    display: block;
+    margin-bottom: 4px;
+}
+
+.stat-card .label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.report-body {
+    padding: 30px;
+}
+
+.report-section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--primary-dark);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.report-section-title:first-child {
+    margin-top: 0;
+}
+
+.summary-box {
+    background: var(--primary-light);
+    border-left: 4px solid var(--primary);
+    padding: 16px 20px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 24px;
+    font-size: 1rem;
+    color: var(--primary-dark);
+}
+
+/* 3-Pillar Tabs */
+.pillar-tabs {
     display: flex;
     background: #f1f5f9;
-    padding: 8px 24px 0 24px;
-    gap: 8px;
-    border-bottom: 1px solid var(--border-color);
+    padding: 6px;
+    border-radius: 8px;
+    gap: 6px;
+    margin-bottom: 20px;
 }
 
-.tab-btn {
+.pillar-tab-btn {
+    flex: 1;
     background: transparent;
     border: none;
-    padding: 10px 18px;
-    font-size: 0.9rem;
+    padding: 12px;
+    font-size: 0.95rem;
     font-weight: 700;
     color: var(--text-muted);
     cursor: pointer;
-    border-bottom: 3px solid transparent;
+    border-radius: 6px;
     transition: all 0.2s;
     font-family: 'Manrope', sans-serif;
+    text-align: center;
 }
 
-.tab-btn:hover {
+.pillar-tab-btn:hover {
     color: var(--primary);
+    background: #e2e8f0;
 }
 
-.tab-btn.active {
+.pillar-tab-btn.active {
+    background: #ffffff;
     color: var(--primary);
-    background: #ffffff;
-    border-color: var(--primary);
-    border-top-left-radius: 6px;
-    border-top-right-radius: 6px;
+    box-shadow: var(--shadow);
 }
 
-.dossier-tab-content {
-    padding: 20px 24px;
-    background: #ffffff;
-}
-
-.tab-pane {
+.pillar-pane {
     display: none;
 }
 
-.tab-pane.active {
+.pillar-pane.active {
     display: block;
 }
 
+/* Tables */
 .dossier-table {
     width: 100%;
     border-collapse: collapse;
     font-size: 0.9rem;
-    margin-top: 4px;
+    margin-top: 10px;
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 .dossier-table th, .dossier-table td {
-    padding: 12px 16px;
+    padding: 14px 16px;
     text-align: left;
     border-bottom: 1px solid var(--border-color);
 }
@@ -363,7 +379,7 @@ body {
 
 .status-tag {
     display: inline-block;
-    padding: 4px 8px;
+    padding: 4px 10px;
     border-radius: 4px;
     font-size: 0.75rem;
     font-weight: 700;
@@ -424,6 +440,6 @@ body {
 
 @media (max-width: 768px) {
     .hero-section h1 { font-size: 1.6rem; }
-    .dossier-header { flex-direction: column; align-items: flex-start; }
-    .dossier-tabs-nav { overflow-x: auto; white-space: nowrap; }
+    .report-title-row { flex-direction: column; align-items: flex-start; }
+    .pillar-tabs { flex-direction: column; }
 }

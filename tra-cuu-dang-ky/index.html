@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hồ Sơ Chuyên Sâu Đăng Ký Thuốc BVTV | Agrotech Trường Lâm</title>
+    <title>Báo Cáo Hồ Sơ Chuyên Sâu Đăng Ký BVTV (3 Trụ Cột) | Agrotech Trường Lâm</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -17,59 +17,43 @@
                 <img src="../assets/logo-agrotech-truong-lam-transparent-v2.lossless.webp" alt="Agrotech Trường Lâm Logo">
                 <div class="brand-text">
                     <span class="company-name">Agrotech Trường Lâm</span>
-                    <span class="portal-sub">Hệ Thống Phân Tích & Tra Cứu Đăng Ký CIB & ICAMA</span>
+                    <span class="portal-sub">Hệ Thống Phân Tích & Tra Cứu Pháp Lý 3 Trụ Cột (VN - Ấn Độ - Trung Quốc)</span>
                 </div>
             </a>
             <div class="header-badge">
-                <span class="badge-dot"></span> Phiên bản Chuyên Sâu 2026.12
+                <span class="badge-dot"></span> Chuẩn Báo Cáo Suman 2026
             </div>
         </div>
     </header>
 
     <main class="main-content">
+        <!-- Hero Search Section -->
         <section class="hero-section">
             <div class="container">
-                <h1>Báo Cáo Hồ Sơ Chuyên Sâu Hoạt Chất & Pháp Lý Đăng Ký</h1>
-                <p>Nền tảng tra cứu đồng bộ 3 chiều: <strong>Việt Nam (Thông tư 75)</strong>, <strong>CIB&RC Ấn Độ</strong> và <strong>ICAMA Trung Quốc</strong>. Phân tích chi tiết dữ liệu công ty sở hữu, dạng chế phẩm và định hướng cơ hội đăng ký thương mại.</p>
+                <h1>Hệ Thống Tra Cứu Hồ Sơ & Đánh Giá Đăng Ký Chuyên Sâu</h1>
+                <p>Nhập tên hoạt chất để trích xuất báo cáo toàn diện 3 thị trường: <strong>Việt Nam (Thông tư 75)</strong>, <strong>CIB&RC Ấn Độ</strong> và <strong>ICAMA Trung Quốc</strong>, kèm theo bảng xếp hạng cơ hội thương mại và đánh giá công thức.</p>
                 
                 <div class="search-box-wrapper">
                     <div class="search-input-group">
                         <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-                        <input type="text" id="searchInput" placeholder="Nhập tên hoạt chất (ví dụ: Mandipropamid, Broflanilide, Spiromesifen...), mã CAS, hoặc tên công ty...">
+                        <input type="text" id="searchInput" placeholder="Nhập tên hoạt chất (ví dụ: Nitenpyram, Mandipropamid, Spiromesifen, Broflanilide)...">
                         <button id="clearSearch" class="clear-btn" title="Xóa tìm kiếm">&times;</button>
                     </div>
                     <div class="quick-tags" id="quickTags">
-                        <span class="tag-label">Hoạt chất trọng tâm:</span>
-                        <button class="filter-tag active" data-active="all">Tất cả (8)</button>
-                        <button class="filter-tag" data-active="Broflanilide">Broflanilide</button>
+                        <span class="tag-label">Hoạt chất mẫu:</span>
+                        <button class="filter-tag" data-active="Nitenpyram">Nitenpyram</button>
                         <button class="filter-tag" data-active="Mandipropamid">Mandipropamid</button>
                         <button class="filter-tag" data-active="Spiromesifen">Spiromesifen</button>
-                        <button class="filter-tag" data-active="Nitenpyram">Nitenpyram</button>
-                        <button class="filter-tag" data-active="Chlorantraniliprole">Chlorantraniliprole</button>
-                        <button class="filter-tag" data-active="Isocycloseram">Isocycloseram</button>
-                        <button class="filter-tag" data-active="Triflumezopyrim">Triflumezopyrim</button>
-                        <button class="filter-tag" data-active="Pirimiphos-methyl">Pirimiphos-methyl</button>
+                        <button class="filter-tag" data-active="Broflanilide">Broflanilide</button>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Dynamic Dossier Report Container -->
         <section class="results-section">
-            <div class="container">
-                <div class="results-header">
-                    <h2>Danh Mục Hồ Sơ & Đánh Giá Pháp Lý</h2>
-                    <span id="resultCount" class="result-count">Hiển thị 8 hoạt chất chuyên sâu</span>
-                </div>
-
-                <div id="dossierContainer" class="dossier-grid">
-                    <!-- Rendered dynamically by script.js -->
-                </div>
-
-                <div id="noResults" class="no-results hidden">
-                    <div class="no-results-icon">🔍</div>
-                    <h3>Không tìm thấy hoạt chất phù hợp</h3>
-                    <p>Vui lòng thử lại với từ khóa khác hoặc chọn các hoạt chất trọng tâm bên trên.</p>
-                </div>
+            <div class="container" id="reportContainer">
+                <!-- Rendered dynamically -->
             </div>
         </section>
     </main>
@@ -79,10 +63,10 @@
             <div class="footer-grid">
                 <div class="footer-col">
                     <h4>Agrotech Trường Lâm</h4>
-                    <p>Nền tảng dữ liệu chiến lược thuốc bảo vệ thực vật, hỗ trợ doanh nghiệp tối ưu hóa lộ trình khảo nghiệm và đăng ký bản quyền.</p>
+                    <p>Nền tảng phân tích dữ liệu chiến lược thuốc bảo vệ thực vật, hỗ trợ doanh nghiệp đánh giá chính xác hồ sơ đăng ký quốc tế và nội địa.</p>
                 </div>
                 <div class="footer-col">
-                    <h4>Nguồn Dữ Liệu Pháp Lý</h4>
+                    <h4>3 Trụ Cột Dữ Liệu Pháp Lý</h4>
                     <ul>
                         <li>Cục Bảo vệ Thực vật (MARD Vietnam)</li>
                         <li>CIB&RC India (Central Insecticides Board)</li>
@@ -90,12 +74,12 @@
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h4>Liên Hệ & Hỗ Trợ</h4>
-                    <p>Email: contact@agrotechtruonglam.com.vn<br>Hotline chiến lược: 0913 68xxxx</p>
+                    <h4>Hỗ Trợ Chiến Lược</h4>
+                    <p>Email: contact@agrotechtruonglam.com.vn<br>Hotline: 0913 68xxxx</p>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Agrotech Trường Lâm. Bảo lưu mọi quyền. Kết quả mang tính chất tham khảo chiến lược.</p>
+                <p>&copy; 2026 Agrotech Trường Lâm. Bảo lưu mọi quyền. Tài liệu tham khảo chiến lược chuyên sâu.</p>
             </div>
         </div>
     </footer>
